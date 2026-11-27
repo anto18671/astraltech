@@ -716,7 +716,8 @@ bionics_list = [
         body_part="Ribcage",
         replace_part=True,
         additional_stats=[
-            Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Sharp", 0.35, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Blunt", 0.3, stat_type='stat', mod_type='offset'),
             Stat("Breathing", 0.25, stat_type='capacity', mod_type='offset'),
         ]
     ),
@@ -734,8 +735,9 @@ bionics_list = [
         body_part="Torso",
         replace_part=False,
         additional_stats=[
-            Stat("ArmorRating_Sharp", 0.1, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
             Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Heat", 0.1, stat_type='stat', mod_type='offset'),
             Stat("BloodPumping", 0.1, stat_type='capacity', mod_type='offset'),
             Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
             Stat("Manipulation", 0.25, stat_type='capacity', mod_type='offset'),
@@ -750,8 +752,9 @@ bionics_list = [
                 ),
                 target_value=3700,
                 additional_stats=[
-                    Stat("ArmorRating_Sharp", 0.2, stat_type='stat', mod_type='offset'),
+                    Stat("ArmorRating_Sharp", 0.4, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
+                    Stat("ArmorRating_Heat", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -776,6 +779,7 @@ bionics_list = [
                 ),
                 target_value=3800,
                 additional_stats=[
+                    Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
                     Stat("MeleeDPS", 0.1, stat_type='stat', mod_type='offset'),
                 ]
@@ -802,8 +806,9 @@ bionics_list = [
                 ),
                 target_value=4400,
                 additional_stats=[
-                    Stat("ArmorRating_Sharp", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("ArmorRating_Heat", 0.3, stat_type='stat', mod_type='offset'),
                     Stat("MeleeDPS", 0.1, stat_type='stat', mod_type='offset'),
                 ]
             ),
@@ -832,6 +837,7 @@ bionics_list = [
                 target_value=4320,
                 additional_stats=[
                     Stat("ArmorRating_Sharp", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("ArmorRating_Heat", 0.2, stat_type='stat', mod_type='offset'),
                     Stat("PawnBeauty", 2.0, stat_type='stat', mod_type='offset'),
                     Stat("SocialImpact", 0.5, stat_type='stat', mod_type='offset'),
                 ]

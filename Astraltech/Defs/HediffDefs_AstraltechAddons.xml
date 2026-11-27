@@ -426,8 +426,9 @@ The Astraltech Resilience Enhancer dramatically improves the user's overall toug
   <stages>
     <li>
       <statOffsets>
-        <ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+        <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+        <ArmorRating_Heat>0.3</ArmorRating_Heat>
       </statOffsets>
     </li>
   </stages>
@@ -482,6 +483,7 @@ The Astraltech Durability Matrix exponentially reinforces the torso's structural
   <stages>
     <li>
       <statOffsets>
+        <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
         <MeleeDPS>0.1</MeleeDPS>
       </statOffsets>
@@ -538,8 +540,9 @@ The Astraltech Internal Shielding creates an energy barrier that absorbs and dis
   <stages>
     <li>
       <statOffsets>
-        <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+        <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+        <ArmorRating_Heat>0.3</ArmorRating_Heat>
         <MeleeDPS>0.1</MeleeDPS>
       </statOffsets>
     </li>
@@ -590,6 +593,7 @@ The Astraltech Skin Enhancer rejuvenates and perfects the user's skin at the cel
     <li>
       <statOffsets>
         <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+        <ArmorRating_Heat>0.2</ArmorRating_Heat>
         <PawnBeauty>2.0</PawnBeauty>
         <SocialImpact>0.5</SocialImpact>
       </statOffsets>

@@ -328,7 +328,8 @@ The Astraltech Ribcage is an impenetrable bionic implant that redefines the conc
   <stages>
     <li>
       <statOffsets>
-        <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+        <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+        <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
       </statOffsets>
       <capMods>
         <li>
@@ -358,8 +359,9 @@ The Astraltech Torso is a marvel of biotechnology that completely redefines huma
   <stages>
     <li>
       <statOffsets>
-        <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+        <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+        <ArmorRating_Heat>0.1</ArmorRating_Heat>
       </statOffsets>
       <capMods>
         <li>

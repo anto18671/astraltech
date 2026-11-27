@@ -39,7 +39,7 @@ VALID_STATS = [
     'Beauty', 'PainFactor', 'MentalBreakThreshold', 'EatingSpeed', 'Talking', 'NegotiationAbility',
     'TradePriceImprovement', 'MeleeDodgeChance', 'RestFallFactor',
     'FoodPoisonChance', 'MeleeDPS', 'MeleeDodgeChance', 'ArrestSuccessChance',
-    'ArmorRating_Sharp', 'ArmorRating_Blunt', 'MedicalOperationSpeed', 'MaxNutrition'
+    'ArmorRating_Sharp', 'ArmorRating_Blunt', 'ArmorRating_Heat', 'MedicalOperationSpeed', 'MaxNutrition'
 ]
 
 # Valid capacities for bionics and addons targeted
