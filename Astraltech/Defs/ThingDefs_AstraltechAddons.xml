@@ -217,6 +217,78 @@ The Astraltech Homeostasis Governor takes direct control of the brain's pain and
   </comps>
 </ThingDef>
 <ThingDef ParentName="BodyPartBionicBase">
+  <defName>AstraltechReflexTargetingCore</defName>
+  <label>Astraltech Reflex Targeting Core</label>
+  <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.
+
+The Astraltech Reflex Targeting Core links the visual cortex directly to the motor system, cutting out the delay between seeing a target and firing on it. Shots are lined up in a fraction of the usual time, with none of the recklessness of a trigger-happy shooter.</description>
+  <techLevel>Spacer</techLevel>
+  <thingClass>ThingWithComps</thingClass>
+  <graphicData>
+    <texPath>Things/Item/Health/AstralAddons</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <statBases>
+    <WorkToMake>40000</WorkToMake>
+  </statBases>
+  <techHediffsTags Inherit="False"/>
+  <thingSetMakerTags>
+    <li>RewardStandardLowFreq</li>
+  </thingSetMakerTags>
+  <descriptionHyperlinks>
+    <RecipeDef>Install_AstraltechReflexTargetingCore</RecipeDef>
+  </descriptionHyperlinks>
+  <costList>
+    <Plasteel>110</Plasteel>
+    <ComponentSpacer>15</ComponentSpacer>
+  </costList>
+  <recipeMaker>
+    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+    </skillRequirements>
+  </recipeMaker>
+  <comps>
+    <li Class="CompProperties_Forbiddable"/>
+  </comps>
+</ThingDef>
+<ThingDef ParentName="BodyPartBionicBase">
+  <defName>AstraltechCombatMotorCortex</defName>
+  <label>Astraltech Combat Motor Cortex</label>
+  <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.
+
+The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapon handling, turning recovery, recoil control and follow-up strikes into pure reflex. Ranged weapons cycle between shots and melee blows land in faster succession than any unaugmented fighter could manage.</description>
+  <techLevel>Spacer</techLevel>
+  <thingClass>ThingWithComps</thingClass>
+  <graphicData>
+    <texPath>Things/Item/Health/AstralAddons</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <statBases>
+    <WorkToMake>40000</WorkToMake>
+  </statBases>
+  <techHediffsTags Inherit="False"/>
+  <thingSetMakerTags>
+    <li>RewardStandardLowFreq</li>
+  </thingSetMakerTags>
+  <descriptionHyperlinks>
+    <RecipeDef>Install_AstraltechCombatMotorCortex</RecipeDef>
+  </descriptionHyperlinks>
+  <costList>
+    <Plasteel>160</Plasteel>
+    <ComponentSpacer>15</ComponentSpacer>
+  </costList>
+  <recipeMaker>
+    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+    </skillRequirements>
+  </recipeMaker>
+  <comps>
+    <li Class="CompProperties_Forbiddable"/>
+  </comps>
+</ThingDef>
+<ThingDef ParentName="BodyPartBionicBase">
   <defName>AstraltechTargetingEnhancer</defName>
   <label>Astraltech Targeting Enhancer</label>
   <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.

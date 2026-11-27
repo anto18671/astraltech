@@ -277,6 +277,98 @@
   <addsHediff>AstraltechHomeostasisGovernor_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Install_AstraltechReflexTargetingCore</defName>
+  <label>install astraltech reflex targeting core</label>
+  <description>Install an astraltech reflex targeting core.</description>
+  <jobString>Installing astraltech reflex targeting core.</jobString>
+  <workerClass>Recipe_InstallImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>4500</workAmount>
+  <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+  <skillRequirements>
+    <Medicine>8</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>2</count>
+    </li>
+    <li>
+      <filter>
+        <thingDefs>
+          <li>AstraltechReflexTargetingCore</li>
+        </thingDefs>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+    <thingDefs>
+      <li>AstraltechReflexTargetingCore</li>
+    </thingDefs>
+  </fixedIngredientFilter>
+  <appliedOnFixedBodyParts>
+    <li>Brain</li>
+  </appliedOnFixedBodyParts>
+  <addsHediff>AstraltechReflexTargetingCore_hediff</addsHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
+  <defName>Install_AstraltechCombatMotorCortex</defName>
+  <label>install astraltech combat motor cortex</label>
+  <description>Install an astraltech combat motor cortex.</description>
+  <jobString>Installing astraltech combat motor cortex.</jobString>
+  <workerClass>Recipe_InstallImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>4500</workAmount>
+  <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+  <skillRequirements>
+    <Medicine>8</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>2</count>
+    </li>
+    <li>
+      <filter>
+        <thingDefs>
+          <li>AstraltechCombatMotorCortex</li>
+        </thingDefs>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+    <thingDefs>
+      <li>AstraltechCombatMotorCortex</li>
+    </thingDefs>
+  </fixedIngredientFilter>
+  <appliedOnFixedBodyParts>
+    <li>Brain</li>
+  </appliedOnFixedBodyParts>
+  <addsHediff>AstraltechCombatMotorCortex_hediff</addsHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechTargetingEnhancer</defName>
   <label>install astraltech targeting enhancer</label>
   <description>Install an astraltech targeting enhancer.</description>

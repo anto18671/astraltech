@@ -439,6 +439,7 @@ bionics_list = [
                     Stat("PsychicSensitivity", 0.5, stat_type='stat', mod_type='offset'),
                     Stat("PsychicEntropyRecoveryRate", 0.3, stat_type='stat', mod_type='offset'),
                     Stat("MeditationFocusGain", 0.2, stat_type='stat', mod_type='offset'),
+                    Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -452,7 +453,35 @@ bionics_list = [
                 additional_stats=[
                     Stat("PainShockThreshold", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("RestFallRateFactor", -0.3, stat_type='stat', mod_type='offset'),
-                    Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
+                    Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
+                ]
+            ),
+            Addon(
+                addon_name="AstraltechReflexTargetingCore",
+                label="Astraltech Reflex Targeting Core",
+                description=(
+                    "The Astraltech Reflex Targeting Core links the visual cortex directly to the motor system, cutting out the delay between seeing a target and firing on it. "
+                    "Shots are lined up in a fraction of the usual time, with none of the recklessness of a trigger-happy shooter."
+                ),
+                target_value=4000,
+                additional_stats=[
+                    Stat("AimingDelayFactor", -0.5, stat_type='stat', mod_type='offset'),
+                    Stat("Sight", 0.5, stat_type='capacity', mod_type='offset'),
+                    Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
+                ]
+            ),
+            Addon(
+                addon_name="AstraltechCombatMotorCortex",
+                label="Astraltech Combat Motor Cortex",
+                description=(
+                    "The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapon handling, turning recovery, recoil control and follow-up strikes into pure reflex. "
+                    "Ranged weapons cycle between shots and melee blows land in faster succession than any unaugmented fighter could manage."
+                ),
+                target_value=4400,
+                additional_stats=[
+                    Stat("RangedCooldownFactor", -0.5, stat_type='stat', mod_type='offset'),
+                    Stat("MeleeCooldownFactor", -0.25, stat_type='stat', mod_type='offset'),
+                    Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
                 ]
             ),
         ]

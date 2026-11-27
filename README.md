@@ -63,8 +63,19 @@ The **Astraltech Brain** dramatically enhances intelligence, memory, and multita
    - Built for psycasters, at the cost of feeling psychic drones more strongly
 
 6. **Homeostasis Governor:**
+
    - Raises the pain shock threshold so the user stays standing through heavy injuries
    - Slows how fast the need for sleep builds up
+
+7. **Reflex Targeting Core:**
+
+   - Cuts aiming time by 50% with no accuracy penalty
+   - Sharpens sight and boosts consciousness
+
+8. **Combat Motor Cortex:**
+   - Shortens the cooldown between ranged attacks by 50%
+   - Shortens the cooldown between melee attacks by 25%
+   - Boosts consciousness
 
 ## 👁️ Astraltech Eye
 

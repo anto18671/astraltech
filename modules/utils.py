@@ -26,6 +26,7 @@ BODY_PARTS = [
 # Valid stats for bionics and addons targeted
 VALID_STATS = [
     'WorkSpeedGlobal', 'ShootingAccuracyPawn', 'MeleeHitChance', 'MoveSpeed', 'AimingDelayFactor',
+    'RangedCooldownFactor', 'MeleeCooldownFactor',
     'PainShockThreshold', 'GlobalLearningFactor', 'MedicalTendSpeed',
     'MedicalTendQuality', 'MedicalSurgerySuccessChance', 'ResearchSpeed', 'SocialImpact',
     'NegotiationAbility', 'TradePriceImprovement', 'ConstructionSpeed', 'MiningYield',
