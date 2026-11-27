@@ -145,6 +145,78 @@ The Astraltech Rapid Thought Accelerator boosts the brain’s processing speed, 
   </comps>
 </ThingDef>
 <ThingDef ParentName="BodyPartBionicBase">
+  <defName>AstraltechPsionicResonator</defName>
+  <label>Astraltech Psionic Resonator</label>
+  <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.
+
+The Astraltech Psionic Resonator attunes the brain to the psychic field, amplifying the user's connection to the forces behind psycasting. It vents neural heat at an impossible rate and deepens meditation, though the heightened sensitivity leaves the user more exposed to psychic disturbances.</description>
+  <techLevel>Spacer</techLevel>
+  <thingClass>ThingWithComps</thingClass>
+  <graphicData>
+    <texPath>Things/Item/Health/AstralAddons</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <statBases>
+    <WorkToMake>40000</WorkToMake>
+  </statBases>
+  <techHediffsTags Inherit="False"/>
+  <thingSetMakerTags>
+    <li>RewardStandardLowFreq</li>
+  </thingSetMakerTags>
+  <descriptionHyperlinks>
+    <RecipeDef>Install_AstraltechPsionicResonator</RecipeDef>
+  </descriptionHyperlinks>
+  <costList>
+    <Plasteel>130</Plasteel>
+    <ComponentSpacer>15</ComponentSpacer>
+  </costList>
+  <recipeMaker>
+    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+    </skillRequirements>
+  </recipeMaker>
+  <comps>
+    <li Class="CompProperties_Forbiddable"/>
+  </comps>
+</ThingDef>
+<ThingDef ParentName="BodyPartBionicBase">
+  <defName>AstraltechHomeostasisGovernor</defName>
+  <label>Astraltech Homeostasis Governor</label>
+  <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.
+
+The Astraltech Homeostasis Governor takes direct control of the brain's pain and fatigue signals, filtering them before they can overwhelm the user. Wearers remain conscious through injuries that would drop a normal person and need far less sleep to stay sharp.</description>
+  <techLevel>Spacer</techLevel>
+  <thingClass>ThingWithComps</thingClass>
+  <graphicData>
+    <texPath>Things/Item/Health/AstralAddons</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <statBases>
+    <WorkToMake>40000</WorkToMake>
+  </statBases>
+  <techHediffsTags Inherit="False"/>
+  <thingSetMakerTags>
+    <li>RewardStandardLowFreq</li>
+  </thingSetMakerTags>
+  <descriptionHyperlinks>
+    <RecipeDef>Install_AstraltechHomeostasisGovernor</RecipeDef>
+  </descriptionHyperlinks>
+  <costList>
+    <Plasteel>70</Plasteel>
+    <ComponentSpacer>15</ComponentSpacer>
+  </costList>
+  <recipeMaker>
+    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+    </skillRequirements>
+  </recipeMaker>
+  <comps>
+    <li Class="CompProperties_Forbiddable"/>
+  </comps>
+</ThingDef>
+<ThingDef ParentName="BodyPartBionicBase">
   <defName>AstraltechTargetingEnhancer</defName>
   <label>Astraltech Targeting Enhancer</label>
   <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.

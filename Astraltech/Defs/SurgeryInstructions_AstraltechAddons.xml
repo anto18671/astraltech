@@ -185,6 +185,98 @@
   <addsHediff>AstraltechThoughtAccelerator_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Install_AstraltechPsionicResonator</defName>
+  <label>install astraltech psionic resonator</label>
+  <description>Install an astraltech psionic resonator.</description>
+  <jobString>Installing astraltech psionic resonator.</jobString>
+  <workerClass>Recipe_InstallImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>4500</workAmount>
+  <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+  <skillRequirements>
+    <Medicine>8</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>2</count>
+    </li>
+    <li>
+      <filter>
+        <thingDefs>
+          <li>AstraltechPsionicResonator</li>
+        </thingDefs>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+    <thingDefs>
+      <li>AstraltechPsionicResonator</li>
+    </thingDefs>
+  </fixedIngredientFilter>
+  <appliedOnFixedBodyParts>
+    <li>Brain</li>
+  </appliedOnFixedBodyParts>
+  <addsHediff>AstraltechPsionicResonator_hediff</addsHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
+  <defName>Install_AstraltechHomeostasisGovernor</defName>
+  <label>install astraltech homeostasis governor</label>
+  <description>Install an astraltech homeostasis governor.</description>
+  <jobString>Installing astraltech homeostasis governor.</jobString>
+  <workerClass>Recipe_InstallImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>4500</workAmount>
+  <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
+  <skillRequirements>
+    <Medicine>8</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>2</count>
+    </li>
+    <li>
+      <filter>
+        <thingDefs>
+          <li>AstraltechHomeostasisGovernor</li>
+        </thingDefs>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+    <thingDefs>
+      <li>AstraltechHomeostasisGovernor</li>
+    </thingDefs>
+  </fixedIngredientFilter>
+  <appliedOnFixedBodyParts>
+    <li>Brain</li>
+  </appliedOnFixedBodyParts>
+  <addsHediff>AstraltechHomeostasisGovernor_hediff</addsHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechTargetingEnhancer</defName>
   <label>install astraltech targeting enhancer</label>
   <description>Install an astraltech targeting enhancer.</description>

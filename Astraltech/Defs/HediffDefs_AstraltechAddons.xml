@@ -127,6 +127,63 @@ The Astraltech Rapid Thought Accelerator boosts the brain’s processing speed, 
   </stages>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
+  <defName>AstraltechPsionicResonator_hediff</defName>
+  <label>Astraltech Psionic Resonator</label>
+  <labelNoun>Astraltech Psionic Resonator</labelNoun>
+  <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.
+
+The Astraltech Psionic Resonator attunes the brain to the psychic field, amplifying the user's connection to the forces behind psycasting. It vents neural heat at an impossible rate and deepens meditation, though the heightened sensitivity leaves the user more exposed to psychic disturbances.</description>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechPsionicResonator</ThingDef>
+  </descriptionHyperlinks>
+  <spawnThingOnRemoved>AstraltechPsionicResonator</spawnThingOnRemoved>
+  <hediffClass>Hediff_Implant</hediffClass>
+  <isBad>false</isBad>
+  <addedPartProps>
+    <partEfficiency>1.0</partEfficiency>
+  </addedPartProps>
+  <stages>
+    <li>
+      <statOffsets>
+        <PsychicSensitivity>0.5</PsychicSensitivity>
+        <PsychicEntropyRecoveryRate>0.3</PsychicEntropyRecoveryRate>
+        <MeditationFocusGain>0.2</MeditationFocusGain>
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+<HediffDef ParentName="AddedBodyPartBase">
+  <defName>AstraltechHomeostasisGovernor_hediff</defName>
+  <label>Astraltech Homeostasis Governor</label>
+  <labelNoun>Astraltech Homeostasis Governor</labelNoun>
+  <description>Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable.
+
+The Astraltech Homeostasis Governor takes direct control of the brain's pain and fatigue signals, filtering them before they can overwhelm the user. Wearers remain conscious through injuries that would drop a normal person and need far less sleep to stay sharp.</description>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechHomeostasisGovernor</ThingDef>
+  </descriptionHyperlinks>
+  <spawnThingOnRemoved>AstraltechHomeostasisGovernor</spawnThingOnRemoved>
+  <hediffClass>Hediff_Implant</hediffClass>
+  <isBad>false</isBad>
+  <addedPartProps>
+    <partEfficiency>1.0</partEfficiency>
+  </addedPartProps>
+  <stages>
+    <li>
+      <capMods>
+        <li>
+          <capacity>Consciousness</capacity>
+          <offset>0.1</offset>
+        </li>
+      </capMods>
+      <statOffsets>
+        <PainShockThreshold>0.15</PainShockThreshold>
+        <RestFallRateFactor>-0.3</RestFallRateFactor>
+      </statOffsets>
+    </li>
+  </stages>
+</HediffDef>
+<HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechTargetingEnhancer_hediff</defName>
   <label>Astraltech Targeting Enhancer</label>
   <labelNoun>Astraltech Targeting Enhancer</labelNoun>

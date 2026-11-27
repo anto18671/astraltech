@@ -53,8 +53,18 @@ The **Astraltech Brain** dramatically enhances intelligence, memory, and multita
    - Increases productivity
 
 4. **Rapid Thought Accelerator:**
+
    - Increases brain processing speed for faster reactions
    - Ideal for high-stakes situations requiring quick decisions
+
+5. **Psionic Resonator:**
+
+   - Boosts psychic sensitivity, neural heat recovery and meditation psyfocus gain
+   - Built for psycasters, at the cost of feeling psychic drones more strongly
+
+6. **Homeostasis Governor:**
+   - Raises the pain shock threshold so the user stays standing through heavy injuries
+   - Slows how fast the need for sleep builds up
 
 ## 👁️ Astraltech Eye
 

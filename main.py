@@ -427,6 +427,34 @@ bionics_list = [
                     Stat("ShootingAccuracyPawn", 1.25, stat_type='stat', mod_type='offset'),
                 ]
             ),
+            Addon(
+                addon_name="AstraltechPsionicResonator",
+                label="Astraltech Psionic Resonator",
+                description=(
+                    "The Astraltech Psionic Resonator attunes the brain to the psychic field, amplifying the user's connection to the forces behind psycasting. "
+                    "It vents neural heat at an impossible rate and deepens meditation, though the heightened sensitivity leaves the user more exposed to psychic disturbances."
+                ),
+                target_value=4200,
+                additional_stats=[
+                    Stat("PsychicSensitivity", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("PsychicEntropyRecoveryRate", 0.3, stat_type='stat', mod_type='offset'),
+                    Stat("MeditationFocusGain", 0.2, stat_type='stat', mod_type='offset'),
+                ]
+            ),
+            Addon(
+                addon_name="AstraltechHomeostasisGovernor",
+                label="Astraltech Homeostasis Governor",
+                description=(
+                    "The Astraltech Homeostasis Governor takes direct control of the brain's pain and fatigue signals, filtering them before they can overwhelm the user. "
+                    "Wearers remain conscious through injuries that would drop a normal person and need far less sleep to stay sharp."
+                ),
+                target_value=3600,
+                additional_stats=[
+                    Stat("PainShockThreshold", 0.15, stat_type='stat', mod_type='offset'),
+                    Stat("RestFallRateFactor", -0.3, stat_type='stat', mod_type='offset'),
+                    Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
+                ]
+            ),
         ]
     ),
     Bionic(
