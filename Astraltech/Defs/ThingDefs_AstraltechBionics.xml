@@ -13,7 +13,7 @@ The Astraltech Skull is a highly advanced cranial implant designed to provide su
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>6</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -52,7 +52,7 @@ The Astraltech Brain is a pinnacle of neurotechnology, vastly expanding cognitiv
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>2</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -91,7 +91,7 @@ The Astraltech Eye is a cutting-edge bionic implant designed to vastly improve v
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>1</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -130,7 +130,7 @@ The Astraltech Ear is a marvel of auditory enhancement, granting its user unpara
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>0.5</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -169,7 +169,7 @@ The Astraltech Nose is an olfactory marvel that transcends normal sensory limits
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>0.3</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -208,7 +208,7 @@ The Astraltech Jaw is a pinnacle of oral enhancement, granting its user unparall
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>0.8</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -247,7 +247,7 @@ The Astraltech Neck is a marvel of biomechanical engineering, offering superhuma
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>2</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -286,7 +286,7 @@ The Astraltech Arm represents the pinnacle of prosthetic engineering, offering s
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>4</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -325,7 +325,7 @@ The Astraltech Spine is a revolutionary bionic implant that redefines human phys
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>6</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -364,7 +364,7 @@ The Astraltech Ribcage is an impenetrable bionic implant that redefines the conc
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>5</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -403,7 +403,7 @@ The Astraltech Torso is a marvel of biotechnology that completely redefines huma
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>8</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -442,7 +442,7 @@ The Astraltech Heart is a revolutionary cardiovascular system that transcends th
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>2</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -481,7 +481,7 @@ The Astraltech Lung is a revolutionary respiratory enhancement that defies the l
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>2</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -520,7 +520,7 @@ The Astraltech Kidney is an unparalleled filtration system that revolutionizes t
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>1.5</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -559,7 +559,7 @@ The Astraltech Liver is a marvel of biotechnology, providing unimaginable detoxi
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>3</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -598,7 +598,7 @@ The Astraltech Stomach is a revolutionary digestive system that redefines the li
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>3</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -637,7 +637,7 @@ The Astraltech Pelvis is a groundbreaking implant that redefines human biomechan
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>7</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
@@ -676,7 +676,7 @@ The Astraltech Leg is a marvel of bionic engineering that transcends human locom
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>90000</WorkToMake>
+    <WorkToMake>80000</WorkToMake>
     <Mass>5</Mass>
   </statBases>
   <techHediffsTags Inherit="False"/>
