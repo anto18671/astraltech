@@ -5,13 +5,20 @@ RESEARCH_TAB_DEF_NAME = "AST_Astraltech"
 RESEARCH_DEF_NAME = "AST_AstraltechBionics"
 RESEARCH_BASE_COST = 5000
 CRAFTING_SKILL_REQUIRED = 10
-BIONIC_WORK_TO_MAKE = 60000
-ADDON_WORK_TO_MAKE = 40000
-COMPONENT_COST_PERCENT = 70     # % of an item's target value paid in advanced components; plasteel covers the rest
+BIONIC_WORK_TO_MAKE = 90000
+ADDON_WORK_TO_MAKE = 60000
+COMPONENT_COST_PERCENT = 35     # % of an item's target value paid in advanced components
+PRECIOUS_METAL_PERCENT = 50     # % of an item's target value paid in gold and silver
+GOLD_SHARE_PERCENT = 50         # % of the precious-metal value paid in gold; silver covers the rest
+                                # plasteel covers whatever value is left (~15%)
 COMPONENT_SPACER_VALUE = 200    # vanilla market value of one advanced component
 PLASTEEL_VALUE = 9              # vanilla market value of one plasteel
+GOLD_VALUE = 10                 # vanilla market value of one gold
+SILVER_VALUE = 1                # vanilla market value of one silver
 COMPONENT_STEP = 5              # component counts are rounded to multiples of this
 PLASTEEL_STEP = 10              # plasteel counts are rounded to multiples of this
+GOLD_STEP = 10                  # gold counts are rounded to multiples of this
+SILVER_STEP = 50                # silver counts are rounded to multiples of this
 
 # Define a preface that explains the Astraltech's superiority
 ASTRALTECH_LORE = "Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable."
@@ -63,17 +70,24 @@ def crafting_cost(target_value):
     The ThingDefs set no MarketValue, so the game derives it from these ingredients
     (plus work); crafting an item and selling it can't turn a profit.
     All integer math, so a given target_value always maps to the same cost.
-    Components are rounded first; plasteel then covers the remaining value.
+    Components, gold and silver are rounded first; plasteel then covers the remaining value.
     """
     if not isinstance(target_value, int):
         raise TypeError(f"target_value must be an int, got {target_value!r}")
     components = max(COMPONENT_STEP, round_to_step(target_value * COMPONENT_COST_PERCENT,
                                                    100 * COMPONENT_SPACER_VALUE, COMPONENT_STEP))
-    remainder = target_value - components * COMPONENT_SPACER_VALUE
+    precious = target_value * PRECIOUS_METAL_PERCENT  # value in gold and silver, x100
+    gold = max(GOLD_STEP, round_to_step(precious * GOLD_SHARE_PERCENT,
+                                        100 * 100 * GOLD_VALUE, GOLD_STEP))
+    silver = max(SILVER_STEP, round_to_step(precious * (100 - GOLD_SHARE_PERCENT),
+                                            100 * 100 * SILVER_VALUE, SILVER_STEP))
+    remainder = (target_value - components * COMPONENT_SPACER_VALUE
+                 - gold * GOLD_VALUE - silver * SILVER_VALUE)
     if remainder < 0:
-        raise ValueError(f"target_value {target_value} is below the value of {components} advanced components")
+        raise ValueError(f"target_value {target_value} is below the value of {components} advanced components, "
+                         f"{gold} gold and {silver} silver")
     plasteel = max(PLASTEEL_STEP, round_to_step(remainder, PLASTEEL_VALUE, PLASTEEL_STEP))
-    return {"Plasteel": plasteel, "ComponentSpacer": components}
+    return {"Plasteel": plasteel, "ComponentSpacer": components, "Gold": gold, "Silver": silver}
 
 def write_xml_file(filename, content):
     relative_path = f"Astraltech/{filename}"

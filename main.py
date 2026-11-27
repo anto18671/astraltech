@@ -317,7 +317,7 @@ bionics_list = [
             "This implant not only increases mental clarity but also elevates social standing, making it an ideal upgrade for individuals in combat, diplomacy, or high-stress environments."
         ),
         part_efficiency=2.0,
-        target_value=4000,
+        target_value=8000,
         mass=6,
         body_part="Skull",
         replace_part=False,
@@ -339,7 +339,7 @@ bionics_list = [
             "intelligence, rapid information processing, and enhanced decision-making capabilities."
         ),
         part_efficiency=2.5,
-        target_value=11200,
+        target_value=22400,
         mass=2,
         replace_part=False,
         body_part="Brain",
@@ -371,7 +371,7 @@ bionics_list = [
                     "in real-time. By enhancing short-term memory and cognitive agility, this addon is ideal for users engaged in complex, "
                     "high-pressure decision-making, allowing them to juggle multiple tasks and data points effortlessly."
                 ),
-                target_value=5080,
+                target_value=10160,
                 additional_stats=[
                     Stat("Consciousness", 0.5, stat_type='capacity', mod_type='offset'),
                     Stat("WorkSpeedGlobal", 0.1, stat_type='stat', mod_type='offset'),
@@ -387,7 +387,7 @@ bionics_list = [
                     "calm and composed under the most stressful conditions. This addon promotes clarity of thought and "
                     "enhances social dynamics by eliminating erratic emotional shifts."
                 ),
-                target_value=2520,
+                target_value=5040,
                 additional_stats=[
                     Stat("NegotiationAbility", 0.5, stat_type='stat', mod_type='offset'),
                     Stat("TradePriceImprovement", 0.25, stat_type='stat', mod_type='offset'),
@@ -402,7 +402,7 @@ bionics_list = [
                     "With this addon, the user can seamlessly handle multiple tasks with minimal loss of efficiency, vastly "
                     "improving overall productivity."
                 ),
-                target_value=3360,
+                target_value=6720,
                 additional_stats=[
                     Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("WorkSpeedGlobal", 0.1, stat_type='stat', mod_type='offset'),
@@ -418,7 +418,7 @@ bionics_list = [
                     "faster reactions, and split-second calculations. It’s perfect for users engaged in high-stakes operations "
                     "or intense mental tasks."
                 ),
-                target_value=3400,
+                target_value=6800,
                 additional_stats=[
                     Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("GlobalLearningFactor", 0.5, stat_type='stat', mod_type='offset'),
@@ -434,7 +434,7 @@ bionics_list = [
                     "The Astraltech Psionic Resonator attunes the brain to the psychic field, amplifying the user's connection to the forces behind psycasting. "
                     "It vents neural heat at an impossible rate and deepens meditation, though the heightened sensitivity leaves the user more exposed to psychic disturbances."
                 ),
-                target_value=4200,
+                target_value=8400,
                 additional_stats=[
                     Stat("PsychicSensitivity", 0.5, stat_type='stat', mod_type='offset'),
                     Stat("PsychicEntropyRecoveryRate", 0.3, stat_type='stat', mod_type='offset'),
@@ -449,7 +449,7 @@ bionics_list = [
                     "The Astraltech Homeostasis Governor takes direct control of the brain's pain and fatigue signals, filtering them before they can overwhelm the user. "
                     "Wearers remain conscious through injuries that would drop a normal person and need far less sleep to stay sharp."
                 ),
-                target_value=3600,
+                target_value=7200,
                 additional_stats=[
                     Stat("PainShockThreshold", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("RestFallRateFactor", -0.3, stat_type='stat', mod_type='offset'),
@@ -463,7 +463,7 @@ bionics_list = [
                     "The Astraltech Reflex Targeting Core links the visual cortex directly to the motor system, cutting out the delay between seeing a target and firing on it. "
                     "Shots are lined up in a fraction of the usual time, with none of the recklessness of a trigger-happy shooter."
                 ),
-                target_value=4000,
+                target_value=8000,
                 additional_stats=[
                     Stat("AimingDelayFactor", -0.5, stat_type='stat', mod_type='offset'),
                     Stat("Sight", 0.5, stat_type='capacity', mod_type='offset'),
@@ -477,7 +477,7 @@ bionics_list = [
                     "The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapon handling, turning recovery, recoil control and follow-up strikes into pure reflex. "
                     "Ranged weapons cycle between shots and melee blows land in faster succession than any unaugmented fighter could manage."
                 ),
-                target_value=4400,
+                target_value=8800,
                 additional_stats=[
                     Stat("RangedCooldownFactor", -0.5, stat_type='stat', mod_type='offset'),
                     Stat("MeleeCooldownFactor", -0.25, stat_type='stat', mod_type='offset'),
@@ -495,7 +495,7 @@ bionics_list = [
             "improve reaction times, and increase accuracy in combat situations."
         ),
         part_efficiency=2.0,
-        target_value=3000,
+        target_value=6000,
         mass=1,
         body_part="Eye",
         replace_part=True,
@@ -511,7 +511,7 @@ bionics_list = [
                     "The Astraltech Targeting Enhancer improves the user’s ability to focus on targets and increases precision in combat. "
                     "With advanced tracking algorithms, this addon is ideal for sharpshooters and individuals in combat-heavy roles."
                 ),
-                target_value=2140,
+                target_value=4280,
                 additional_stats=[
                     Stat("Sight", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 2.0, stat_type='stat', mod_type='offset'),
@@ -524,7 +524,7 @@ bionics_list = [
                     "The Astraltech Motion Detection Module enhances the user’s ability to detect movement, significantly increasing their reaction time "
                     "in fast-paced environments. It provides an edge in combat by allowing the user to anticipate and respond to threats more quickly."
                 ),
-                target_value=2040,
+                target_value=4080,
                 additional_stats=[
                     Stat("Sight", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeHitChance", 4.0, stat_type='stat', mod_type='offset'),
@@ -542,7 +542,7 @@ bionics_list = [
             "With its otherworldly sound-processing capabilities, even the faintest whisper becomes clear as day."
         ),
         part_efficiency=2.0,
-        target_value=3200,
+        target_value=6400,
         mass=0.5,
         body_part="Ear",
         replace_part=True,
@@ -560,7 +560,7 @@ bionics_list = [
                     "The Astraltech Sound Amplifier grants its user the ability to hear sounds from impossible distances. "
                     "This addon enhances long-range auditory detection and allows the user to hear through solid obstacles as if they weren't there."
                 ),
-                target_value=2200,
+                target_value=4400,
                 additional_stats=[
                     Stat("Hearing", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 0.5, stat_type='stat', mod_type='offset'),
@@ -574,7 +574,7 @@ bionics_list = [
                     "The Astraltech Noise Filter eliminates all unwanted background noise, allowing the user to focus on crucial sounds with preternatural clarity. "
                     "In even the most chaotic environments, it filters out distractions, enhancing auditory perception to superhuman levels."
                 ),
-                target_value=1690,
+                target_value=3380,
                 additional_stats=[
                     Stat("Hearing", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeHitChance", 0.5, stat_type='stat', mod_type='offset'),
@@ -588,7 +588,7 @@ bionics_list = [
                     "The Astraltech Echo Locator utilizes impossible echolocation technology, granting the user an almost precognitive spatial awareness. "
                     "This addon provides unparalleled threat detection and environmental navigation, bordering on the supernatural."
                 ),
-                target_value=2140,
+                target_value=4280,
                 additional_stats=[
                     Stat("Hearing", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("Sight", 0.1, stat_type='capacity', mod_type='offset'),
@@ -606,7 +606,7 @@ bionics_list = [
             "Users can track scents across vast distances and even detect emotional states through pheromone analysis."
         ),
         part_efficiency=2.0,
-        target_value=2200,
+        target_value=4400,
         mass=0.3,
         body_part="Nose",
         replace_part=True,
@@ -625,7 +625,7 @@ bionics_list = [
             "It provides flawless articulation in any language, enhanced persuasive abilities."
         ),
         part_efficiency=1.25,
-        target_value=3560,
+        target_value=7120,
         mass=0.8,
         body_part="Jaw",
         replace_part=True,
@@ -645,7 +645,7 @@ bionics_list = [
             "This implant elevates the user's physical capabilities to mythical levels, making them a force to be reckoned with in any situation."
         ),
         part_efficiency=1.75,
-        target_value=3800,
+        target_value=7600,
         mass=2,
         body_part="Neck",
         replace_part=False,
@@ -665,7 +665,7 @@ bionics_list = [
             "while its indestructible construction ensures unmatched durability in even the most extreme situations."
         ),
         part_efficiency=2.5,
-        target_value=5900,
+        target_value=11800,
         mass=4,
         body_part="Shoulder",
         damage_multiplier=2.5,
@@ -690,7 +690,7 @@ bionics_list = [
                     "structural integrity and power output of bionic arms, enabling strength beyond mortal comprehension and "
                     "unbreakable resilience in even the most extreme environments."
                 ),
-                target_value=3700,
+                target_value=7400,
                 additional_stats=[
                     Stat("Manipulation", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDPS", 0.25, stat_type='stat', mod_type='offset'),
@@ -707,7 +707,7 @@ bionics_list = [
             "Wearers move with preternatural grace, maintain perfect balance in any situation, and possess flexibility that defies biological limitations."
         ),
         part_efficiency=2.5,
-        target_value=6240,
+        target_value=12480,
         mass=6,
         body_part="Spine",
         replace_part=True,
@@ -725,7 +725,7 @@ bionics_list = [
                     "The Astraltech Posture Enhancer perfects the user's body alignment, eliminating strain during any movement and granting limitless endurance. "
                     "This addon ensures flawless posture for any task, offering superhuman comfort and efficiency in all physical endeavors."
                 ),
-                target_value=4080,
+                target_value=8160,
                 additional_stats=[
                     Stat("Manipulation", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("PawnBeauty", 1.0, stat_type='stat', mod_type='offset'),
@@ -739,7 +739,7 @@ bionics_list = [
                     "The Astraltech Stability Module grants supernatural core stability, allowing the user to perform even the most delicate tasks with perfect accuracy and control. "
                     "It renders the user nearly immune to knockdowns and dramatically improves overall physical performance."
                 ),
-                target_value=4200,
+                target_value=8400,
                 additional_stats=[
                     Stat("Manipulation", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 3.0, stat_type='stat', mod_type='offset'),
@@ -752,7 +752,7 @@ bionics_list = [
                     "The Astraltech Agility Booster elevates the user's agility to superhuman levels, enabling movements faster than the eye can track and instantaneous combat responses. "
                     "This addon dramatically enhances reflexes and coordination, making the user seem to bend the laws of physics in fast-paced environments."
                 ),
-                target_value=4700,
+                target_value=9400,
                 additional_stats=[
                     Stat("Moving", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDodgeChance", 2.0, stat_type='stat', mod_type='offset'),
@@ -768,7 +768,7 @@ bionics_list = [
             "With its advanced energy-dispersing reinforcement, it renders the user nearly invulnerable to physical trauma, offering an unprecedented level of defense in combat situations."
         ),
         part_efficiency=2.0,
-        target_value=3720,
+        target_value=7440,
         mass=5,
         body_part="Ribcage",
         replace_part=True,
@@ -787,7 +787,7 @@ bionics_list = [
             "The implant's exotic technology ensures superhuman physical performance, seemingly limitless endurance, and rapid healing in any situation."
         ),
         part_efficiency=2.0,
-        target_value=7100,
+        target_value=14200,
         mass=8,
         body_part="Torso",
         replace_part=False,
@@ -807,7 +807,7 @@ bionics_list = [
                     "The Astraltech Resilience Enhancer dramatically improves the user's overall toughness, allowing them to shrug off damage that would incapacitate or kill a normal human. "
                     "This addon grants near-superhuman physical endurance, making the user almost impervious to harsh conditions and physical trauma."
                 ),
-                target_value=3700,
+                target_value=7400,
                 additional_stats=[
                     Stat("ArmorRating_Sharp", 0.4, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
@@ -821,7 +821,7 @@ bionics_list = [
                     "The Astraltech Core Stabilizer perfects the user's internal balance and core strength, dramatically improving movement efficiency and virtually eliminating energy expenditure during physical tasks. "
                     "This addon is essential for those who need to perform at peak levels indefinitely."
                 ),
-                target_value=4280,
+                target_value=8560,
                 additional_stats=[
                     Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("Manipulation", 0.2, stat_type='capacity', mod_type='offset'),
@@ -834,7 +834,7 @@ bionics_list = [
                     "The Astraltech Durability Matrix exponentially reinforces the torso's structural integrity, providing near-invulnerability to physical damage. "
                     "This addon ensures unparalleled survivability in combat situations, as the body becomes resistant to all but the most catastrophic injuries."
                 ),
-                target_value=3800,
+                target_value=7600,
                 additional_stats=[
                     Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
@@ -848,7 +848,7 @@ bionics_list = [
                     "The Astraltech Metabolic Regulator perfects the user's metabolism, optimizing energy utilization to such a degree that fatigue becomes nearly non-existent. "
                     "This addon is crucial for individuals requiring perpetual physical exertion without any loss in stamina or endurance."
                 ),
-                target_value=3700,
+                target_value=7400,
                 additional_stats=[
                     Stat("Moving", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
@@ -861,7 +861,7 @@ bionics_list = [
                     "The Astraltech Internal Shielding creates an energy barrier that absorbs and dissipates impacts, dramatically reducing the severity of injuries. "
                     "This addon is invaluable in combat situations, where it can mean the difference between walking away unscathed and critical injury."
                 ),
-                target_value=4400,
+                target_value=8800,
                 additional_stats=[
                     Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.1, stat_type='stat', mod_type='offset'),
@@ -877,7 +877,7 @@ bionics_list = [
                     "It redefines the body's proportions, enhancing muscle tone and symmetry to create an ideal form. "
                     "This addon dramatically improves physical appearance, making the user exceptionally attractive."
                 ),
-                target_value=4520,
+                target_value=9040,
                 additional_stats=[
                     Stat("PawnBeauty", 2.0, stat_type='stat', mod_type='offset'),
                     Stat("SocialImpact", 0.5, stat_type='stat', mod_type='offset'),
@@ -891,7 +891,7 @@ bionics_list = [
                     "It eliminates imperfections, scars, and signs of aging, granting flawless and radiant skin. "
                     "This addon significantly enhances the user's appearance and social presence."
                 ),
-                target_value=4320,
+                target_value=8640,
                 additional_stats=[
                     Stat("ArmorRating_Sharp", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Heat", 0.2, stat_type='stat', mod_type='offset'),
@@ -909,7 +909,7 @@ bionics_list = [
             "It provides seemingly limitless stamina, complete immunity to fatigue, and superhuman physical performance, allowing the user to maintain peak activity levels indefinitely."
         ),
         part_efficiency=2.0,
-        target_value=8000,
+        target_value=16000,
         mass=2,
         body_part="Heart",
         replace_part=True,
@@ -926,7 +926,7 @@ bionics_list = [
                     "The Astraltech Cardio Boost is an advanced addon that further enhances the heart's capabilities beyond comprehension. "
                     "This addon eliminates the concept of physical exhaustion, allowing the user to perform at peak levels continuously without any decline in performance."
                 ),
-                target_value=6100,
+                target_value=12200,
                 additional_stats=[
                     Stat("BloodPumping", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
@@ -942,7 +942,7 @@ bionics_list = [
             "It allows for superhuman stamina and endurance, providing near-invulnerability to suffocation and unparalleled performance in any atmosphere."
         ),
         part_efficiency=2.0,
-        target_value=6000,
+        target_value=12000,
         mass=2,
         body_part="Lung",
         replace_part=True,
@@ -960,7 +960,7 @@ bionics_list = [
             "It grants near-immunity to poisons and illnesses, while dramatically enhancing overall vitality and resilience."
         ),
         part_efficiency=2.0,
-        target_value=3600,
+        target_value=7200,
         mass=1.5,
         body_part="Kidney",
         replace_part=True,
@@ -977,7 +977,7 @@ bionics_list = [
             "It grants the user virtual immunity to toxins and alcohol while dramatically accelerating healing and providing unmatched resilience to diseases."
         ),
         part_efficiency=2.0,
-        target_value=4840,
+        target_value=9680,
         mass=3,
         body_part="Liver",
         replace_part=True,
@@ -994,7 +994,7 @@ bionics_list = [
             "It allows for near-perfect metabolic efficiency, dramatically reducing food requirements while maximizing energy output and physical endurance."
         ),
         part_efficiency=2.0,
-        target_value=4120,
+        target_value=8240,
         mass=3,
         body_part="Stomach",
         replace_part=True,
@@ -1010,7 +1010,7 @@ bionics_list = [
                     "The Astraltech Metabolic Optimizer pushes the stomach's capabilities to near-magical levels. "
                     "This addon allows the user to extract maximum energy from minimal food, virtually eliminating fatigue and granting seemingly limitless endurance."
                 ),
-                target_value=3760,
+                target_value=7520,
                 additional_stats=[
                     Stat("BloodFiltration", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
@@ -1026,7 +1026,7 @@ bionics_list = [
             "It provides supernatural core stability and lower body strength, allowing for inhuman endurance, agility, and resilience in any physical endeavor."
         ),
         part_efficiency=2.5,
-        target_value=6280,
+        target_value=12560,
         mass=7,
         body_part="Pelvis",
         replace_part=True,
@@ -1045,7 +1045,7 @@ bionics_list = [
             "and superhuman jumping abilities, redefining the limits of mobility and athletic performance."
         ),
         part_efficiency=2.5,
-        target_value=6500,
+        target_value=13000,
         mass=5,
         body_part="Leg",
         replace_part=True,
@@ -1061,7 +1061,7 @@ bionics_list = [
                     "The Astraltech Knee Enhancement integrates otherworldly technology to push the capabilities of bionic legs beyond imagination. "
                     "It grants the user near-perfect agility, allowing for instantaneous direction changes and providing seemingly limitless endurance."
                 ),
-                target_value=3900,
+                target_value=7800,
                 additional_stats=[
                     Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDodgeChance", 0.5, stat_type='stat', mod_type='offset'),
