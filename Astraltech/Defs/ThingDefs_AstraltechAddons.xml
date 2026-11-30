@@ -30,6 +30,9 @@ The Astraltech Working Memory Augmentation drastically improves the brain's capa
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -68,6 +71,9 @@ The Astraltech Emotional Regulator stabilizes emotional responses, ensuring that
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -106,6 +112,9 @@ The Astraltech Cognitive Synchronizer tunes brainwave patterns to enhance focus 
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -144,6 +153,9 @@ The Astraltech Rapid Thought Accelerator boosts the brain’s processing speed, 
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -182,6 +194,9 @@ The Astraltech Psionic Resonator attunes the brain to the psychic field, amplify
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -220,6 +235,9 @@ The Astraltech Homeostasis Governor takes direct control of the brain's pain and
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -258,6 +276,9 @@ The Astraltech Reflex Targeting Core links the visual cortex directly to the mot
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -296,6 +317,9 @@ The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapo
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -334,6 +358,9 @@ The Astraltech Targeting Enhancer improves the user’s ability to focus on targ
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -372,6 +399,9 @@ The Astraltech Motion Detection Module enhances the user’s ability to detect m
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -410,6 +440,9 @@ The Astraltech Sound Amplifier grants its user the ability to hear sounds from i
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -448,6 +481,9 @@ The Astraltech Noise Filter eliminates all unwanted background noise, allowing t
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -486,6 +522,9 @@ The Astraltech Echo Locator utilizes impossible echolocation technology, grantin
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -524,6 +563,9 @@ Engineered with otherworldly precision, the Astraltech Shoulder Reinforcement dr
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -562,6 +604,9 @@ The Astraltech Posture Enhancer perfects the user's body alignment, eliminating 
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -600,6 +645,9 @@ The Astraltech Stability Module grants supernatural core stability, allowing the
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -638,6 +686,9 @@ The Astraltech Agility Booster elevates the user's agility to superhuman levels,
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -676,6 +727,9 @@ The Astraltech Resilience Enhancer dramatically improves the user's overall toug
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -714,6 +768,9 @@ The Astraltech Core Stabilizer perfects the user's internal balance and core str
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -752,6 +809,9 @@ The Astraltech Durability Matrix exponentially reinforces the torso's structural
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -790,6 +850,9 @@ The Astraltech Metabolic Regulator perfects the user's metabolism, optimizing en
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -828,6 +891,9 @@ The Astraltech Internal Shielding creates an energy barrier that absorbs and dis
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -866,6 +932,9 @@ The Astraltech Shaper is an advanced implant that sculpts the user's physique to
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -904,6 +973,9 @@ The Astraltech Skin Enhancer rejuvenates and perfects the user's skin at the cel
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -942,6 +1014,9 @@ The Astraltech Cardio Boost is an advanced addon that further enhances the heart
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -980,6 +1055,9 @@ The Astraltech Metabolic Optimizer pushes the stomach's capabilities to near-mag
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -1018,6 +1096,9 @@ The Astraltech Knee Enhancement integrates otherworldly technology to push the c
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>

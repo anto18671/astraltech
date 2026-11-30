@@ -1,5 +1,5 @@
 from .utils import (VALID_STATS, VALID_CAPACITIES, ASTRALTECH_LORE, ADDON_WORK_TO_MAKE,
-                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, crafting_cost)
+                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, crafting_cost)
 import xml.etree.ElementTree as ET
 import xml.dom.minidom
 
@@ -77,9 +77,13 @@ class Addon:
             cost_list.append(self.generate_xml_element(thing, str(count)))
         root.append(cost_list)
 
-        # Merges into the recipeMaker inherited from BodyPartBionicBase (fabrication bench)
+        # Merges into the recipeMaker inherited from BodyPartBionicBase; recipeUsers replaces the
+        # inherited fabrication bench so the Astraltech workbench is the only place to craft it
         recipe_maker = self.generate_xml_element("recipeMaker")
         recipe_maker.append(self.generate_xml_element("researchPrerequisite", RESEARCH_DEF_NAME))
+        recipe_users = self.generate_xml_element("recipeUsers", attrib={"Inherit": "false"})
+        recipe_users.append(self.generate_xml_element("li", WORKBENCH_DEF_NAME))
+        recipe_maker.append(recipe_users)
         skill_requirements = self.generate_xml_element("skillRequirements")
         skill_requirements.append(self.generate_xml_element("Crafting", str(CRAFTING_SKILL_REQUIRED)))
         recipe_maker.append(skill_requirements)

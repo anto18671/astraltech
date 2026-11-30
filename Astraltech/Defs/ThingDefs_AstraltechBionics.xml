@@ -31,6 +31,9 @@ The Astraltech Skull is a highly advanced cranial implant designed to provide su
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -70,6 +73,9 @@ The Astraltech Brain is a pinnacle of neurotechnology, vastly expanding cognitiv
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -109,6 +115,9 @@ The Astraltech Eye is a cutting-edge bionic implant designed to vastly improve v
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -148,6 +157,9 @@ The Astraltech Ear is a marvel of auditory enhancement, granting its user unpara
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -187,6 +199,9 @@ The Astraltech Nose is an olfactory marvel that transcends normal sensory limits
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -226,6 +241,9 @@ The Astraltech Jaw is a pinnacle of oral enhancement, granting its user unparall
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -265,6 +283,9 @@ The Astraltech Neck is a marvel of biomechanical engineering, offering superhuma
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -304,6 +325,9 @@ The Astraltech Arm represents the pinnacle of prosthetic engineering, offering s
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -343,6 +367,9 @@ The Astraltech Spine is a revolutionary bionic implant that redefines human phys
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -382,6 +409,9 @@ The Astraltech Ribcage is an impenetrable bionic implant that redefines the conc
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -421,6 +451,9 @@ The Astraltech Torso is a marvel of biotechnology that completely redefines huma
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -460,6 +493,9 @@ The Astraltech Heart is a revolutionary cardiovascular system that transcends th
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -499,6 +535,9 @@ The Astraltech Lung is a revolutionary respiratory enhancement that defies the l
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -538,6 +577,9 @@ The Astraltech Kidney is an unparalleled filtration system that revolutionizes t
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -577,6 +619,9 @@ The Astraltech Liver is a marvel of biotechnology, providing unimaginable detoxi
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -616,6 +661,9 @@ The Astraltech Stomach is a revolutionary digestive system that redefines the li
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -655,6 +703,9 @@ The Astraltech Pelvis is a groundbreaking implant that redefines human biomechan
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>
@@ -694,6 +745,9 @@ The Astraltech Leg is a marvel of bionic engineering that transcends human locom
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
+    <recipeUsers Inherit="false">
+      <li>AST_AstraltechWorkbench</li>
+    </recipeUsers>
     <skillRequirements>
       <Crafting>10</Crafting>
     </skillRequirements>

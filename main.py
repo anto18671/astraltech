@@ -1,4 +1,4 @@
-from modules.utils import write_xml_file, write_published_file_id, generate_about_xml, generate_language_keys, generate_research_xml
+from modules.utils import write_xml_file, write_published_file_id, generate_about_xml, generate_language_keys, generate_research_xml, generate_workbench_xml
 from modules.backstory import Backstory
 from modules.bionics import Bionic
 from modules.addons import Addon
@@ -1083,6 +1083,7 @@ def main():
     write_xml_file("About/About.xml", generate_about_xml())
     write_xml_file("Languages/English/Keyed/Astraltech_Keys.xml", generate_language_keys())
     write_xml_file("Defs/ResearchProjectDefs_Astraltech.xml", generate_research_xml())
+    write_xml_file("Defs/ThingDefs_AstraltechWorkbench.xml", generate_workbench_xml())
 
     # Initialize counters
     adult_backstory_count = 0

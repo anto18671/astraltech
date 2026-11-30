@@ -20,6 +20,17 @@ PLASTEEL_STEP = 10              # plasteel counts are rounded to multiples of th
 GOLD_STEP = 10                  # gold counts are rounded to multiples of this
 SILVER_STEP = 50                # silver counts are rounded to multiples of this
 
+WORKBENCH_DEF_NAME = "AST_AstraltechWorkbench"  # the only bench that can craft Astraltech parts
+WORKBENCH_SIZE = (6, 3)
+WORKBENCH_TEX_PATH = "Things/Building/Production/FabricationBench"  # vanilla art used as a placeholder
+WORKBENCH_DRAW_SIZE = (8.4, 6)  # vanilla fabrication bench draws (7,4) over 5x2; scaled to cover 6x3
+WORKBENCH_INTERACTION_OFFSET = (0, 0, -2)  # the cell just in front of a 3-deep bench
+WORKBENCH_WORK_TO_BUILD = 15000
+WORKBENCH_MAX_HIT_POINTS = 500
+WORKBENCH_POWER_CONSUMPTION = 600
+WORKBENCH_CONSTRUCTION_SKILL = 8
+WORKBENCH_COST = {"Steel": 300, "Plasteel": 150, "ComponentSpacer": 8, "Gold": 50}
+
 # Define a preface that explains the Astraltech's superiority
 ASTRALTECH_LORE = "Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable."
 
@@ -144,7 +155,7 @@ def generate_research_xml():
         "  <ResearchProjectDef>\n"
         f"    <defName>{RESEARCH_DEF_NAME}</defName>\n"
         "    <label>astraltech bionics</label>\n"
-        "    <description>Decode fragments of Astraltech design to fabricate implants and addons that surpass even archotech parts. Requires a skilled doctor to attach.</description>\n"
+        "    <description>Decode fragments of Astraltech design and build the Astraltech workbench, the only place implants and addons that surpass even archotech parts can be fabricated. Requires a skilled doctor to attach.</description>\n"
         f"    <baseCost>{RESEARCH_BASE_COST}</baseCost>\n"
         "    <techLevel>Spacer</techLevel>\n"
         "    <prerequisites>\n"
@@ -159,6 +170,92 @@ def generate_research_xml():
         "    <researchViewX>0</researchViewX>\n"
         "    <researchViewY>0</researchViewY>\n"
         "  </ResearchProjectDef>\n"
+        "</Defs>"
+    )
+
+
+def generate_workbench_xml():
+    # Modeled on the vanilla FabricationBench. Bionic and addon recipes point their recipeUsers here,
+    # so no other bench can craft them; ThingDefs are rotatable by default.
+    size_x, size_z = WORKBENCH_SIZE
+    draw_x, draw_z = WORKBENCH_DRAW_SIZE
+    offset_x, offset_y, offset_z = WORKBENCH_INTERACTION_OFFSET
+    cost_list = "".join(f"      <{thing}>{count}</{thing}>\n" for thing, count in WORKBENCH_COST.items())
+    return (
+        """<?xml version="1.0" encoding="utf-8"?>\n"""
+        "<Defs>\n"
+        "  <ThingDef ParentName=\"BenchBase\">\n"
+        f"    <defName>{WORKBENCH_DEF_NAME}</defName>\n"
+        "    <label>astraltech workbench</label>\n"
+        "    <description>A sprawling workbench fitted with reverse-engineered Astraltech tooling. It is the only workbench able to fabricate Astraltech implants and addons.</description>\n"
+        "    <thingClass>Building_WorkTable</thingClass>\n"
+        "    <altitudeLayer>Building</altitudeLayer>\n"
+        "    <passability>PassThroughOnly</passability>\n"
+        "    <pathCost>50</pathCost>\n"
+        "    <statBases>\n"
+        f"      <MaxHitPoints>{WORKBENCH_MAX_HIT_POINTS}</MaxHitPoints>\n"
+        f"      <WorkToBuild>{WORKBENCH_WORK_TO_BUILD}</WorkToBuild>\n"
+        "      <Flammability>0.5</Flammability>\n"
+        "    </statBases>\n"
+        "    <minifiedDef />\n"
+        "    <thingCategories Inherit=\"false\" />\n"
+        f"    <size>({size_x},{size_z})</size>\n"
+        "    <rotatable>true</rotatable>\n"
+        "    <costList>\n"
+        f"{cost_list}"
+        "    </costList>\n"
+        "    <comps>\n"
+        "      <li Class=\"CompProperties_AffectedByFacilities\">\n"
+        "        <linkableFacilities>\n"
+        "          <li>ToolCabinet</li>\n"
+        "        </linkableFacilities>\n"
+        "      </li>\n"
+        "      <li Class=\"CompProperties_Power\">\n"
+        "        <compClass>CompPowerTrader</compClass>\n"
+        f"        <basePowerConsumption>{WORKBENCH_POWER_CONSUMPTION}</basePowerConsumption>\n"
+        "        <shortCircuitInRain>true</shortCircuitInRain>\n"
+        "      </li>\n"
+        "      <li Class=\"CompProperties_Flickable\"/>\n"
+        "      <li Class=\"CompProperties_Breakdownable\"/>\n"
+        "    </comps>\n"
+        "    <graphicData>\n"
+        f"      <texPath>{WORKBENCH_TEX_PATH}</texPath>\n"
+        "      <graphicClass>Graphic_Multi</graphicClass>\n"
+        "      <shaderType>CutoutComplex</shaderType>\n"
+        f"      <drawSize>({draw_x},{draw_z})</drawSize>\n"
+        "      <damageData>\n"
+        "        <cornerTL>Damage/Corner</cornerTL>\n"
+        "        <cornerTR>Damage/Corner</cornerTR>\n"
+        "        <cornerBL>Damage/Corner</cornerBL>\n"
+        "        <cornerBR>Damage/Corner</cornerBR>\n"
+        "      </damageData>\n"
+        "    </graphicData>\n"
+        "    <castEdgeShadows>true</castEdgeShadows>\n"
+        "    <staticSunShadowHeight>0.20</staticSunShadowHeight>\n"
+        "    <inspectorTabs>\n"
+        "      <li>ITab_Bills</li>\n"
+        "    </inspectorTabs>\n"
+        "    <building>\n"
+        "      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>\n"
+        "      <workTableRoomRole>Workshop</workTableRoomRole>\n"
+        "      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>\n"
+        "    </building>\n"
+        "    <fillPercent>0.5</fillPercent>\n"
+        f"    <interactionCellOffset>({offset_x},{offset_y},{offset_z})</interactionCellOffset>\n"
+        "    <hasInteractionCell>true</hasInteractionCell>\n"
+        "    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>\n"
+        "    <designationCategory>Production</designationCategory>\n"
+        "    <uiOrder>2531</uiOrder>\n"
+        "    <surfaceType>Item</surfaceType>\n"
+        f"    <constructionSkillPrerequisite>{WORKBENCH_CONSTRUCTION_SKILL}</constructionSkillPrerequisite>\n"
+        "    <placeWorkers>\n"
+        "      <li>PlaceWorker_ShowFacilitiesConnections</li>\n"
+        "      <li>PlaceWorker_PreventInteractionSpotOverlap</li>\n"
+        "    </placeWorkers>\n"
+        "    <researchPrerequisites>\n"
+        f"      <li>{RESEARCH_DEF_NAME}</li>\n"
+        "    </researchPrerequisites>\n"
+        "  </ThingDef>\n"
         "</Defs>"
     )
 

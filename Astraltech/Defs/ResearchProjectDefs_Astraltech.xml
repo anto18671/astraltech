@@ -9,7 +9,7 @@
   <ResearchProjectDef>
     <defName>AST_AstraltechBionics</defName>
     <label>astraltech bionics</label>
-    <description>Decode fragments of Astraltech design to fabricate implants and addons that surpass even archotech parts. Requires a skilled doctor to attach.</description>
+    <description>Decode fragments of Astraltech design and build the Astraltech workbench, the only place implants and addons that surpass even archotech parts can be fabricated. Requires a skilled doctor to attach.</description>
     <baseCost>10000</baseCost>
     <techLevel>Spacer</techLevel>
     <prerequisites>
