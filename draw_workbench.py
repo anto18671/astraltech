@@ -210,7 +210,8 @@ CRADLE_RADIUS = 0.68
 ARM_BASE = (1.15, 1.6)
 ARM_ELBOW = (1.7, 1.3, 1.0)
 ARM_TIP = (2.32, 1.72, 0.68)
-CONSOLE = (4.2, 1.05, 5.65, 2.65)
+CONSOLE = (4.55, 1.33, 5.45, 2.37)  # screen and keypad are laid out inside this rect
+CONSOLE_KEYS = (4, 3)               # keypad columns, rows
 TRAY = (0.35, 2.1, 1.85, 2.75)
 
 
@@ -288,18 +289,35 @@ def draw_arm(p):
 
 
 def draw_console(p):
-    z = BODY_HEIGHT + 0.02 + 0.1
-    p.box(CONSOLE, BODY_HEIGHT + 0.02, 0.1, HOUSING_TOP, HOUSING_FACE, radius=0.06)
-    p.flat_rect((4.32, 1.15, 5.53, 1.85), z, (24, 60, 72), radius=0.03, glow=CYAN + (110,))
-    for i, length in enumerate((0.9, 0.6, 0.75, 0.4, 0.8)):
-        v = 1.26 + i * 0.12
-        p.flat_line((4.42, v), (4.42 + length, v), z, CYAN, 0.025, glow=True)
-    for row in range(3):
-        for col in range(6):
-            u0 = 4.36 + col * 0.19
-            v0 = 2.0 + row * 0.18
-            lit = (row, col) in ((0, 1), (1, 4), (2, 2))
-            p.flat_rect((u0, v0, u0 + 0.15, v0 + 0.13), z, CYAN if lit else SILVER_FACE, radius=0.015,
+    u0, v0, u1, v1 = CONSOLE
+    z0 = BODY_HEIGHT + 0.02
+    h = 0.08
+    z = z0 + h
+    margin = 0.07
+    p.box(CONSOLE, z0, h, HOUSING_TOP, HOUSING_FACE, radius=0.05)
+    # Screen on the back half, with a few lines of readout
+    screen_v1 = v0 + (v1 - v0) * 0.5
+    p.flat_rect((u0 + margin, v0 + margin, u1 - margin, screen_v1), z, (24, 60, 72), radius=0.025,
+                glow=CYAN + (110,))
+    text_u0 = u0 + margin + 0.05
+    text_width = (u1 - u0) - 2 * margin - 0.1
+    readout = (0.85, 0.55, 0.7, 0.4)
+    spacing = (screen_v1 - v0 - margin - 0.08) / (len(readout) - 1)
+    for i, fraction in enumerate(readout):
+        v = v0 + margin + 0.04 + i * spacing
+        p.flat_line((text_u0, v), (text_u0 + text_width * fraction, v), z, CYAN, 0.018, glow=True)
+    # Keypad on the front half
+    cols, rows = CONSOLE_KEYS
+    gap = 0.03
+    pad_u0, pad_v0, pad_u1, pad_v1 = u0 + margin, screen_v1 + 0.06, u1 - margin, v1 - margin
+    key_u = (pad_u1 - pad_u0 - gap * (cols - 1)) / cols
+    key_v = (pad_v1 - pad_v0 - gap * (rows - 1)) / rows
+    for row in range(rows):
+        for col in range(cols):
+            ku = pad_u0 + col * (key_u + gap)
+            kv = pad_v0 + row * (key_v + gap)
+            lit = (row, col) in ((0, 1), (1, 3), (2, 0))
+            p.flat_rect((ku, kv, ku + key_u, kv + key_v), z, CYAN if lit else SILVER_FACE, radius=0.012,
                         glow=CYAN + (255,) if lit else None)
 
 
