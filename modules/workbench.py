@@ -1,18 +1,17 @@
-"""Draws the Astraltech workbench textures (north, east, south, west) into assets/workbench/.
+"""Draws the Astraltech workbench textures (north, east, south, west) at the def's texPath.
 
 The bench is laid out once in local coordinates: u runs along its 6-cell length, v across its
 3-cell depth (v = 0 is the back, v = 3 the working edge where the pawn stands). Each rotation maps
 that layout onto the screen and projects heights upward, so every view shows the same bench.
 """
+from .utils import WORKBENCH_SIZE, WORKBENCH_TEX_PATH
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 import math
 import os
 
 # Config
-OUTPUT_DIR = "assets/workbench"
-OUTPUT_NAME = "AstraltechWorkbench"
-BENCH_LENGTH = 6                # cells along u
-BENCH_DEPTH = 3                 # cells along v
+OUTPUT_PREFIX = f"Astraltech/Textures/{WORKBENCH_TEX_PATH}"  # + _north.png etc.
+BENCH_LENGTH, BENCH_DEPTH = WORKBENCH_SIZE  # cells along u, cells along v
 PIXELS_PER_CELL = 128           # final texture resolution
 SUPERSAMPLE = 4                 # drawn this many times larger, then downscaled for anti-aliasing
 PAD = 0.04                      # empty border around the bench, in cells
@@ -359,13 +358,9 @@ def render(rotation):
     return painter.finish()
 
 
-def main():
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
+def generate_workbench_textures():
+    os.makedirs(os.path.dirname(OUTPUT_PREFIX), exist_ok=True)
     for rotation in ROTATIONS:
-        path = os.path.join(OUTPUT_DIR, f"{OUTPUT_NAME}_{rotation}.png")
+        path = f"{OUTPUT_PREFIX}_{rotation}.png"
         render(rotation).save(path)
-        print(f"{path} written.")
-
-
-if __name__ == "__main__":
-    main()
+        print(f"{path} generated successfully.")

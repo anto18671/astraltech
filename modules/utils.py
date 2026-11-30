@@ -22,7 +22,7 @@ SILVER_STEP = 50                # silver counts are rounded to multiples of this
 
 WORKBENCH_DEF_NAME = "AST_AstraltechWorkbench"  # the only bench that can craft Astraltech parts
 WORKBENCH_SIZE = (6, 3)
-WORKBENCH_TEX_PATH = "Things/Building/Production/AstraltechWorkbench"  # _north/_east/_south/_west, see draw_workbench.py
+WORKBENCH_TEX_PATH = "Things/Building/Production/AstraltechWorkbench"  # _north/_east/_south/_west, drawn by modules/workbench.py
 WORKBENCH_DRAW_SIZE = (6, 3)    # the textures cover exactly the footprint
 WORKBENCH_INTERACTION_OFFSET = (0, 0, -2)  # the cell just in front of a 3-deep bench
 WORKBENCH_WORK_TO_BUILD = 15000

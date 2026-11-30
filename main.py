@@ -3,6 +3,7 @@ from modules.backstory import Backstory
 from modules.bionics import Bionic
 from modules.addons import Addon
 from modules.stats import Stat
+from modules.workbench import generate_workbench_textures
 import shutil
 import os
 
@@ -1166,11 +1167,8 @@ def main():
     shutil.copy2(bionics_texture_source, bionics_texture_destination)
     shutil.copy2(addons_texture_source, addons_texture_destination)
 
-    # Copy the workbench textures, one per rotation (drawn by draw_workbench.py)
-    workbench_texture_destination = "Astraltech/Textures/Things/Building/Production"
-    os.makedirs(workbench_texture_destination, exist_ok=True)
-    for rotation in ["north", "east", "south", "west"]:
-        shutil.copy2(f"assets/workbench/AstraltechWorkbench_{rotation}.png", workbench_texture_destination)
+    # Draw the workbench textures, one per rotation
+    generate_workbench_textures()
 
     # Copy the Steam Workshop image
     steam_image_source = "assets/steam.png"
