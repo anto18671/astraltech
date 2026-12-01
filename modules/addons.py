@@ -1,5 +1,5 @@
 from .utils import (VALID_STATS, VALID_CAPACITIES, ASTRALTECH_LORE, ADDON_WORK_TO_MAKE,
-                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, crafting_cost)
+                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, crafting_cost, market_value)
 import xml.etree.ElementTree as ET
 import xml.dom.minidom
 
@@ -57,7 +57,8 @@ class Addon:
         root.append(graphic_data)
 
         stat_bases = self.generate_xml_element("statBases")
-        # No MarketValue: the game derives it from costList + WorkToMake
+        # Fixed MarketValue, so the game doesn't derive it from costList + WorkToMake
+        stat_bases.append(self.generate_xml_element("MarketValue", str(market_value(self.target_value))))
         stat_bases.append(self.generate_xml_element("WorkToMake", str(ADDON_WORK_TO_MAKE)))
         root.append(stat_bases)
 

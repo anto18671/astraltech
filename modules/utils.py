@@ -19,6 +19,8 @@ COMPONENT_STEP = 5              # component counts are rounded to multiples of t
 PLASTEEL_STEP = 10              # plasteel counts are rounded to multiples of this
 GOLD_STEP = 10                  # gold counts are rounded to multiples of this
 SILVER_STEP = 50                # silver counts are rounded to multiples of this
+MARKET_VALUE_PERCENT = 125      # MarketValue as % of target_value; the crafting cost stays at target_value
+MARKET_VALUE_STEP = 500         # MarketValue is rounded to multiples of this
 
 WORKBENCH_DEF_NAME = "AST_AstraltechWorkbench"  # the only bench that can craft Astraltech parts
 WORKBENCH_SIZE = (6, 3)
@@ -78,8 +80,8 @@ def round_to_step(numerator, denominator, step):
 def crafting_cost(target_value):
     """Ingredients whose vanilla market value adds up to target_value.
 
-    The ThingDefs set no MarketValue, so the game derives it from these ingredients
-    (plus work); crafting an item and selling it can't turn a profit.
+    The ThingDefs set their MarketValue separately (see market_value), so changing it
+    leaves these ingredients alone.
     All integer math, so a given target_value always maps to the same cost.
     Components, gold and silver are rounded first; plasteel then covers the remaining value.
     """
@@ -99,6 +101,10 @@ def crafting_cost(target_value):
                          f"{gold} gold and {silver} silver")
     plasteel = max(PLASTEEL_STEP, round_to_step(remainder, PLASTEEL_VALUE, PLASTEEL_STEP))
     return {"Plasteel": plasteel, "ComponentSpacer": components, "Gold": gold, "Silver": silver}
+
+def market_value(target_value):
+    """MARKET_VALUE_PERCENT of target_value, rounded half up to MARKET_VALUE_STEP."""
+    return round_to_step(target_value * MARKET_VALUE_PERCENT, 100, MARKET_VALUE_STEP)
 
 def write_xml_file(filename, content):
     relative_path = f"Astraltech/{filename}"
