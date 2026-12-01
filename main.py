@@ -378,6 +378,7 @@ bionics_list = [
                     Stat("WorkSpeedGlobal", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("GlobalLearningFactor", 1.0, stat_type='stat', mod_type='offset'),
                     Stat("ResearchSpeed", 1.0, stat_type='stat', mod_type='offset'),
+                    Stat("MedicalSurgerySuccessChance", 0.2, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -393,6 +394,7 @@ bionics_list = [
                     Stat("NegotiationAbility", 0.5, stat_type='stat', mod_type='offset'),
                     Stat("TradePriceImprovement", 0.25, stat_type='stat', mod_type='offset'),
                     Stat("MentalBreakThreshold", -0.4, stat_type='stat', mod_type='offset'),
+                    Stat("SocialImpact", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -409,6 +411,7 @@ bionics_list = [
                     Stat("WorkSpeedGlobal", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("Manipulation", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("GlobalLearningFactor", 0.2, stat_type='stat', mod_type='offset'),
+                    Stat("ConstructSuccessChance", 0.25, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -426,6 +429,7 @@ bionics_list = [
                     Stat("WorkSpeedGlobal", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("MeleeHitChance", 2.0, stat_type='stat', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 1.25, stat_type='stat', mod_type='offset'),
+                    Stat("MeleeDodgeChance", 1.0, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -441,6 +445,7 @@ bionics_list = [
                     Stat("PsychicEntropyRecoveryRate", 0.3, stat_type='stat', mod_type='offset'),
                     Stat("MeditationFocusGain", 0.2, stat_type='stat', mod_type='offset'),
                     Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
+                    Stat("TameAnimalChance", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -455,6 +460,7 @@ bionics_list = [
                     Stat("PainShockThreshold", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("RestFallRateFactor", -0.3, stat_type='stat', mod_type='offset'),
                     Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
+                    Stat("ImmunityGainSpeed", 0.2, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -469,6 +475,7 @@ bionics_list = [
                     Stat("AimingDelayFactor", -0.5, stat_type='stat', mod_type='offset'),
                     Stat("Sight", 0.5, stat_type='capacity', mod_type='offset'),
                     Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
+                    Stat("ShootingAccuracyPawn", 1.5, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -483,6 +490,7 @@ bionics_list = [
                     Stat("RangedCooldownFactor", -0.5, stat_type='stat', mod_type='offset'),
                     Stat("MeleeCooldownFactor", -0.25, stat_type='stat', mod_type='offset'),
                     Stat("Consciousness", 0.25, stat_type='capacity', mod_type='offset'),
+                    Stat("MeleeDamageFactor", 0.15, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -516,6 +524,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Sight", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 2.0, stat_type='stat', mod_type='offset'),
+                    Stat("AimingDelayFactor", -0.15, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -530,6 +539,7 @@ bionics_list = [
                     Stat("Sight", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeHitChance", 4.0, stat_type='stat', mod_type='offset'),
                     Stat("Manipulation", 0.1, stat_type='capacity', mod_type='offset'),
+                    Stat("MeleeDodgeChance", 1.0, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -566,6 +576,7 @@ bionics_list = [
                     Stat("Hearing", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 0.5, stat_type='stat', mod_type='offset'),
                     Stat("MeleeHitChance", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("NegotiationAbility", 0.15, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -580,6 +591,7 @@ bionics_list = [
                     Stat("Hearing", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeHitChance", 0.5, stat_type='stat', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("MentalBreakThreshold", -0.05, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -594,6 +606,7 @@ bionics_list = [
                     Stat("Hearing", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("Sight", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDodgeChance", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("PawnTrapSpringChance", -0.5, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -695,6 +708,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Manipulation", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDPS", 0.25, stat_type='stat', mod_type='offset'),
+                    Stat("CarryingCapacity", 30, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -731,6 +745,7 @@ bionics_list = [
                     Stat("Manipulation", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("PawnBeauty", 1.0, stat_type='stat', mod_type='offset'),
                     Stat("SocialImpact", 0.25, stat_type='stat', mod_type='offset'),
+                    Stat("NegotiationAbility", 0.15, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -744,6 +759,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Manipulation", 0.1, stat_type='capacity', mod_type='offset'),
                     Stat("ShootingAccuracyPawn", 3.0, stat_type='stat', mod_type='offset'),
+                    Stat("StaggerDurationFactor", -0.5, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -757,6 +773,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Moving", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDodgeChance", 2.0, stat_type='stat', mod_type='offset'),
+                    Stat("MoveSpeed", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -813,6 +830,7 @@ bionics_list = [
                     Stat("ArmorRating_Sharp", 0.4, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Heat", 0.3, stat_type='stat', mod_type='offset'),
+                    Stat("PainShockThreshold", 0.15, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -826,6 +844,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("Manipulation", 0.2, stat_type='capacity', mod_type='offset'),
+                    Stat("MiningSpeed", 0.25, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -840,6 +859,7 @@ bionics_list = [
                     Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
                     Stat("MeleeDPS", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("IncomingDamageFactor", -0.1, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -853,6 +873,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Moving", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
+                    Stat("RestRateMultiplier", 0.2, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -868,6 +889,7 @@ bionics_list = [
                     Stat("ArmorRating_Blunt", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Heat", 0.3, stat_type='stat', mod_type='offset'),
                     Stat("MeleeDPS", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("ToxicResistance", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -882,6 +904,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("PawnBeauty", 2.0, stat_type='stat', mod_type='offset'),
                     Stat("SocialImpact", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("TradePriceImprovement", 0.1, stat_type='stat', mod_type='offset'),
                 ]
             ),
             Addon(
@@ -898,6 +921,7 @@ bionics_list = [
                     Stat("ArmorRating_Heat", 0.2, stat_type='stat', mod_type='offset'),
                     Stat("PawnBeauty", 2.0, stat_type='stat', mod_type='offset'),
                     Stat("SocialImpact", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("ComfyTemperatureMin", -10, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ],
@@ -931,6 +955,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("BloodPumping", 0.2, stat_type='capacity', mod_type='offset'),
                     Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
+                    Stat("InjuryHealingFactor", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -1015,6 +1040,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("BloodFiltration", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
+                    Stat("EatingSpeed", 0.5, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]
@@ -1066,6 +1092,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("Moving", 0.25, stat_type='capacity', mod_type='offset'),
                     Stat("MeleeDodgeChance", 0.5, stat_type='stat', mod_type='offset'),
+                    Stat("PlantWorkSpeed", 0.2, stat_type='stat', mod_type='offset'),
                 ]
             ),
         ]

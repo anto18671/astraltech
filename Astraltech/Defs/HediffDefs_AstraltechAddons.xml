@@ -28,6 +28,7 @@ The Astraltech Working Memory Augmentation drastically improves the brain's capa
         <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
         <GlobalLearningFactor>1.0</GlobalLearningFactor>
         <ResearchSpeed>1.0</ResearchSpeed>
+        <MedicalSurgerySuccessChance>0.2</MedicalSurgerySuccessChance>
       </statOffsets>
     </li>
   </stages>
@@ -54,6 +55,7 @@ The Astraltech Emotional Regulator stabilizes emotional responses, ensuring that
         <NegotiationAbility>0.5</NegotiationAbility>
         <TradePriceImprovement>0.25</TradePriceImprovement>
         <MentalBreakThreshold>-0.4</MentalBreakThreshold>
+        <SocialImpact>0.3</SocialImpact>
       </statOffsets>
     </li>
   </stages>
@@ -89,6 +91,7 @@ The Astraltech Cognitive Synchronizer tunes brainwave patterns to enhance focus 
       <statOffsets>
         <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
         <GlobalLearningFactor>0.2</GlobalLearningFactor>
+        <ConstructSuccessChance>0.25</ConstructSuccessChance>
       </statOffsets>
     </li>
   </stages>
@@ -122,6 +125,7 @@ The Astraltech Rapid Thought Accelerator boosts the brain’s processing speed, 
         <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
         <MeleeHitChance>2.0</MeleeHitChance>
         <ShootingAccuracyPawn>1.25</ShootingAccuracyPawn>
+        <MeleeDodgeChance>1.0</MeleeDodgeChance>
       </statOffsets>
     </li>
   </stages>
@@ -154,6 +158,7 @@ The Astraltech Psionic Resonator attunes the brain to the psychic field, amplify
         <PsychicSensitivity>0.5</PsychicSensitivity>
         <PsychicEntropyRecoveryRate>0.3</PsychicEntropyRecoveryRate>
         <MeditationFocusGain>0.2</MeditationFocusGain>
+        <TameAnimalChance>0.3</TameAnimalChance>
       </statOffsets>
     </li>
   </stages>
@@ -185,6 +190,7 @@ The Astraltech Homeostasis Governor takes direct control of the brain's pain and
       <statOffsets>
         <PainShockThreshold>0.15</PainShockThreshold>
         <RestFallRateFactor>-0.3</RestFallRateFactor>
+        <ImmunityGainSpeed>0.2</ImmunityGainSpeed>
       </statOffsets>
     </li>
   </stages>
@@ -219,6 +225,7 @@ The Astraltech Reflex Targeting Core links the visual cortex directly to the mot
       </capMods>
       <statOffsets>
         <AimingDelayFactor>-0.5</AimingDelayFactor>
+        <ShootingAccuracyPawn>1.5</ShootingAccuracyPawn>
       </statOffsets>
     </li>
   </stages>
@@ -250,6 +257,7 @@ The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapo
       <statOffsets>
         <RangedCooldownFactor>-0.5</RangedCooldownFactor>
         <MeleeCooldownFactor>-0.25</MeleeCooldownFactor>
+        <MeleeDamageFactor>0.15</MeleeDamageFactor>
       </statOffsets>
     </li>
   </stages>
@@ -280,6 +288,7 @@ The Astraltech Targeting Enhancer improves the user’s ability to focus on targ
       </capMods>
       <statOffsets>
         <ShootingAccuracyPawn>2.0</ShootingAccuracyPawn>
+        <AimingDelayFactor>-0.15</AimingDelayFactor>
       </statOffsets>
     </li>
   </stages>
@@ -314,6 +323,7 @@ The Astraltech Motion Detection Module enhances the user’s ability to detect m
       </capMods>
       <statOffsets>
         <MeleeHitChance>4.0</MeleeHitChance>
+        <MeleeDodgeChance>1.0</MeleeDodgeChance>
       </statOffsets>
     </li>
   </stages>
@@ -345,6 +355,7 @@ The Astraltech Sound Amplifier grants its user the ability to hear sounds from i
       <statOffsets>
         <ShootingAccuracyPawn>0.5</ShootingAccuracyPawn>
         <MeleeHitChance>0.5</MeleeHitChance>
+        <NegotiationAbility>0.15</NegotiationAbility>
       </statOffsets>
     </li>
   </stages>
@@ -376,6 +387,7 @@ The Astraltech Noise Filter eliminates all unwanted background noise, allowing t
       <statOffsets>
         <MeleeHitChance>0.5</MeleeHitChance>
         <ShootingAccuracyPawn>0.5</ShootingAccuracyPawn>
+        <MentalBreakThreshold>-0.05</MentalBreakThreshold>
       </statOffsets>
     </li>
   </stages>
@@ -410,6 +422,7 @@ The Astraltech Echo Locator utilizes impossible echolocation technology, grantin
       </capMods>
       <statOffsets>
         <MeleeDodgeChance>0.5</MeleeDodgeChance>
+        <PawnTrapSpringChance>-0.5</PawnTrapSpringChance>
       </statOffsets>
     </li>
   </stages>
@@ -440,6 +453,7 @@ Engineered with otherworldly precision, the Astraltech Shoulder Reinforcement dr
       </capMods>
       <statOffsets>
         <MeleeDPS>0.25</MeleeDPS>
+        <CarryingCapacity>30</CarryingCapacity>
       </statOffsets>
     </li>
   </stages>
@@ -471,6 +485,7 @@ The Astraltech Posture Enhancer perfects the user's body alignment, eliminating 
       <statOffsets>
         <PawnBeauty>1.0</PawnBeauty>
         <SocialImpact>0.25</SocialImpact>
+        <NegotiationAbility>0.15</NegotiationAbility>
       </statOffsets>
     </li>
   </stages>
@@ -501,6 +516,7 @@ The Astraltech Stability Module grants supernatural core stability, allowing the
       </capMods>
       <statOffsets>
         <ShootingAccuracyPawn>3.0</ShootingAccuracyPawn>
+        <StaggerDurationFactor>-0.5</StaggerDurationFactor>
       </statOffsets>
     </li>
   </stages>
@@ -531,6 +547,7 @@ The Astraltech Agility Booster elevates the user's agility to superhuman levels,
       </capMods>
       <statOffsets>
         <MeleeDodgeChance>2.0</MeleeDodgeChance>
+        <MoveSpeed>0.3</MoveSpeed>
       </statOffsets>
     </li>
   </stages>
@@ -557,6 +574,7 @@ The Astraltech Resilience Enhancer dramatically improves the user's overall toug
         <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
         <ArmorRating_Heat>0.3</ArmorRating_Heat>
+        <PainShockThreshold>0.15</PainShockThreshold>
       </statOffsets>
     </li>
   </stages>
@@ -589,6 +607,9 @@ The Astraltech Core Stabilizer perfects the user's internal balance and core str
           <offset>0.2</offset>
         </li>
       </capMods>
+      <statOffsets>
+        <MiningSpeed>0.25</MiningSpeed>
+      </statOffsets>
     </li>
   </stages>
 </HediffDef>
@@ -614,6 +635,7 @@ The Astraltech Durability Matrix exponentially reinforces the torso's structural
         <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
         <MeleeDPS>0.1</MeleeDPS>
+        <IncomingDamageFactor>-0.1</IncomingDamageFactor>
       </statOffsets>
     </li>
   </stages>
@@ -646,6 +668,9 @@ The Astraltech Metabolic Regulator perfects the user's metabolism, optimizing en
           <offset>0.1</offset>
         </li>
       </capMods>
+      <statOffsets>
+        <RestRateMultiplier>0.2</RestRateMultiplier>
+      </statOffsets>
     </li>
   </stages>
 </HediffDef>
@@ -672,6 +697,7 @@ The Astraltech Internal Shielding creates an energy barrier that absorbs and dis
         <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
         <ArmorRating_Heat>0.3</ArmorRating_Heat>
         <MeleeDPS>0.1</MeleeDPS>
+        <ToxicResistance>0.3</ToxicResistance>
       </statOffsets>
     </li>
   </stages>
@@ -697,6 +723,7 @@ The Astraltech Shaper is an advanced implant that sculpts the user's physique to
       <statOffsets>
         <PawnBeauty>2.0</PawnBeauty>
         <SocialImpact>0.5</SocialImpact>
+        <TradePriceImprovement>0.1</TradePriceImprovement>
       </statOffsets>
     </li>
   </stages>
@@ -724,6 +751,7 @@ The Astraltech Skin Enhancer rejuvenates and perfects the user's skin at the cel
         <ArmorRating_Heat>0.2</ArmorRating_Heat>
         <PawnBeauty>2.0</PawnBeauty>
         <SocialImpact>0.5</SocialImpact>
+        <ComfyTemperatureMin>-10</ComfyTemperatureMin>
       </statOffsets>
     </li>
   </stages>
@@ -756,6 +784,9 @@ The Astraltech Cardio Boost is an advanced addon that further enhances the heart
           <offset>0.25</offset>
         </li>
       </capMods>
+      <statOffsets>
+        <InjuryHealingFactor>0.3</InjuryHealingFactor>
+      </statOffsets>
     </li>
   </stages>
 </HediffDef>
@@ -787,6 +818,9 @@ The Astraltech Metabolic Optimizer pushes the stomach's capabilities to near-mag
           <offset>0.1</offset>
         </li>
       </capMods>
+      <statOffsets>
+        <EatingSpeed>0.5</EatingSpeed>
+      </statOffsets>
     </li>
   </stages>
 </HediffDef>
@@ -816,6 +850,7 @@ The Astraltech Knee Enhancement integrates otherworldly technology to push the c
       </capMods>
       <statOffsets>
         <MeleeDodgeChance>0.5</MeleeDodgeChance>
+        <PlantWorkSpeed>0.2</PlantWorkSpeed>
       </statOffsets>
     </li>
   </stages>

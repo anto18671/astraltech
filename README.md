@@ -41,41 +41,49 @@ The **Astraltech Brain** dramatically enhances intelligence, memory, and multita
 
    - Boosts short-term memory and cognitive agility
    - Ideal for complex decision-making
+   - Raises surgery success chance by 20%
 
 2. **Emotional Regulator:**
 
    - Stabilizes emotional responses
    - Enhances clarity of thought and social interactions
+   - Raises social impact by 30%
 
 3. **Cognitive Synchronizer:**
 
    - Tunes brainwaves for better focus and multitasking
    - Increases productivity
+   - Raises construction success chance by 25%
 
 4. **Rapid Thought Accelerator:**
 
    - Increases brain processing speed for faster reactions
    - Ideal for high-stakes situations requiring quick decisions
+   - Improves melee dodge chance
 
 5. **Psionic Resonator:**
 
    - Boosts psychic sensitivity, neural heat recovery and meditation psyfocus gain
    - Built for psycasters, at the cost of feeling psychic drones more strongly
+   - Raises animal taming chance by 30%
 
 6. **Homeostasis Governor:**
 
    - Raises the pain shock threshold so the user stays standing through heavy injuries
    - Slows how fast the need for sleep builds up
+   - Speeds up immunity gain by 20%
 
 7. **Reflex Targeting Core:**
 
    - Cuts aiming time by 50% with no accuracy penalty
    - Sharpens sight and boosts consciousness
+   - Further improves shooting accuracy
 
 8. **Combat Motor Cortex:**
    - Shortens the cooldown between ranged attacks by 50%
    - Shortens the cooldown between melee attacks by 25%
    - Boosts consciousness
+   - Increases melee damage by 15%
 
 ## 👁️ Astraltech Eye
 
@@ -87,10 +95,12 @@ The **Astraltech Eye** offers superhuman visual acuity, enhancing reaction speed
 
    - Improves accuracy and focus
    - Perfect for combat situations
+   - Cuts aiming time by 15%
 
 2. **Motion Detection Module:**
    - Detects and tracks movement with precision
    - Increases reaction speed in fast-paced environments
+   - Improves melee dodge chance
 
 ## 👂 Astraltech Ear
 
@@ -102,15 +112,18 @@ The **Astraltech Ear** provides enhanced hearing, with superhuman auditory detec
 
    - Amplifies distant sounds
    - Ideal for long-range auditory detection
+   - Raises negotiation ability by 15%
 
 2. **Noise Filter:**
 
    - Removes unwanted background noise
    - Improves auditory perception in chaotic environments
+   - Lowers the mental break threshold by 5%
 
 3. **Echo Locator:**
    - Uses echolocation for spatial awareness
    - Enhances threat detection
+   - Halves the chance of springing traps
 
 ## 👃 Astraltech Nose
 
@@ -146,6 +159,7 @@ The **Astraltech Arm** delivers superhuman strength and dexterity, allowing for 
 1. **Shoulder Reinforcement:**
    - Increases structural integrity and power output
    - Provides unbreakable resilience
+   - Increases carrying capacity by 30
 
 ## 🦴 Astraltech Spine
 
@@ -157,15 +171,18 @@ The **Astraltech Spine** enhances core stability and flexibility, improving over
 
    - Ensures perfect body alignment and comfort
    - Boosts physical efficiency and endurance
+   - Raises negotiation ability by 15%
 
 2. **Stability Module:**
 
    - Grants supernatural core stability
    - Prevents knockdowns and enhances precision
+   - Halves stagger duration when hit
 
 3. **Agility Booster:**
    - Drastically increases agility and reflexes
    - Ideal for fast, fluid movements
+   - Increases move speed by 0.3 cells per second
 
 ## 🦴 Astraltech Ribcage
 
@@ -185,35 +202,42 @@ The **Astraltech Torso** offers hyper-advanced internal support systems, grantin
 
    - Enhances toughness and endurance
    - Provides near-immunity to harsh conditions
+   - Raises the pain shock threshold by 15%
 
 2. **Core Stabilizer:**
 
    - Improves internal balance and efficiency
    - Reduces energy expenditure
+   - Raises mining speed by 25%
 
 3. **Durability Matrix:**
 
    - Near-invulnerability to physical damage
    - Vital for combat situations
+   - Reduces all incoming damage by 10%
 
 4. **Metabolic Regulator:**
 
    - Optimizes energy use
    - Eliminates fatigue
+   - Speeds up rest recovery by 20%
 
 5. **Internal Shielding:**
 
    - Protects against impacts by dispersing energy
    - Enhances survivability
+   - Adds 30% toxic resistance
 
 6. **Body Shaper:**
 
    - Sculpts physique to perfection
    - Enhances muscle tone and attractiveness
+   - Improves trade prices by 10%
 
 7. **Skin Enhancer:**
    - Perfects skin at the cellular level
    - Provides flawless appearance and youthfulness
+   - Stays comfortable in temperatures 10°C colder
 
 ## ❤️ Astraltech Heart
 
@@ -224,6 +248,7 @@ The **Astraltech Heart** eliminates fatigue and enhances stamina, allowing for p
 1. **Cardio Boost:**
    - Further enhances heart capabilities
    - Eliminates physical exhaustion
+   - Speeds up wound healing by 30%
 
 ## 🫁 Astraltech Lung
 
@@ -259,6 +284,7 @@ The **Astraltech Stomach** enhances nutrient absorption and energy extraction, d
 1. **Metabolic Optimizer:**
    - Maximizes energy extraction from minimal food
    - Provides near-limitless endurance
+   - Eats 50% faster
 
 ## 🦴 Astraltech Pelvis
 
@@ -277,6 +303,7 @@ The **Astraltech Leg** offers superhuman speed, agility, and jumping capabilitie
 1. **Knee Enhancement:**
    - Enhances knee flexibility and mobility
    - Enables faster, more agile movement
+   - Raises plant work speed by 20%
 
 ---
 
