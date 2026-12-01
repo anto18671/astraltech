@@ -10,7 +10,7 @@
     <pathCost>50</pathCost>
     <statBases>
       <MaxHitPoints>500</MaxHitPoints>
-      <WorkToBuild>15000</WorkToBuild>
+      <WorkToBuild>240000</WorkToBuild>
       <Flammability>0.5</Flammability>
     </statBases>
     <minifiedDef />

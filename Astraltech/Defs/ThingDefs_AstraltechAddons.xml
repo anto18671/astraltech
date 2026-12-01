@@ -13,7 +13,7 @@ The Astraltech Working Memory Augmentation drastically improves the brain's capa
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -54,7 +54,7 @@ The Astraltech Emotional Regulator stabilizes emotional responses, ensuring that
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -95,7 +95,7 @@ The Astraltech Cognitive Synchronizer tunes brainwave patterns to enhance focus 
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -136,7 +136,7 @@ The Astraltech Rapid Thought Accelerator boosts the brain’s processing speed, 
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -177,7 +177,7 @@ The Astraltech Psionic Resonator attunes the brain to the psychic field, amplify
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -218,7 +218,7 @@ The Astraltech Homeostasis Governor takes direct control of the brain's pain and
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -259,7 +259,7 @@ The Astraltech Reflex Targeting Core links the visual cortex directly to the mot
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -300,7 +300,7 @@ The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapo
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -341,7 +341,7 @@ The Astraltech Targeting Enhancer improves the user’s ability to focus on targ
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -382,7 +382,7 @@ The Astraltech Motion Detection Module enhances the user’s ability to detect m
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -423,7 +423,7 @@ The Astraltech Sound Amplifier grants its user the ability to hear sounds from i
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -464,7 +464,7 @@ The Astraltech Noise Filter eliminates all unwanted background noise, allowing t
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -505,7 +505,7 @@ The Astraltech Echo Locator utilizes impossible echolocation technology, grantin
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -546,7 +546,7 @@ Engineered with otherworldly precision, the Astraltech Shoulder Reinforcement dr
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -587,7 +587,7 @@ The Astraltech Posture Enhancer perfects the user's body alignment, eliminating 
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -628,7 +628,7 @@ The Astraltech Stability Module grants supernatural core stability, allowing the
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -669,7 +669,7 @@ The Astraltech Agility Booster elevates the user's agility to superhuman levels,
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -710,7 +710,7 @@ The Astraltech Resilience Enhancer dramatically improves the user's overall toug
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -751,7 +751,7 @@ The Astraltech Core Stabilizer perfects the user's internal balance and core str
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -792,7 +792,7 @@ The Astraltech Durability Matrix exponentially reinforces the torso's structural
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -833,7 +833,7 @@ The Astraltech Metabolic Regulator perfects the user's metabolism, optimizing en
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -874,7 +874,7 @@ The Astraltech Internal Shielding creates an energy barrier that absorbs and dis
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -915,7 +915,7 @@ The Astraltech Shaper is an advanced implant that sculpts the user's physique to
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -956,7 +956,7 @@ The Astraltech Skin Enhancer rejuvenates and perfects the user's skin at the cel
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -997,7 +997,7 @@ The Astraltech Cardio Boost is an advanced addon that further enhances the heart
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -1038,7 +1038,7 @@ The Astraltech Metabolic Optimizer pushes the stomach's capabilities to near-mag
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
@@ -1079,7 +1079,7 @@ The Astraltech Knee Enhancement integrates otherworldly technology to push the c
     <graphicClass>Graphic_Single</graphicClass>
   </graphicData>
   <statBases>
-    <WorkToMake>50000</WorkToMake>
+    <WorkToMake>60000</WorkToMake>
   </statBases>
   <techHediffsTags Inherit="False"/>
   <thingSetMakerTags>
