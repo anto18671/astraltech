@@ -14,6 +14,7 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 - **Endgame progression:** its own research tab, a Crafting 10 requirement, and recipes that need gold and silver as well as plasteel and advanced components.
 - **Not on enemies:** raiders and traders never spawn with Astraltech parts. They turn up only rarely as quest rewards.
 - **32 backstories:** 16 adult and 16 child, about people Astraltech touched from the outside. They never come with implants.
+- **Optional Biotech genes:** with Biotech active, 6 Astraltech genes, 2 of them archite, turn up in genepacks.
 - **No DLC required.** The Psionic Resonator addon is built for Royalty psycasters.
 
 ## Getting Astraltech parts
@@ -136,6 +137,19 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 250% efficiency, +50% moving, +1 melee dodge.
 
 - **Knee Enhancement:** +25% moving, +0.5 melee dodge, +20% plant work speed.
+
+---
+
+## 🧬 Genes (optional, Biotech)
+
+With Biotech active, six Astraltech genes appear under their own "astraltech" heading. No one spawns with them: they turn up in genepacks. Without Biotech they are skipped and the rest of the mod works as usual.
+
+- **Astral neural lattice** (complexity 3, metabolism -3): +10% consciousness, +25% learning, +15% research speed.
+- **Alloyed skeleton** (complexity 2, metabolism -2): +10% sharp and +15% blunt armor, -25% stagger duration.
+- **Reflex weave** (complexity 3, metabolism -3): +2 melee hit, +1 melee dodge, +1.5 shooting accuracy, -10% aiming time.
+- **Symbiotic tissue** (complexity 2, metabolism -2): +50% healing, +15% immunity gain speed, +10% blood filtration.
+- **Stellar endurance** (archite, complexity 4, 1 archite capsule): -30% sleep fall rate, +15% pain shock threshold, comfortable down to 15°C colder.
+- **Astraltech heritage** (archite, complexity 6, 2 archite capsules): +15% consciousness, +10% manipulation, +10% moving, +10% work speed.
 
 ---
 

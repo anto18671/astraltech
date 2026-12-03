@@ -2,6 +2,7 @@ from modules.utils import write_xml_file, write_published_file_id, generate_abou
 from modules.backstory import Backstory
 from modules.bionics import Bionic
 from modules.addons import Addon
+from modules.genes import Gene, generate_gene_category
 from modules.stats import Stat
 from modules.workbench import generate_workbench_textures
 import shutil
@@ -1104,6 +1105,77 @@ bionics_list = [
     ),
 ]
 
+# Optional Biotech genes: only loaded when Biotech is active, found in genepacks.
+# Costs are in Biotech units: complexity (biostatCpx), metabolism (biostatMet, negative makes the
+# carrier hungrier) and archite capsules (biostatArc). Vanilla for scale: robust is -2 metabolism,
+# fast learning 2 complexity and -3 metabolism, deathless 7 complexity and 1 archite capsule.
+genes_list = [
+    Gene(
+        gene_name="Astraltech Neural Lattice",
+        label="astral neural lattice",
+        description=(
+            "A lattice of conductive proteins threads through the brain, laid down to carry the signals of Astraltech neural implants. "
+            "Even without an implant, carriers think faster and learn quicker."
+        ),
+        complexity=6,
+        metabolism=-3,
+        icon_color=(110, 240, 255),
+        additional_stats=[
+            Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
+            Stat("GlobalLearningFactor", 5.0, stat_type='stat', mod_type='offset'),
+            Stat("ResearchSpeed", 5.0, stat_type='stat', mod_type='offset'),
+        ]
+    ),
+    Gene(
+        gene_name="Astraltech Alloyed Skeleton",
+        label="alloyed skeleton",
+        description=(
+            "Trace metals bind into the carrier's bones as they grow, forming a frame dense enough to anchor Astraltech limbs. "
+            "Blows that would crack a normal skeleton barely stagger them."
+        ),
+        complexity=4,
+        metabolism=-2,
+        icon_color=(188, 196, 210),
+        additional_stats=[
+            Stat("ArmorRating_Sharp", 0.5, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Blunt", 0.5, stat_type='stat', mod_type='offset'),
+        ]
+    ),
+    Gene(
+        gene_name="Astraltech Reflex Weave",
+        label="reflex weave",
+        description=(
+            "Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed of Astraltech combat implants. "
+            "Carriers aim and dodge a beat ahead of everyone else."
+        ),
+        complexity=6,
+        metabolism=-3,
+        icon_color=(178, 132, 255),
+        additional_stats=[
+            Stat("MeleeHitChance", 2, stat_type='stat', mod_type='offset'),
+            Stat("MeleeDodgeChance", 2, stat_type='stat', mod_type='offset'),
+            Stat("ShootingAccuracyPawn", 5.0, stat_type='stat', mod_type='offset'),
+            Stat("AimingDelayFactor", -0.5, stat_type='stat', mod_type='offset'),
+        ]
+    ),
+    Gene(
+        gene_name="Astraltech Heritage",
+        label="astraltech heritage",
+        description=(
+            "The full genome of Astraltech's chosen, rebuilt from fragments by archites. "
+            "It refines the whole body at once: a sharper mind, steadier hands and faster feet."
+        ),
+        complexity=12,
+        metabolism=-6,
+        archite=2,
+        icon_color=(255, 140, 220),
+        additional_stats=[
+            Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
+            Stat("WorkSpeedGlobal", 0.75, stat_type='stat', mod_type='offset'),
+        ]
+    ),
+]
+
 # Main function
 def main():
     # Check if the folder exists, then delete it
@@ -1187,6 +1259,14 @@ def main():
     write_xml_file("Defs/HediffDefs_AstraltechBionics.xml", bionics_hediffs_xml)
     write_xml_file("Defs/HediffDefs_AstraltechAddons.xml", addons_hediffs_xml)
 
+    # Generate the optional Biotech genes and their icons
+    genes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n' + generate_gene_category()
+    for display_order, gene in enumerate(genes_list):
+        genes_xml += gene.generate_genedef(display_order)
+        gene.draw_icon()
+    genes_xml += "</Defs>"
+    write_xml_file("Defs/GeneDefs_Astraltech.xml", genes_xml)
+
     # Copy the texture files
     bionics_texture_source = "assets/astral_bionics.png"
     bionics_texture_destination = "Astraltech/Textures/Things/Item/Health/AstralBionics.png"
@@ -1214,7 +1294,7 @@ def main():
     steam_image_destination = "Astraltech/About/Preview.png"
     shutil.copy2(steam_image_source, steam_image_destination)
 
-    print(f"Astraltech Bionic Implants mod generated successfully with {bionics_count} bionics and {addons_count} addons.")
+    print(f"Astraltech Bionic Implants mod generated successfully with {bionics_count} bionics, {addons_count} addons and {len(genes_list)} genes.")
     print("Texture files and Steam assets copied successfully.")
 
 # Entry point for the script

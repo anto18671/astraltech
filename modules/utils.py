@@ -41,8 +41,18 @@ IMPLANT_REMOVE_WORKER = "Astraltech.Recipe_RemoveImplantWithAddons"  # removing 
 REMOVAL_WORK_AMOUNT = 2500      # same as vanilla implant removal
 REMOVAL_MEDICINE_SKILL = 5      # same as vanilla implant removal
 
+# Genes, drawn and written by modules/genes.py. Optional: every gene def carries MayRequire on Biotech,
+# so the game skips them when Biotech isn't active
+GENE_REQUIRED_MOD = "Ludeon.RimWorld.Biotech"
+GENE_CATEGORY_DEF_NAME = "AST_Astraltech"   # groups the genes under their own heading in gene lists
+GENE_CATEGORY_PRIORITY = 990                # just below vanilla's archite category (1000), above all others
+GENE_ICON_DIR = "UI/Icons/Genes/Astraltech" # one icon per gene, named after its defName
+
 # Define a preface that explains the Astraltech's superiority
 ASTRALTECH_LORE = "Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable."
+
+# Preface of every gene description
+GENE_LORE = "Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks."
 
 # Valid body parts for bionics and addons targeted
 BODY_PARTS = [

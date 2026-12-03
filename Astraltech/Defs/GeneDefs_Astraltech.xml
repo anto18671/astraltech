@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+<GeneCategoryDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>AST_Astraltech</defName>
+  <label>astraltech</label>
+  <displayPriorityInXenotype>990</displayPriorityInXenotype>
+</GeneCategoryDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>Astraltech_Neural_Lattice</defName>
+  <label>astral neural lattice</label>
+  <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
+
+A lattice of conductive proteins threads through the brain, laid down to carry the signals of Astraltech neural implants. Even without an implant, carriers think faster and learn quicker.</description>
+  <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Neural_Lattice</iconPath>
+  <displayCategory>AST_Astraltech</displayCategory>
+  <displayOrderInCategory>0</displayOrderInCategory>
+  <statOffsets>
+    <GlobalLearningFactor>0.25</GlobalLearningFactor>
+    <ResearchSpeed>0.15</ResearchSpeed>
+  </statOffsets>
+  <capMods>
+    <li>
+      <capacity>Consciousness</capacity>
+      <offset>0.1</offset>
+    </li>
+  </capMods>
+  <biostatCpx>3</biostatCpx>
+  <biostatMet>-3</biostatMet>
+  <biostatArc>0</biostatArc>
+</GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>Astraltech_Alloyed_Skeleton</defName>
+  <label>alloyed skeleton</label>
+  <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
+
+Trace metals bind into the carrier's bones as they grow, forming a frame dense enough to anchor Astraltech limbs. Blows that would crack a normal skeleton barely stagger them.</description>
+  <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Alloyed_Skeleton</iconPath>
+  <displayCategory>AST_Astraltech</displayCategory>
+  <displayOrderInCategory>1</displayOrderInCategory>
+  <statOffsets>
+    <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+    <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+    <StaggerDurationFactor>-0.25</StaggerDurationFactor>
+  </statOffsets>
+  <biostatCpx>2</biostatCpx>
+  <biostatMet>-2</biostatMet>
+  <biostatArc>0</biostatArc>
+</GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>Astraltech_Reflex_Weave</defName>
+  <label>reflex weave</label>
+  <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
+
+Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed of Astraltech combat implants. Carriers aim and dodge a beat ahead of everyone else.</description>
+  <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Reflex_Weave</iconPath>
+  <displayCategory>AST_Astraltech</displayCategory>
+  <displayOrderInCategory>2</displayOrderInCategory>
+  <statOffsets>
+    <MeleeHitChance>2</MeleeHitChance>
+    <MeleeDodgeChance>1</MeleeDodgeChance>
+    <ShootingAccuracyPawn>1.5</ShootingAccuracyPawn>
+    <AimingDelayFactor>-0.1</AimingDelayFactor>
+  </statOffsets>
+  <biostatCpx>3</biostatCpx>
+  <biostatMet>-3</biostatMet>
+  <biostatArc>0</biostatArc>
+</GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>Astraltech_Symbiotic_Tissue</defName>
+  <label>symbiotic tissue</label>
+  <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
+
+The carrier's flesh is primed to knit around implants instead of rejecting them. Wounds close faster and infections are fought off sooner.</description>
+  <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Symbiotic_Tissue</iconPath>
+  <displayCategory>AST_Astraltech</displayCategory>
+  <displayOrderInCategory>3</displayOrderInCategory>
+  <statOffsets>
+    <InjuryHealingFactor>0.5</InjuryHealingFactor>
+    <ImmunityGainSpeed>0.15</ImmunityGainSpeed>
+  </statOffsets>
+  <capMods>
+    <li>
+      <capacity>BloodFiltration</capacity>
+      <offset>0.1</offset>
+    </li>
+  </capMods>
+  <biostatCpx>2</biostatCpx>
+  <biostatMet>-2</biostatMet>
+  <biostatArc>0</biostatArc>
+</GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>Astraltech_Stellar_Endurance</defName>
+  <label>stellar endurance</label>
+  <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
+
+Archite-built cells run on almost nothing, the way Astraltech's makers lived between the stars. Carriers need less sleep, push through pain and stay comfortable in deep cold.</description>
+  <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Stellar_Endurance</iconPath>
+  <displayCategory>AST_Astraltech</displayCategory>
+  <displayOrderInCategory>4</displayOrderInCategory>
+  <statOffsets>
+    <RestFallRateFactor>-0.3</RestFallRateFactor>
+    <PainShockThreshold>0.15</PainShockThreshold>
+    <ComfyTemperatureMin>-15</ComfyTemperatureMin>
+  </statOffsets>
+  <biostatCpx>4</biostatCpx>
+  <biostatMet>0</biostatMet>
+  <biostatArc>1</biostatArc>
+</GeneDef>
+<GeneDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>Astraltech_Heritage</defName>
+  <label>astraltech heritage</label>
+  <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
+
+The full genome of Astraltech's chosen, rebuilt from fragments by archites. It refines the whole body at once: a sharper mind, steadier hands and faster feet.</description>
+  <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Heritage</iconPath>
+  <displayCategory>AST_Astraltech</displayCategory>
+  <displayOrderInCategory>5</displayOrderInCategory>
+  <statOffsets>
+    <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+  </statOffsets>
+  <capMods>
+    <li>
+      <capacity>Consciousness</capacity>
+      <offset>0.15</offset>
+    </li>
+    <li>
+      <capacity>Manipulation</capacity>
+      <offset>0.1</offset>
+    </li>
+    <li>
+      <capacity>Moving</capacity>
+      <offset>0.1</offset>
+    </li>
+  </capMods>
+  <biostatCpx>6</biostatCpx>
+  <biostatMet>0</biostatMet>
+  <biostatArc>2</biostatArc>
+</GeneDef>
+</Defs>
