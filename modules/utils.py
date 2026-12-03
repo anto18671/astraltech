@@ -91,7 +91,8 @@ VALID_STATS = [
     'ArmorRating_Sharp', 'ArmorRating_Blunt', 'ArmorRating_Heat', 'MedicalOperationSpeed', 'MaxNutrition',
     'MeleeDamageFactor', 'PawnTrapSpringChance', 'CarryingCapacity', 'StaggerDurationFactor', 'MiningSpeed',
     'IncomingDamageFactor', 'ToxicResistance', 'ComfyTemperatureMin', 'InjuryHealingFactor',
-    'DrugSellPriceImprovement', 'BondAnimalChanceFactor'
+    'DrugSellPriceImprovement', 'BondAnimalChanceFactor', 'ToxicEnvironmentResistance', 'LifespanFactor',
+    'Fertility', 'CancerRate', 'RawNutritionFactor',  # Biotech stats: only for genes, which need Biotech
 ]
 
 # Valid capacities for bionics and addons targeted

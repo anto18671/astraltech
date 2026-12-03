@@ -78,12 +78,21 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
   <displayOrderInCategory>3</displayOrderInCategory>
   <statOffsets>
     <WorkSpeedGlobal>0.75</WorkSpeedGlobal>
+    <ImmunityGainSpeed>1.0</ImmunityGainSpeed>
+    <InjuryHealingFactor>1.0</InjuryHealingFactor>
+    <ToxicResistance>1.0</ToxicResistance>
+    <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+    <CancerRate>-1.0</CancerRate>
+    <Fertility>1.0</Fertility>
     <PawnBeauty>8</PawnBeauty>
     <SocialImpact>0.5</SocialImpact>
     <NegotiationAbility>0.5</NegotiationAbility>
     <TameAnimalChance>0.5</TameAnimalChance>
     <TrainAnimalChance>0.5</TrainAnimalChance>
   </statOffsets>
+  <statFactors>
+    <LifespanFactor>8</LifespanFactor>
+  </statFactors>
   <capMods>
     <li>
       <capacity>Consciousness</capacity>
@@ -107,6 +116,14 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
     </li>
     <li>
       <capacity>Eating</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>Sight</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>Hearing</capacity>
       <offset>0.5</offset>
     </li>
     <li>

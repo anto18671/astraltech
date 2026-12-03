@@ -1186,6 +1186,16 @@ genes_list = [
             Stat("BloodPumping", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("Metabolism", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("Eating", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("Sight", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("Hearing", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("ImmunityGainSpeed", 1.0, stat_type='stat', mod_type='offset'),
+            Stat("InjuryHealingFactor", 1.0, stat_type='stat', mod_type='offset'),
+            Stat("ToxicResistance", 1.0, stat_type='stat', mod_type='offset'),
+            Stat("ToxicEnvironmentResistance", 1.0, stat_type='stat', mod_type='offset'),
+            Stat("CancerRate", -1.0, stat_type='stat', mod_type='offset'),
+            # Fertility and lifespan
+            Stat("Fertility", 1.0, stat_type='stat', mod_type='offset'),
+            Stat("LifespanFactor", 8, stat_type='stat', mod_type='factor'),
             # Social
             Stat("Talking", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("PawnBeauty", 8, stat_type='stat', mod_type='offset'),
