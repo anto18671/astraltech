@@ -1119,6 +1119,7 @@ genes_list = [
         ),
         complexity=6,
         metabolism=-3,
+        icon="brain",
         icon_color=(110, 240, 255),
         additional_stats=[
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
@@ -1135,6 +1136,7 @@ genes_list = [
         ),
         complexity=4,
         metabolism=-2,
+        icon="bone",
         icon_color=(188, 196, 210),
         additional_stats=[
             Stat("ArmorRating_Sharp", 0.5, stat_type='stat', mod_type='offset'),
@@ -1150,6 +1152,7 @@ genes_list = [
         ),
         complexity=6,
         metabolism=-3,
+        icon="reticle_bolt",
         icon_color=(178, 132, 255),
         additional_stats=[
             Stat("MeleeHitChance", 2, stat_type='stat', mod_type='offset'),
@@ -1168,6 +1171,7 @@ genes_list = [
         complexity=12,
         metabolism=-6,
         archite=2,
+        icon="helix_star",
         icon_color=(255, 140, 220),
         additional_stats=[
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
