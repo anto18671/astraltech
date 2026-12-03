@@ -144,10 +144,10 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 
 With Biotech active, four Astraltech genes appear under their own "astraltech" heading. No one spawns with them: they turn up in genepacks. Without Biotech they are skipped and the rest of the mod works as usual.
 
-- **Astral neural lattice** (complexity 3, metabolism -3): +10% consciousness, +25% learning, +15% research speed.
-- **Alloyed skeleton** (complexity 2, metabolism -2): +10% sharp and +15% blunt armor, -25% stagger duration.
-- **Reflex weave** (complexity 3, metabolism -3): +2 melee hit, +1 melee dodge, +1.5 shooting accuracy, -10% aiming time.
-- **Astraltech heritage** (archite, complexity 6, 2 archite capsules): +15% consciousness, +10% manipulation, +10% moving, +10% work speed.
+- **Astral neural lattice** (complexity 6, metabolism -3): +300% consciousness, +500% learning, +500% research speed.
+- **Alloyed skeleton** (complexity 4, metabolism -2): +25% sharp and +75% blunt armor.
+- **Reflex weave** (complexity 6, metabolism -3): +2 melee hit, +2 melee dodge, +5 shooting accuracy, -50% aiming time.
+- **Astraltech heritage** (archite, complexity 12, metabolism -6, 2 archite capsules): +300% consciousness, +75% work speed.
 
 ---
 

@@ -1139,8 +1139,8 @@ genes_list = [
         icon="bone",
         icon_color=(188, 196, 210),
         additional_stats=[
-            Stat("ArmorRating_Sharp", 0.5, stat_type='stat', mod_type='offset'),
-            Stat("ArmorRating_Blunt", 0.5, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Sharp", 0.25, stat_type='stat', mod_type='offset'),
+            Stat("ArmorRating_Blunt", 0.75, stat_type='stat', mod_type='offset'),
         ]
     ),
     Gene(

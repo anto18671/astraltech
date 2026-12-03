@@ -38,8 +38,8 @@ Trace metals bind into the carrier's bones as they grow, forming a frame dense e
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>1</displayOrderInCategory>
   <statOffsets>
-    <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
-    <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+    <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+    <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
   </statOffsets>
   <biostatCpx>4</biostatCpx>
   <biostatMet>-2</biostatMet>
