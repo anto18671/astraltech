@@ -50,7 +50,7 @@ Trace metals bind into the carrier's bones as they grow, forming a frame dense e
   <label>reflex weave</label>
   <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
 
-Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed of Astraltech combat implants. Carriers aim and dodge a beat ahead of everyone else.</description>
+Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed of Astraltech combat implants. Carriers aim, strike and dodge a beat ahead of everyone else, and are steady again before a blow has finished landing.</description>
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Reflex_Weave</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>2</displayOrderInCategory>
@@ -59,6 +59,9 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
     <MeleeDodgeChance>2</MeleeDodgeChance>
     <ShootingAccuracyPawn>5.0</ShootingAccuracyPawn>
     <AimingDelayFactor>-0.5</AimingDelayFactor>
+    <RangedCooldownFactor>-0.5</RangedCooldownFactor>
+    <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
+    <StaggerDurationFactor>-1.0</StaggerDurationFactor>
   </statOffsets>
   <biostatCpx>8</biostatCpx>
   <biostatMet>0</biostatMet>

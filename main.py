@@ -1148,7 +1148,7 @@ genes_list = [
         label="reflex weave",
         description=(
             "Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed of Astraltech combat implants. "
-            "Carriers aim and dodge a beat ahead of everyone else."
+            "Carriers aim, strike and dodge a beat ahead of everyone else, and are steady again before a blow has finished landing."
         ),
         complexity=8,
         metabolism=0,
@@ -1159,6 +1159,9 @@ genes_list = [
             Stat("MeleeDodgeChance", 2, stat_type='stat', mod_type='offset'),
             Stat("ShootingAccuracyPawn", 5.0, stat_type='stat', mod_type='offset'),
             Stat("AimingDelayFactor", -0.5, stat_type='stat', mod_type='offset'),
+            Stat("RangedCooldownFactor", -0.5, stat_type='stat', mod_type='offset'),
+            Stat("MeleeCooldownFactor", -0.5, stat_type='stat', mod_type='offset'),
+            Stat("StaggerDurationFactor", -1.0, stat_type='stat', mod_type='offset'),
         ]
     ),
     Gene(
