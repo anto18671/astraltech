@@ -24,8 +24,8 @@ A lattice of conductive proteins threads through the brain, laid down to carry t
       <offset>3.0</offset>
     </li>
   </capMods>
-  <biostatCpx>6</biostatCpx>
-  <biostatMet>-3</biostatMet>
+  <biostatCpx>12</biostatCpx>
+  <biostatMet>0</biostatMet>
   <biostatArc>0</biostatArc>
 </GeneDef>
 <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
@@ -41,8 +41,8 @@ Trace metals bind into the carrier's bones as they grow, forming a frame dense e
     <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
     <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
   </statOffsets>
-  <biostatCpx>4</biostatCpx>
-  <biostatMet>-2</biostatMet>
+  <biostatCpx>6</biostatCpx>
+  <biostatMet>0</biostatMet>
   <biostatArc>0</biostatArc>
 </GeneDef>
 <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
@@ -60,8 +60,8 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
     <ShootingAccuracyPawn>5.0</ShootingAccuracyPawn>
     <AimingDelayFactor>-0.5</AimingDelayFactor>
   </statOffsets>
-  <biostatCpx>6</biostatCpx>
-  <biostatMet>-3</biostatMet>
+  <biostatCpx>8</biostatCpx>
+  <biostatMet>0</biostatMet>
   <biostatArc>0</biostatArc>
 </GeneDef>
 <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
@@ -69,21 +69,50 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
   <label>astraltech heritage</label>
   <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
 
-The full genome of Astraltech's chosen, rebuilt from fragments by archites. It refines the whole body at once: a sharper mind, steadier hands and faster feet.</description>
+The full genome of Astraltech's chosen, rebuilt from fragments by archites. It refines the whole body at once: a sharper mind, organs that outperform any implant, and a presence that draws people and animals alike.</description>
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Heritage</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>3</displayOrderInCategory>
   <statOffsets>
     <WorkSpeedGlobal>0.75</WorkSpeedGlobal>
+    <PawnBeauty>8</PawnBeauty>
+    <SocialImpact>0.5</SocialImpact>
+    <NegotiationAbility>0.5</NegotiationAbility>
+    <TameAnimalChance>0.5</TameAnimalChance>
+    <TrainAnimalChance>0.5</TrainAnimalChance>
   </statOffsets>
   <capMods>
     <li>
       <capacity>Consciousness</capacity>
       <offset>3.0</offset>
     </li>
+    <li>
+      <capacity>Breathing</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>BloodFiltration</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>BloodPumping</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>Metabolism</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>Eating</capacity>
+      <offset>0.5</offset>
+    </li>
+    <li>
+      <capacity>Talking</capacity>
+      <offset>0.5</offset>
+    </li>
   </capMods>
-  <biostatCpx>12</biostatCpx>
-  <biostatMet>-6</biostatMet>
+  <biostatCpx>16</biostatCpx>
+  <biostatMet>0</biostatMet>
   <biostatArc>0</biostatArc>
 </GeneDef>
 </Defs>

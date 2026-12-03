@@ -85,12 +85,13 @@ VALID_STATS = [
     'AnimalGatherYield', 'AnimalProductYield', 'ConstructionSpeed',
     'ConstructSuccessChance', 'SurgerySuccessChanceFactor', 'HealingSpeed', 'FoodPoisonChance',
     'CarryWeight', 'ShootingAccuracyPawn', 'CaravanRidingSpeed', 'BedRestEffectiveness',
-    'Beauty', 'PainFactor', 'MentalBreakThreshold', 'EatingSpeed', 'Talking', 'NegotiationAbility',
+    'Beauty', 'PainFactor', 'MentalBreakThreshold', 'EatingSpeed', 'NegotiationAbility',
     'TradePriceImprovement', 'MeleeDodgeChance', 'RestFallRateFactor',
     'FoodPoisonChance', 'MeleeDodgeChance', 'ArrestSuccessChance',
     'ArmorRating_Sharp', 'ArmorRating_Blunt', 'ArmorRating_Heat', 'MedicalOperationSpeed', 'MaxNutrition',
     'MeleeDamageFactor', 'PawnTrapSpringChance', 'CarryingCapacity', 'StaggerDurationFactor', 'MiningSpeed',
-    'IncomingDamageFactor', 'ToxicResistance', 'ComfyTemperatureMin', 'InjuryHealingFactor'
+    'IncomingDamageFactor', 'ToxicResistance', 'ComfyTemperatureMin', 'InjuryHealingFactor',
+    'DrugSellPriceImprovement', 'BondAnimalChanceFactor'
 ]
 
 # Valid capacities for bionics and addons targeted

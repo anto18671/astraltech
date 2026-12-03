@@ -1117,8 +1117,8 @@ genes_list = [
             "A lattice of conductive proteins threads through the brain, laid down to carry the signals of Astraltech neural implants. "
             "Even without an implant, carriers think faster and learn quicker."
         ),
-        complexity=6,
-        metabolism=-3,
+        complexity=12,
+        metabolism=0,
         icon="brain",
         icon_color=(110, 240, 255),
         additional_stats=[
@@ -1134,8 +1134,8 @@ genes_list = [
             "Trace metals bind into the carrier's bones as they grow, forming a frame dense enough to anchor Astraltech limbs. "
             "Blows that would crack a normal skeleton barely stagger them."
         ),
-        complexity=4,
-        metabolism=-2,
+        complexity=6,
+        metabolism=0,
         icon="bone",
         icon_color=(188, 196, 210),
         additional_stats=[
@@ -1150,8 +1150,8 @@ genes_list = [
             "Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed of Astraltech combat implants. "
             "Carriers aim and dodge a beat ahead of everyone else."
         ),
-        complexity=6,
-        metabolism=-3,
+        complexity=8,
+        metabolism=0,
         icon="reticle_bolt",
         icon_color=(178, 132, 255),
         additional_stats=[
@@ -1166,15 +1166,30 @@ genes_list = [
         label="astraltech heritage",
         description=(
             "The full genome of Astraltech's chosen, rebuilt from fragments by archites. "
-            "It refines the whole body at once: a sharper mind, steadier hands and faster feet."
+            "It refines the whole body at once: a sharper mind, organs that outperform any implant, "
+            "and a presence that draws people and animals alike."
         ),
-        complexity=12,
-        metabolism=-6,
+        complexity=16,
+        metabolism=0,
         icon="helix_star",
         icon_color=(255, 140, 220),
         additional_stats=[
+            # Brain
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
             Stat("WorkSpeedGlobal", 0.75, stat_type='stat', mod_type='offset'),
+            # Organs
+            Stat("Breathing", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("BloodFiltration", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("BloodPumping", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("Metabolism", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("Eating", 0.5, stat_type='capacity', mod_type='offset'),
+            # Social
+            Stat("Talking", 0.5, stat_type='capacity', mod_type='offset'),
+            Stat("PawnBeauty", 8, stat_type='stat', mod_type='offset'),
+            Stat("SocialImpact", 0.5, stat_type='stat', mod_type='offset'),
+            Stat("NegotiationAbility", 0.5, stat_type='stat', mod_type='offset'),
+            Stat("TameAnimalChance", 0.5, stat_type='stat', mod_type='offset'),
+            Stat("TrainAnimalChance", 0.5, stat_type='stat', mod_type='offset'),
         ]
     ),
 ]
