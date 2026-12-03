@@ -8,7 +8,6 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 [list]
 [*][b]45 new parts:[/b] 18 bionics plus 27 addons that install on top of their Astraltech part.
 [*][b]Astraltech workbench:[/b] a 6x3 rotatable bench, the only place Astraltech parts can be made.
-[*][b]Endgame progression:[/b] its own research tab, a Crafting 10 requirement, and recipes that need gold and silver as well as plasteel and advanced components.
 [*][b]Not on enemies:[/b] raiders and traders never spawn with Astraltech parts. They turn up only rarely as quest rewards.
 [*][b]32 backstories:[/b] 16 adult and 16 child, about people Astraltech touched from the outside. They never come with implants.
 [*][b]Optional Biotech genes:[/b] with Biotech active, 4 Astraltech genes turn up in genepacks.
@@ -16,9 +15,9 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 
 [h2]Getting Astraltech parts[/h2]
 [olist]
-[*][b]Research[/b] Astraltech Bionics (Astraltech tab, 10,000 points). Needs Bionics, Advanced Fabrication, a hi-tech research bench and a multi-analyzer.
+[*][b]Research[/b] Astraltech Bionics (Astraltech tab, 10,000 points).
 [*][b]Build[/b] the Astraltech workbench (Production tab) with a Construction 8 colonist: 300 steel, 150 plasteel, 8 advanced components and 50 gold, 4,000 work. It draws 600 W of power.
-[*][b]Craft[/b] at the Astraltech workbench with a Crafting 10 colonist, using plasteel, advanced components, gold and silver. Bionics take 2,000 work and addons 1,000. The Astraltech Brain, the most expensive part, takes 40 advanced components, 370 plasteel, 55 gold and 550 silver.
+[*][b]Craft[/b] at the Astraltech workbench with a Crafting 10 colonist. Bionics take 2,000 work and addons 1,000. The Astraltech Brain, the most expensive part, takes 40 advanced components, 370 plasteel, 55 gold and 550 silver.
 [*][b]Install[/b] with a Medicine 8 doctor. Each addon only installs on its own Astraltech part, so install the bionic first.
 [/olist]
 
@@ -128,17 +127,25 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 
 [hr][/hr]
 
-[h2]FAQ[/h2]
+[h2]🧬 Genes (optional, Biotech)[/h2]
 [list]
-[*][b]Is it overpowered?[/b] Yes, on purpose, and priced to match: 10,000 research, a dedicated workbench, Crafting 10 and up to 40 advanced components per part.
-[*][b]Do the parts replace body parts?[/b] Most do. The Brain, Skull, Neck and Torso are implants added on top of the natural part.
-[*][b]Can I take parts out?[/b] Yes, by surgery, and they come back as items. Taking out an Astraltech part also gives back the addons installed on it.
-[*][b]Can I add it to an existing save?[/b] Yes. Removing it mid-save is not recommended.
-[*][b]Does it work on other races?[/b] The install surgeries are set up for humans.
-[*][b]Compatibility:[/b] Built to work with other mods. Report issues in the comments.
-[*][b]Versions:[/b] RimWorld 1.5, 1.6 and 1.7.
+[*][b]Astral neural lattice[/b] (complexity 12): +300% consciousness, +500% learning and research speed.
+[*][b]Alloyed skeleton[/b] (complexity 6): +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity.
+[*][b]Reflex weave[/b] (complexity 8): +2 melee hit and dodge, +5 shooting accuracy, -50% aiming time and attack cooldowns, no stagger.
+[*][b]Astraltech heritage[/b] (complexity 16): +300% consciousness, +75% work speed, +50% to every organ and sense, +100% healing, immunity and fertility, full toxic and pollution resistance, minimal cancer, 8x lifespan, +8 beauty, +50% social and animal skills.
 [/list]
 
 [hr][/hr]
 
-Created by Anthony Therrien. Thanks to the RimWorld modding community!
+[h2]FAQ[/h2]
+[list]
+[*][b]Is it overpowered?[/b] Yes, on purpose, and priced to match.
+[*][b]Do the parts replace body parts?[/b] Most do. The Brain, Skull, Neck and Torso are implants added on top of the natural part.
+[*][b]Can I take parts out?[/b] Yes, by surgery, and they come back as items. Taking out an Astraltech part also gives back the addons installed on it.
+[*][b]Can I add it to an existing save?[/b] Yes. Removing it mid-save is not recommended.
+[*][b]Does it work on other races?[/b] The install surgeries are set up for humans.
+[/list]
+
+[hr][/hr]
+
+Created by Anthony Therrien. Report issues in the comments. Thanks to the RimWorld modding community!
