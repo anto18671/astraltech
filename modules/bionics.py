@@ -1,11 +1,13 @@
 from .utils import (BODY_PARTS, VALID_STATS, VALID_CAPACITIES, ASTRALTECH_LORE, BIONIC_WORK_TO_MAKE,
-                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, crafting_cost, market_value)
+                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, IMPLANT_REMOVE_WORKER,
+                    crafting_cost, market_value, generate_removal_recipe)
 import xml.etree.ElementTree as ET
 import xml.dom.minidom
 
 class Bionic:
     def __init__(self, bionic_name, label, description, part_efficiency, target_value, mass,
-                 body_part, damage_multiplier=1.0, additional_stats=None, replace_part=True, compatible_addons=None):
+                 body_part, damage_multiplier=1.0, additional_stats=None, replace_part=True, compatible_addons=None,
+                 hunger_rate_factor=None):
         if body_part not in BODY_PARTS:
             raise ValueError(f"Body part '{body_part}' not found in the list of valid parts.")
 
@@ -21,10 +23,14 @@ class Bionic:
         self.additional_stats = additional_stats or []
         self.replace_part = replace_part
         self.compatible_addons = compatible_addons or []
+        self.hunger_rate_factor = hunger_rate_factor
         self.thing_class = "ThingWithComps"
 
+        # Addons install on this bionic's body part, and only once this bionic is there
         for addon in self.compatible_addons:
             addon.body_part = body_part
+            addon.required_hediff = f"{self.bionic_name}_hediff"
+            addon.bionic_label = label
 
         # Process stats
         self.stat_offsets = []
@@ -197,61 +203,48 @@ class Bionic:
         added_part_props.append(self.generate_xml_element("partEfficiency", str(self.part_efficiency)))
         root.append(added_part_props)
 
-        # Add special stages for Astraltech Stomach
-        if self.bionic_name == "Astraltech_Stomach":
-            stages = self.generate_xml_element("stages")
-            stage = self.generate_xml_element("li")
+        stages = self.generate_xml_element("stages")
+        stage = self.generate_xml_element("li")
 
-            # Stat offsets specific to Astraltech Stomach
+        if self.stat_offsets:
             stat_offsets = self.generate_xml_element("statOffsets")
-            stat_offsets.append(self.generate_xml_element("RestRateMultiplier", "0.2"))
-            stat_offsets.append(self.generate_xml_element("InjuryHealingFactor", "0.2"))
-            stat_offsets.append(self.generate_xml_element("ImmunityGainSpeed", "0.2"))
-            stat_offsets.append(self.generate_xml_element("MaxNutrition", "0.5"))
+            for stat in self.stat_offsets:
+                stat_offsets.append(self.generate_xml_element(stat.name, str(stat.value)))
             stage.append(stat_offsets)
 
-            stage.append(self.generate_xml_element("hungerRateFactor", "0.25"))
+        if self.stat_factors:
+            stat_factors = self.generate_xml_element("statFactors")
+            for stat in self.stat_factors:
+                stat_factors.append(self.generate_xml_element(stat.name, str(stat.value)))
+            stage.append(stat_factors)
 
+        if self.hunger_rate_factor is not None:
+            stage.append(self.generate_xml_element("hungerRateFactor", str(self.hunger_rate_factor)))
+
+        if self.capacity_factors or self.capacity_offsets:
             cap_mods = self.generate_xml_element("capMods")
-            cap_mod_eating = self.generate_xml_element("li")
-            cap_mod_eating.append(self.generate_xml_element("capacity", "Eating"))
-            cap_mod_eating.append(self.generate_xml_element("postFactor", "1.2"))
-            cap_mods.append(cap_mod_eating)
-
-            cap_mod_moving = self.generate_xml_element("li")
-            cap_mod_moving.append(self.generate_xml_element("capacity", "Moving"))
-            cap_mod_moving.append(self.generate_xml_element("postFactor", "1.1"))
-            cap_mods.append(cap_mod_moving)
-
+            for stat in self.capacity_factors + self.capacity_offsets:
+                cap_mod = self.generate_xml_element("li")
+                cap_mod.append(self.generate_xml_element("capacity", stat.name))
+                cap_mod.append(self.generate_xml_element("postFactor" if stat.mod_type == "factor" else "offset", str(stat.value)))
+                cap_mods.append(cap_mod)
             stage.append(cap_mods)
-            stages.append(stage)
-            root.append(stages)
 
-        else:
-            # Add general stages for other bionics
-            stages = self.generate_xml_element("stages")
-            stage = self.generate_xml_element("li")
-            
-            if self.stat_offsets:
-                stat_offsets = self.generate_xml_element("statOffsets")
-                for stat in self.stat_offsets:
-                    stat_offsets.append(self.generate_xml_element(stat.name, str(stat.value)))
-                stage.append(stat_offsets)
-            
-            if self.capacity_factors or self.capacity_offsets:
-                cap_mods = self.generate_xml_element("capMods")
-                for stat in self.capacity_factors + self.capacity_offsets:
-                    cap_mod = self.generate_xml_element("li")
-                    cap_mod.append(self.generate_xml_element("capacity", stat.name))
-                    cap_mod.append(self.generate_xml_element("postFactor" if stat.mod_type == "factor" else "offset", str(stat.value)))
-                    cap_mods.append(cap_mod)
-                stage.append(cap_mods)
-
-            stages.append(stage)
-            root.append(stages)
+        stages.append(stage)
+        root.append(stages)
 
         # Convert to string and prettify
         xml_string = ET.tostring(root, encoding="unicode")
         pretty_xml = xml.dom.minidom.parseString(xml_string).toprettyxml(indent="  ")
 
         return "\n".join(pretty_xml.split("\n")[1:])
+
+    def generate_removal_instruction(self):
+        """Removal surgery for bionics added on top of the natural part; it also gives back their addons.
+
+        Bionics that replace the body part need none: vanilla's remove-part surgery already
+        returns the bionic and every addon on it.
+        """
+        if self.replace_part:
+            return ""
+        return generate_removal_recipe(self.bionic_name, self.label, IMPLANT_REMOVE_WORKER)

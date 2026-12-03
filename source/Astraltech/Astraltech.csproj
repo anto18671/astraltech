@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Astraltech's surgery workers. One net472 build is loaded by RimWorld 1.5, 1.6 and 1.7:
+    1.7 runs on Ludeon's .NET 10 runtime, which still loads net472 mod assemblies.
+    Compiled against the 1.6 reference assemblies, using only APIs that 1.5 and 1.7 share.
+
+    Output goes to assets/Assemblies; main.py copies it into the mod's Assemblies folder.
+    Build it before running main.py whenever the C# changes:
+      dotnet build source/Astraltech/Astraltech.csproj -c Release
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Astraltech</AssemblyName>
+    <RootNamespace>Astraltech</RootNamespace>
+    <OutputPath>..\..\assets\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- Reference-only RimWorld assemblies, never copied to the output. -->
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.6.4871" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+</Project>

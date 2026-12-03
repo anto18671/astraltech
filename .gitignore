@@ -1,2 +1,4 @@
 __pycache__
 opencode.jsonc
+bin/
+obj/

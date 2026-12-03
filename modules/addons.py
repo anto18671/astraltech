@@ -1,5 +1,6 @@
 from .utils import (VALID_STATS, VALID_CAPACITIES, ASTRALTECH_LORE, ADDON_WORK_TO_MAKE,
-                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, crafting_cost, market_value)
+                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, ADDON_EXTENSION_CLASS,
+                    ADDON_INSTALL_WORKER, crafting_cost, market_value, generate_removal_recipe)
 import xml.etree.ElementTree as ET
 import xml.dom.minidom
 
@@ -10,7 +11,10 @@ class Addon:
         self.description = ASTRALTECH_LORE.strip() + "\n\n" + description
         self.target_value = target_value
         self.tex_path = "Things/Item/Health/AstralAddons"
+        # Set by the Bionic that lists this addon
         self.body_part = None
+        self.required_hediff = None
+        self.bionic_label = None
         self.additional_stats = additional_stats or []
         self.thing_class = "ThingWithComps"
         self.part_efficiency = part_efficiency
@@ -47,7 +51,7 @@ class Addon:
         
         root.append(self.generate_xml_element("defName", self.addon_name))
         root.append(self.generate_xml_element("label", self.label))
-        root.append(self.generate_xml_element("description", self.description))
+        root.append(self.generate_xml_element("description", f"{self.description}\n\nOnly installs on the {self.bionic_label}."))
         root.append(self.generate_xml_element("techLevel", "Spacer"))
         root.append(self.generate_xml_element("thingClass", self.thing_class))
 
@@ -105,9 +109,9 @@ class Addon:
         
         root.append(self.generate_xml_element("defName", f"Install_{self.addon_name}"))
         root.append(self.generate_xml_element("label", f"install {self.label.lower()}"))
-        root.append(self.generate_xml_element("description", f"Install an {self.label.lower()}."))
+        root.append(self.generate_xml_element("description", f"Install an {self.label.lower()} on the {self.bionic_label.lower()}."))
         root.append(self.generate_xml_element("jobString", f"Installing {self.label.lower()}."))
-        root.append(self.generate_xml_element("workerClass", "Recipe_InstallImplant"))
+        root.append(self.generate_xml_element("workerClass", ADDON_INSTALL_WORKER))
         root.append(self.generate_xml_element("anesthetize", "true"))
         root.append(self.generate_xml_element("workAmount", "4500"))
         root.append(self.generate_xml_element("surgerySuccessChanceFactor", "1.2"))
@@ -211,8 +215,18 @@ class Addon:
         stages.append(stage)
         root.append(stages)
 
+        # Read by the C# install and removal workers: the Astraltech part this addon sits on
+        mod_extensions = self.generate_xml_element("modExtensions")
+        extension = self.generate_xml_element("li", attrib={"Class": ADDON_EXTENSION_CLASS})
+        extension.append(self.generate_xml_element("requiredHediff", self.required_hediff))
+        mod_extensions.append(extension)
+        root.append(mod_extensions)
+
         # Convert to string and prettify
         xml_string = ET.tostring(root, encoding="unicode")
         pretty_xml = xml.dom.minidom.parseString(xml_string).toprettyxml(indent="  ")
 
         return "\n".join(pretty_xml.split("\n")[1:])
+
+    def generate_removal_instruction(self):
+        return generate_removal_recipe(self.addon_name, self.label, "Recipe_RemoveImplant")

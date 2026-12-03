@@ -2,316 +2,148 @@
 
 ![Astraltech Logo](assets/steam.png)
 
-## Overview
-
-Astraltech Bionic Implants is an ambitious RimWorld mod that introduces a new tier of advanced bionics, pushing the boundaries of human enhancement to extraordinary levels. Developed by a mysterious faction from beyond known space, these implants offer unprecedented abilities that border on the supernatural, allowing your colonists to transcend the limits of human capability.
+Astraltech is the next leap in bionic technology, beyond even archotech. Built in secret for a chosen few by a faction from beyond the known stars, only scattered fragments of it have ever reached the Rim. Reverse-engineer them and your colonists become far more than human.
 
 ---
 
 ## Features
 
-- **41 New Bionic Parts**: Each Astraltech implant is a masterpiece of biotechnology, offering unprecedented enhancements to human capabilities.
-- **16 New Adult Backstories**: Rich narratives influenced by encounters with Astraltech technology.
-- **16 New Child Backstories**: Unique experiences shaped by the indirect influence of Astraltech.
-- **Modular Addon System**: Many Astraltech bionics support powerful addons, allowing for further customization and enhancement.
-- **Balanced Progression**: While incredibly powerful, Astraltech bionics are appropriately rare and expensive, maintaining game balance.
-- **Lore-Friendly**: Seamlessly integrates into the RimWorld universe, expanding on the existing bionic and archotech concepts.
-- **High-Quality Textures**: Each bionic part comes with its own unique, high-resolution texture (coming soon).
-- **Crafting System**: Research Astraltech Bionics (requires Bionics and Advanced Fabrication), then build the 6x3 Astraltech workbench, the only bench that can fabricate implants and addons (Crafting 10), from plasteel, advanced components, gold and silver.
+- **45 new parts:** 18 bionics plus 27 addons that install on top of their Astraltech part.
+- **Built-in armor:** the full armor set gives 150% sharp, 120% blunt and 90% heat natural armor, on top of whatever your colonist wears.
+- **Astraltech workbench:** a 6x3 rotatable bench, the only place Astraltech parts can be made.
+- **Endgame progression:** its own research tab, a Crafting 10 requirement, and recipes that need gold and silver as well as plasteel and advanced components.
+- **Not on enemies:** raiders and traders never spawn with Astraltech parts. They turn up only rarely as quest rewards.
+- **32 backstories:** 16 adult and 16 child, about people Astraltech touched from the outside. They never come with implants.
+- **No DLC required.** The Psionic Resonator addon is built for Royalty psycasters.
+
+## Getting Astraltech parts
+
+1. **Research** Astraltech Bionics (Astraltech tab, 10,000 points). Needs Bionics, Advanced Fabrication, a hi-tech research bench and a multi-analyzer.
+2. **Build** the Astraltech workbench (Production tab) with a Construction 8 colonist: 300 steel, 150 plasteel, 8 advanced components and 50 gold, 4,000 work. It draws 600 W of power.
+3. **Craft** at the Astraltech workbench with a Crafting 10 colonist, using plasteel, advanced components, gold and silver. Bionics take 2,000 work and addons 1,000. The Astraltech Brain, the most expensive part, takes 40 advanced components, 360 plasteel, 560 gold and 5,600 silver.
+4. **Install** with a Medicine 8 doctor. Each addon only installs on its own Astraltech part, so install the bionic first.
 
 ---
 
-# Astraltech Implants and Addons
+## Implants and addons
 
-## 🦴 Astraltech Skull
+Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are installed.
 
-The **Astraltech Skull** offers superior protection for the brain while enhancing cognitive speed and sensory perception.
+### 🧠 Brain
 
-- **Cranial Reinforcement:**
-  - Improves resistance to brain trauma
-  - Aesthetic enhancement for a strikingly beautiful appearance
++250% consciousness, +300% learning, +250% research speed, +7.5 shooting accuracy, +2.5 melee hit, +60% tend quality and surgery success, faster meditation, better social skills.
 
-## 🧠 Astraltech Brain
+- **Working Memory Augmentation:** +50% consciousness, +100% learning and research speed, +10% work speed, +20% surgery success.
+- **Emotional Regulator:** -40% mental break threshold, +50% negotiation, +25% trade prices, +30% social impact.
+- **Cognitive Synchronizer:** +25% consciousness, +10% work speed, +10% manipulation, +20% learning, +25% construction success chance.
+- **Rapid Thought Accelerator:** +25% consciousness, +50% learning, +10% work speed, +2 melee hit, +1.25 shooting accuracy, +1 melee dodge.
+- **Psionic Resonator:** +50% psychic sensitivity, +0.30/s neural heat recovery, faster meditation, +25% consciousness, +30% animal taming chance.
+- **Homeostasis Governor:** +15% pain shock threshold, -30% sleep fall rate, +25% consciousness, +20% immunity gain speed.
+- **Reflex Targeting Core:** -50% aiming time, +50% sight, +25% consciousness, +1.5 shooting accuracy.
+- **Combat Motor Cortex:** -50% ranged cooldown, -25% melee cooldown, +25% consciousness, +15% melee damage.
 
-The **Astraltech Brain** dramatically enhances intelligence, memory, and multitasking, making it a pinnacle of neurotechnology.
+### 🦴 Skull
 
-### Addons:
++10% sharp and +20% blunt armor, +2 beauty, +25% social impact, negotiation and trade prices.
 
-1. **Working Memory Augmentation:**
+### 👁️ Eye
 
-   - Boosts short-term memory and cognitive agility
-   - Ideal for complex decision-making
-   - Raises surgery success chance by 20%
+200% efficiency, +6 shooting accuracy, +10% manipulation.
 
-2. **Emotional Regulator:**
+- **Targeting Enhancer:** +25% sight, +2 shooting accuracy, -15% aiming time.
+- **Motion Detection Module:** +25% sight, +4 melee hit, +10% manipulation, +1 melee dodge.
 
-   - Stabilizes emotional responses
-   - Enhances clarity of thought and social interactions
-   - Raises social impact by 30%
+### 👂 Ear
 
-3. **Cognitive Synchronizer:**
+200% efficiency, +1 shooting accuracy, +0.5 melee hit, +20% negotiation, +10% social impact.
 
-   - Tunes brainwaves for better focus and multitasking
-   - Increases productivity
-   - Raises construction success chance by 25%
+- **Sound Amplifier:** +20% hearing, +0.5 shooting accuracy, +0.5 melee hit, +15% negotiation.
+- **Noise Filter:** +20% hearing, +0.5 shooting accuracy, +0.5 melee hit, -5% mental break threshold.
+- **Echo Locator:** +10% hearing, +10% sight, +0.5 melee dodge, -50% chance to spring traps.
 
-4. **Rapid Thought Accelerator:**
+### 👃 Nose
 
-   - Increases brain processing speed for faster reactions
-   - Ideal for high-stakes situations requiring quick decisions
-   - Improves melee dodge chance
+200% efficiency, +1 beauty, +25% social impact, -50% food poisoning chance on meals they cook, +20% breathing.
 
-5. **Psionic Resonator:**
+### 👄 Jaw
 
-   - Boosts psychic sensitivity, neural heat recovery and meditation psyfocus gain
-   - Built for psycasters, at the cost of feeling psychic drones more strongly
-   - Raises animal taming chance by 30%
+125% efficiency, +1 beauty, +25% social impact and negotiation, +10% trade prices.
 
-6. **Homeostasis Governor:**
+### 🦴 Neck
 
-   - Raises the pain shock threshold so the user stays standing through heavy injuries
-   - Slows how fast the need for sleep builds up
-   - Speeds up immunity gain by 20%
++10% sharp armor, +1 melee dodge, +10% manipulation, +20% breathing.
 
-7. **Reflex Targeting Core:**
+### 💪 Arm
 
-   - Cuts aiming time by 50% with no accuracy penalty
-   - Sharpens sight and boosts consciousness
-   - Further improves shooting accuracy
+250% efficiency, +80% manipulation, +20% work speed, +25% construction speed, +4 shooting accuracy, +2.5 melee hit, +30% to all medical work.
 
-8. **Combat Motor Cortex:**
-   - Shortens the cooldown between ranged attacks by 50%
-   - Shortens the cooldown between melee attacks by 25%
-   - Boosts consciousness
-   - Increases melee damage by 15%
+- **Shoulder Reinforcement:** +25% manipulation, +25% melee damage, +30 carrying capacity.
 
-## 👁️ Astraltech Eye
+### 🦴 Spine
 
-The **Astraltech Eye** offers superhuman visual acuity, enhancing reaction speed, low-light vision, and combat targeting.
+250% efficiency, +40% moving, +25% manipulation, +20% consciousness, +3 melee dodge.
 
-### Addons:
+- **Posture Enhancer:** +1 beauty, +25% social impact, +10% manipulation, +15% negotiation.
+- **Stability Module:** +3 shooting accuracy, +10% manipulation, -50% stagger duration when hit.
+- **Agility Booster:** +20% moving, +2 melee dodge, +0.3 move speed.
 
-1. **Targeting Enhancer:**
+### 🛡️ Ribcage
 
-   - Improves accuracy and focus
-   - Perfect for combat situations
-   - Cuts aiming time by 15%
+200% efficiency, +35% sharp and +30% blunt armor, +25% breathing.
 
-2. **Motion Detection Module:**
-   - Detects and tracks movement with precision
-   - Increases reaction speed in fast-paced environments
-   - Improves melee dodge chance
+### 🫁 Torso
 
-## 👂 Astraltech Ear
++15% sharp, +20% blunt and +10% heat armor, +25% moving, +25% manipulation, +10% blood pumping.
 
-The **Astraltech Ear** provides enhanced hearing, with superhuman auditory detection and noise filtering.
+- **Resilience Enhancer:** +40% sharp, +20% blunt and +30% heat armor, +15% pain shock threshold.
+- **Core Stabilizer:** +25% moving, +20% manipulation, +25% mining speed.
+- **Durability Matrix:** +15% sharp and +20% blunt armor, +10% melee damage, -10% damage taken.
+- **Metabolic Regulator:** +20% moving, +10% consciousness, +20% rest rate.
+- **Internal Shielding:** +15% sharp, +10% blunt and +30% heat armor, +10% melee damage, +30% toxic resistance.
+- **Shaper:** +2 beauty, +50% social impact, +10% trade prices.
+- **Skin Enhancer:** +10% sharp and +20% heat armor, +2 beauty, +50% social impact, comfortable down to 10°C colder.
 
-### Addons:
+### ❤️ Heart
 
-1. **Sound Amplifier:**
+200% efficiency, +100% blood pumping, +20% moving, +20% consciousness.
 
-   - Amplifies distant sounds
-   - Ideal for long-range auditory detection
-   - Raises negotiation ability by 15%
+- **Cardio Boost:** +20% blood pumping, +25% moving, +30% healing.
 
-2. **Noise Filter:**
+### 🫁 Lung
 
-   - Removes unwanted background noise
-   - Improves auditory perception in chaotic environments
-   - Lowers the mental break threshold by 5%
+200% efficiency, +100% breathing, +25% moving, +10% consciousness.
 
-3. **Echo Locator:**
-   - Uses echolocation for spatial awareness
-   - Enhances threat detection
-   - Halves the chance of springing traps
+### 🫘 Kidney
 
-## 👃 Astraltech Nose
+200% efficiency, +75% blood filtration, +10% consciousness.
 
-The **Astraltech Nose** enhances olfactory sensitivity, providing superhuman detection of airborne particles.
+### 🧪 Liver
 
-- **Key Features:**
-  - Detects complex chemical compounds
-  - Long-range scent tracking
-  - Identifies poisons and toxins
+200% efficiency, +100% blood filtration, +10% consciousness.
 
-## 👄 Astraltech Jaw
+### 🍔 Stomach
 
-The **Astraltech Jaw** grants superhuman articulation and bite force, perfecting both speech and physical strength.
+200% efficiency, hunger rate cut to 25%, +50% max nutrition, +20% healing, immunity gain and rest rate, +20% eating, +10% moving.
 
-- **Key Features:**
-  - Flawless articulation in any language
-  - Superhuman bite force and enhanced persuasion abilities
+- **Metabolic Optimizer:** +25% blood filtration, +10% consciousness, +50% eating speed.
 
-## 🦴 Astraltech Neck
+### 🦴 Pelvis
 
-The **Astraltech Neck** provides structural integrity, offering superhuman durability, flexibility, and perfect posture control.
+250% efficiency, +20% moving, +1 melee hit, +1 melee dodge.
 
-- **Key Features:**
-  - Resistance to neck injuries
-  - Enhanced range of motion and sensory processing
+### 🦿 Leg
 
-## 💪 Astraltech Arm
+250% efficiency, +50% moving, +1 melee dodge.
 
-The **Astraltech Arm** delivers superhuman strength and dexterity, allowing for precise, powerful movements.
-
-### Addon:
-
-1. **Shoulder Reinforcement:**
-   - Increases structural integrity and power output
-   - Provides unbreakable resilience
-   - Increases carrying capacity by 30
-
-## 🦴 Astraltech Spine
-
-The **Astraltech Spine** enhances core stability and flexibility, improving overall physical coordination and balance.
-
-### Addons:
-
-1. **Posture Enhancer:**
-
-   - Ensures perfect body alignment and comfort
-   - Boosts physical efficiency and endurance
-   - Raises negotiation ability by 15%
-
-2. **Stability Module:**
-
-   - Grants supernatural core stability
-   - Prevents knockdowns and enhances precision
-   - Halves stagger duration when hit
-
-3. **Agility Booster:**
-   - Drastically increases agility and reflexes
-   - Ideal for fast, fluid movements
-   - Increases move speed by 0.3 cells per second
-
-## 🦴 Astraltech Ribcage
-
-The **Astraltech Ribcage** provides impenetrable protection for vital organs, dispersing energy from impacts.
-
-- **Key Features:**
-  - Superior protection from crushing and penetrating injuries
-  - Enhanced breathing capacity
-
-## 🫁 Astraltech Torso
-
-The **Astraltech Torso** offers hyper-advanced internal support systems, granting resilience, endurance, and physical performance.
-
-### Addons:
-
-1. **Resilience Enhancer:**
-
-   - Enhances toughness and endurance
-   - Provides near-immunity to harsh conditions
-   - Raises the pain shock threshold by 15%
-
-2. **Core Stabilizer:**
-
-   - Improves internal balance and efficiency
-   - Reduces energy expenditure
-   - Raises mining speed by 25%
-
-3. **Durability Matrix:**
-
-   - Near-invulnerability to physical damage
-   - Vital for combat situations
-   - Reduces all incoming damage by 10%
-
-4. **Metabolic Regulator:**
-
-   - Optimizes energy use
-   - Eliminates fatigue
-   - Speeds up rest recovery by 20%
-
-5. **Internal Shielding:**
-
-   - Protects against impacts by dispersing energy
-   - Enhances survivability
-   - Adds 30% toxic resistance
-
-6. **Body Shaper:**
-
-   - Sculpts physique to perfection
-   - Enhances muscle tone and attractiveness
-   - Improves trade prices by 10%
-
-7. **Skin Enhancer:**
-   - Perfects skin at the cellular level
-   - Provides flawless appearance and youthfulness
-   - Stays comfortable in temperatures 10°C colder
-
-## ❤️ Astraltech Heart
-
-The **Astraltech Heart** eliminates fatigue and enhances stamina, allowing for peak physical performance.
-
-### Addon:
-
-1. **Cardio Boost:**
-   - Further enhances heart capabilities
-   - Eliminates physical exhaustion
-   - Speeds up wound healing by 30%
-
-## 🫁 Astraltech Lung
-
-The **Astraltech Lung** dramatically improves respiratory capacity, enabling the user to perform in low-oxygen environments.
-
-- **Key Features:**
-  - Superhuman breathing capacity and toxin filtration
-  - Increased endurance and stamina
-
-## 🫘 Astraltech Kidney
-
-The **Astraltech Kidney** vastly improves the body’s toxin filtration system, enhancing overall vitality and resilience.
-
-- **Key Features:**
-  - Superhuman toxin filtration
-  - Enhanced hydration regulation
-  - Near-immunity to diseases
-
-## 🫁 Astraltech Liver
-
-The **Astraltech Liver** provides unmatched detoxification and healing, with near-immunity to toxins and diseases.
-
-- **Key Features:**
-  - Accelerated healing and tissue regeneration
-  - Unmatched detoxification
-
-## 🫁 Astraltech Stomach
-
-The **Astraltech Stomach** enhances nutrient absorption and energy extraction, drastically reducing food requirements.
-
-### Addon:
-
-1. **Metabolic Optimizer:**
-   - Maximizes energy extraction from minimal food
-   - Provides near-limitless endurance
-   - Eats 50% faster
-
-## 🦴 Astraltech Pelvis
-
-The **Astraltech Pelvis** enhances lower body strength and stability, improving agility and endurance.
-
-- **Key Features:**
-  - Superhuman strength and agility
-  - Enhanced shock absorption for high-impact activities
-
-## 🦿 Astraltech Leg
-
-The **Astraltech Leg** offers superhuman speed, agility, and jumping capabilities, improving balance and energy efficiency.
-
-### Addon:
-
-1. **Knee Enhancement:**
-   - Enhances knee flexibility and mobility
-   - Enables faster, more agile movement
-   - Raises plant work speed by 20%
+- **Knee Enhancement:** +25% moving, +0.5 melee dodge, +20% plant work speed.
 
 ---
 
-## 🔍 Backstories:
+## Backstories
 
-This mod introduces a variety of rich, Astraltech-influenced backstories, providing characters with narratives that reflect their encounters with Astraltech technology. These backstories are not about characters who have received implants themselves, but rather those whose lives have been impacted by the powerful technology in indirect ways.
+These backstories are about people whose lives Astraltech touched from the outside, not people who received implants themselves.
 
-### Adult Backstories:
+### Adult backstories
 
 - Astraltech Salvager
 - Bionic Research Assistant
@@ -330,7 +162,7 @@ This mod introduces a variety of rich, Astraltech-influenced backstories, provid
 - Astraltech Black Market Surgeon
 - Astraltech Hacker
 
-### Child Backstories:
+### Child backstories
 
 - Astraltech Warehouse Child
 - Bionic Trader's Assistant
@@ -351,59 +183,60 @@ This mod introduces a variety of rich, Astraltech-influenced backstories, provid
 
 ---
 
-### Balanced Gameplay
+## FAQ
 
-While Astraltech implants offer powerful enhancements, they are designed to integrate into the RimWorld experience without breaking game balance:
-
-- Expensive to produce, requiring advanced materials and components
-- Surgical procedures to install implants carry risks
-
-### Lore-Friendly Integration
-
-Astraltech comes with a rich backstory that fits seamlessly into the RimWorld universe:
-
-- Mysterious origin from an advanced faction beyond known space
-- Hints at greater technological marvels yet to be discovered
-- Adds depth and intrigue to your colony's technological progression
+- **Is it overpowered?** Yes, on purpose, and priced to match: 10,000 research, a dedicated workbench, Crafting 10 and plenty of gold and silver per part.
+- **Do the parts replace body parts?** Most do. The Brain, Skull, Neck and Torso are implants added on top of the natural part.
+- **Can I take parts out?** Yes, by surgery, and they come back as items. Taking out an Astraltech part also gives back the addons installed on it.
+- **Can I add it to an existing save?** Yes. Removing it mid-save is not recommended.
+- **Does it work on other races?** The install surgeries are set up for humans.
 
 ## Installation
 
-1. Subscribe to the mod on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3337372073&searchtext=Astraltech+Bionic+Implants)
-
+1. Subscribe to the mod on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3337372073&searchtext=Astraltech+Bionic+Implants).
 2. Launch RimWorld and enable "Astraltech Bionic Implants" in the Mods menu.
-
 3. Start a new game or load an existing save to begin researching and crafting Astraltech implants.
 
 ## Compatibility
 
-- Supports RimWorld 1.5, 1.6, and 1.7
-- Should be compatible with most other mods, including:
-  - Other bionic/prosthetics mods (Astraltech will appear as a separate, advanced tier)
-  - Combat mods (enhances combat capabilities without breaking balance)
-  - Work and crafting mods (integrates well with mods that add new workbenches or crafting systems)
+- Supports RimWorld 1.5, 1.6 and 1.7.
+- Built to work alongside other mods, including other bionics mods: Astraltech is a separate, higher tier.
 
-If you encounter any compatibility issues, please report them on our [Issues page](https://github.com/anto18671/astraltech/issues).
+If you run into a compatibility issue, please report it on the [Issues page](https://github.com/anto18671/astraltech/issues).
+
+## Building from source
+
+The `Astraltech/` folder is the mod as it ships, and it is generated: edit the Python in `main.py` and `modules/`, not the XML.
+
+1. If you changed the C# in `source/Astraltech/` (the addon install and removal surgeries), rebuild the assembly. This needs the .NET 8 SDK or newer, and writes `assets/Assemblies/Astraltech.dll`:
+   ```
+   dotnet build source/Astraltech/Astraltech.csproj -c Release
+   ```
+2. Regenerate the mod. This needs Python 3 and Pillow:
+   ```
+   python main.py
+   ```
 
 ## Contributing
 
-We welcome contributions from the community! If you'd like to contribute to the development of Astraltech Bionic Implants, please:
+Contributions are welcome. To contribute:
 
-1. Fork the repository
-2. Create a new branch for your feature
-3. Commit your changes
-4. Push to the branch
-5. Create a new Pull Request
+1. Fork the repository.
+2. Create a new branch for your feature.
+3. Commit your changes.
+4. Push to the branch.
+5. Open a pull request.
 
-### Areas We Need Help With
+### Areas we need help with
 
 - Balancing and playtesting
 - Compatibility testing with popular mods
 - Localization to other languages
-- Art and textures for new implants or UI elements
+- Art and textures for the implants and addons
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
 ## Credits
 
@@ -412,6 +245,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- For bug reports and feature requests, please use our [GitHub Issues page](https://github.com/anto18671/astraltech/issues)
-
-Enjoy your journey into the future of human enhancement with Astraltech Bionic Implants!
+- For bug reports and feature requests, please use the [GitHub Issues page](https://github.com/anto18671/astraltech/issues).

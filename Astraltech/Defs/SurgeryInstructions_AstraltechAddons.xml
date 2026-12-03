@@ -3,9 +3,9 @@
 <RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Working_Memory_Augmentation</defName>
   <label>install astraltech working memory augmentation</label>
-  <description>Install an astraltech working memory augmentation.</description>
+  <description>Install an astraltech working memory augmentation on the astraltech brain.</description>
   <jobString>Installing astraltech working memory augmentation.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -47,11 +47,47 @@
   <addsHediff>Astraltech_Working_Memory_Augmentation_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Working_Memory_Augmentation</defName>
+  <label>remove astraltech working memory augmentation</label>
+  <description>Remove the astraltech working memory augmentation.</description>
+  <jobString>Removing astraltech working memory augmentation.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Working_Memory_Augmentation</ThingDef>
+    <HediffDef>Astraltech_Working_Memory_Augmentation_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Working_Memory_Augmentation_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Emotional_Regulator</defName>
   <label>install astraltech emotional regulator</label>
-  <description>Install an astraltech emotional regulator.</description>
+  <description>Install an astraltech emotional regulator on the astraltech brain.</description>
   <jobString>Installing astraltech emotional regulator.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -93,11 +129,47 @@
   <addsHediff>Astraltech_Emotional_Regulator_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Emotional_Regulator</defName>
+  <label>remove astraltech emotional regulator</label>
+  <description>Remove the astraltech emotional regulator.</description>
+  <jobString>Removing astraltech emotional regulator.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Emotional_Regulator</ThingDef>
+    <HediffDef>Astraltech_Emotional_Regulator_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Emotional_Regulator_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Cognitive_Synchronizer</defName>
   <label>install astraltech cognitive synchronizer</label>
-  <description>Install an astraltech cognitive synchronizer.</description>
+  <description>Install an astraltech cognitive synchronizer on the astraltech brain.</description>
   <jobString>Installing astraltech cognitive synchronizer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -139,11 +211,47 @@
   <addsHediff>Astraltech_Cognitive_Synchronizer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Cognitive_Synchronizer</defName>
+  <label>remove astraltech cognitive synchronizer</label>
+  <description>Remove the astraltech cognitive synchronizer.</description>
+  <jobString>Removing astraltech cognitive synchronizer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Cognitive_Synchronizer</ThingDef>
+    <HediffDef>Astraltech_Cognitive_Synchronizer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Cognitive_Synchronizer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechThoughtAccelerator</defName>
   <label>install astraltech rapid thought accelerator</label>
-  <description>Install an astraltech rapid thought accelerator.</description>
+  <description>Install an astraltech rapid thought accelerator on the astraltech brain.</description>
   <jobString>Installing astraltech rapid thought accelerator.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -185,11 +293,47 @@
   <addsHediff>AstraltechThoughtAccelerator_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechThoughtAccelerator</defName>
+  <label>remove astraltech rapid thought accelerator</label>
+  <description>Remove the astraltech rapid thought accelerator.</description>
+  <jobString>Removing astraltech rapid thought accelerator.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechThoughtAccelerator</ThingDef>
+    <HediffDef>AstraltechThoughtAccelerator_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechThoughtAccelerator_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechPsionicResonator</defName>
   <label>install astraltech psionic resonator</label>
-  <description>Install an astraltech psionic resonator.</description>
+  <description>Install an astraltech psionic resonator on the astraltech brain.</description>
   <jobString>Installing astraltech psionic resonator.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -231,11 +375,47 @@
   <addsHediff>AstraltechPsionicResonator_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechPsionicResonator</defName>
+  <label>remove astraltech psionic resonator</label>
+  <description>Remove the astraltech psionic resonator.</description>
+  <jobString>Removing astraltech psionic resonator.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechPsionicResonator</ThingDef>
+    <HediffDef>AstraltechPsionicResonator_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechPsionicResonator_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechHomeostasisGovernor</defName>
   <label>install astraltech homeostasis governor</label>
-  <description>Install an astraltech homeostasis governor.</description>
+  <description>Install an astraltech homeostasis governor on the astraltech brain.</description>
   <jobString>Installing astraltech homeostasis governor.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -277,11 +457,47 @@
   <addsHediff>AstraltechHomeostasisGovernor_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechHomeostasisGovernor</defName>
+  <label>remove astraltech homeostasis governor</label>
+  <description>Remove the astraltech homeostasis governor.</description>
+  <jobString>Removing astraltech homeostasis governor.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechHomeostasisGovernor</ThingDef>
+    <HediffDef>AstraltechHomeostasisGovernor_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechHomeostasisGovernor_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechReflexTargetingCore</defName>
   <label>install astraltech reflex targeting core</label>
-  <description>Install an astraltech reflex targeting core.</description>
+  <description>Install an astraltech reflex targeting core on the astraltech brain.</description>
   <jobString>Installing astraltech reflex targeting core.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -323,11 +539,47 @@
   <addsHediff>AstraltechReflexTargetingCore_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechReflexTargetingCore</defName>
+  <label>remove astraltech reflex targeting core</label>
+  <description>Remove the astraltech reflex targeting core.</description>
+  <jobString>Removing astraltech reflex targeting core.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechReflexTargetingCore</ThingDef>
+    <HediffDef>AstraltechReflexTargetingCore_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechReflexTargetingCore_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechCombatMotorCortex</defName>
   <label>install astraltech combat motor cortex</label>
-  <description>Install an astraltech combat motor cortex.</description>
+  <description>Install an astraltech combat motor cortex on the astraltech brain.</description>
   <jobString>Installing astraltech combat motor cortex.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -369,11 +621,47 @@
   <addsHediff>AstraltechCombatMotorCortex_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechCombatMotorCortex</defName>
+  <label>remove astraltech combat motor cortex</label>
+  <description>Remove the astraltech combat motor cortex.</description>
+  <jobString>Removing astraltech combat motor cortex.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechCombatMotorCortex</ThingDef>
+    <HediffDef>AstraltechCombatMotorCortex_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechCombatMotorCortex_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechTargetingEnhancer</defName>
   <label>install astraltech targeting enhancer</label>
-  <description>Install an astraltech targeting enhancer.</description>
+  <description>Install an astraltech targeting enhancer on the astraltech eye.</description>
   <jobString>Installing astraltech targeting enhancer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -415,11 +703,47 @@
   <addsHediff>AstraltechTargetingEnhancer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechTargetingEnhancer</defName>
+  <label>remove astraltech targeting enhancer</label>
+  <description>Remove the astraltech targeting enhancer.</description>
+  <jobString>Removing astraltech targeting enhancer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechTargetingEnhancer</ThingDef>
+    <HediffDef>AstraltechTargetingEnhancer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechTargetingEnhancer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechMotionDetectionModule</defName>
   <label>install astraltech motion detection module</label>
-  <description>Install an astraltech motion detection module.</description>
+  <description>Install an astraltech motion detection module on the astraltech eye.</description>
   <jobString>Installing astraltech motion detection module.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -461,11 +785,47 @@
   <addsHediff>AstraltechMotionDetectionModule_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechMotionDetectionModule</defName>
+  <label>remove astraltech motion detection module</label>
+  <description>Remove the astraltech motion detection module.</description>
+  <jobString>Removing astraltech motion detection module.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechMotionDetectionModule</ThingDef>
+    <HediffDef>AstraltechMotionDetectionModule_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechMotionDetectionModule_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechSoundAmplifier</defName>
   <label>install astraltech sound amplifier</label>
-  <description>Install an astraltech sound amplifier.</description>
+  <description>Install an astraltech sound amplifier on the astraltech ear.</description>
   <jobString>Installing astraltech sound amplifier.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -507,11 +867,47 @@
   <addsHediff>AstraltechSoundAmplifier_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechSoundAmplifier</defName>
+  <label>remove astraltech sound amplifier</label>
+  <description>Remove the astraltech sound amplifier.</description>
+  <jobString>Removing astraltech sound amplifier.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechSoundAmplifier</ThingDef>
+    <HediffDef>AstraltechSoundAmplifier_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechSoundAmplifier_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechNoiseFilter</defName>
   <label>install astraltech noise filter</label>
-  <description>Install an astraltech noise filter.</description>
+  <description>Install an astraltech noise filter on the astraltech ear.</description>
   <jobString>Installing astraltech noise filter.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -553,11 +949,47 @@
   <addsHediff>AstraltechNoiseFilter_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechNoiseFilter</defName>
+  <label>remove astraltech noise filter</label>
+  <description>Remove the astraltech noise filter.</description>
+  <jobString>Removing astraltech noise filter.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechNoiseFilter</ThingDef>
+    <HediffDef>AstraltechNoiseFilter_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechNoiseFilter_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechEchoLocator</defName>
   <label>install astraltech echo locator</label>
-  <description>Install an astraltech echo locator.</description>
+  <description>Install an astraltech echo locator on the astraltech ear.</description>
   <jobString>Installing astraltech echo locator.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -599,11 +1031,47 @@
   <addsHediff>AstraltechEchoLocator_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechEchoLocator</defName>
+  <label>remove astraltech echo locator</label>
+  <description>Remove the astraltech echo locator.</description>
+  <jobString>Removing astraltech echo locator.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechEchoLocator</ThingDef>
+    <HediffDef>AstraltechEchoLocator_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechEchoLocator_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Shoulder_Reinforcement</defName>
   <label>install astraltech shoulder reinforcement</label>
-  <description>Install an astraltech shoulder reinforcement.</description>
+  <description>Install an astraltech shoulder reinforcement on the astraltech arm.</description>
   <jobString>Installing astraltech shoulder reinforcement.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -645,11 +1113,47 @@
   <addsHediff>Astraltech_Shoulder_Reinforcement_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Shoulder_Reinforcement</defName>
+  <label>remove astraltech shoulder reinforcement</label>
+  <description>Remove the astraltech shoulder reinforcement.</description>
+  <jobString>Removing astraltech shoulder reinforcement.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Shoulder_Reinforcement</ThingDef>
+    <HediffDef>Astraltech_Shoulder_Reinforcement_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Shoulder_Reinforcement_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechPostureEnhancer</defName>
   <label>install astraltech posture enhancer</label>
-  <description>Install an astraltech posture enhancer.</description>
+  <description>Install an astraltech posture enhancer on the astraltech spine.</description>
   <jobString>Installing astraltech posture enhancer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -691,11 +1195,47 @@
   <addsHediff>AstraltechPostureEnhancer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechPostureEnhancer</defName>
+  <label>remove astraltech posture enhancer</label>
+  <description>Remove the astraltech posture enhancer.</description>
+  <jobString>Removing astraltech posture enhancer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechPostureEnhancer</ThingDef>
+    <HediffDef>AstraltechPostureEnhancer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechPostureEnhancer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechStabilityModule</defName>
   <label>install astraltech stability module</label>
-  <description>Install an astraltech stability module.</description>
+  <description>Install an astraltech stability module on the astraltech spine.</description>
   <jobString>Installing astraltech stability module.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -737,11 +1277,47 @@
   <addsHediff>AstraltechStabilityModule_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechStabilityModule</defName>
+  <label>remove astraltech stability module</label>
+  <description>Remove the astraltech stability module.</description>
+  <jobString>Removing astraltech stability module.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechStabilityModule</ThingDef>
+    <HediffDef>AstraltechStabilityModule_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechStabilityModule_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechAgilityBooster</defName>
   <label>install astraltech agility booster</label>
-  <description>Install an astraltech agility booster.</description>
+  <description>Install an astraltech agility booster on the astraltech spine.</description>
   <jobString>Installing astraltech agility booster.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -783,11 +1359,47 @@
   <addsHediff>AstraltechAgilityBooster_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechAgilityBooster</defName>
+  <label>remove astraltech agility booster</label>
+  <description>Remove the astraltech agility booster.</description>
+  <jobString>Removing astraltech agility booster.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechAgilityBooster</ThingDef>
+    <HediffDef>AstraltechAgilityBooster_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechAgilityBooster_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechResilienceEnhancer</defName>
   <label>install astraltech resilience enhancer</label>
-  <description>Install an astraltech resilience enhancer.</description>
+  <description>Install an astraltech resilience enhancer on the astraltech torso.</description>
   <jobString>Installing astraltech resilience enhancer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -829,11 +1441,47 @@
   <addsHediff>AstraltechResilienceEnhancer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechResilienceEnhancer</defName>
+  <label>remove astraltech resilience enhancer</label>
+  <description>Remove the astraltech resilience enhancer.</description>
+  <jobString>Removing astraltech resilience enhancer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechResilienceEnhancer</ThingDef>
+    <HediffDef>AstraltechResilienceEnhancer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechResilienceEnhancer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechCoreStabilizer</defName>
   <label>install astraltech core stabilizer</label>
-  <description>Install an astraltech core stabilizer.</description>
+  <description>Install an astraltech core stabilizer on the astraltech torso.</description>
   <jobString>Installing astraltech core stabilizer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -875,11 +1523,47 @@
   <addsHediff>AstraltechCoreStabilizer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechCoreStabilizer</defName>
+  <label>remove astraltech core stabilizer</label>
+  <description>Remove the astraltech core stabilizer.</description>
+  <jobString>Removing astraltech core stabilizer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechCoreStabilizer</ThingDef>
+    <HediffDef>AstraltechCoreStabilizer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechCoreStabilizer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechDurabilityMatrix</defName>
   <label>install astraltech durability matrix</label>
-  <description>Install an astraltech durability matrix.</description>
+  <description>Install an astraltech durability matrix on the astraltech torso.</description>
   <jobString>Installing astraltech durability matrix.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -921,11 +1605,47 @@
   <addsHediff>AstraltechDurabilityMatrix_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechDurabilityMatrix</defName>
+  <label>remove astraltech durability matrix</label>
+  <description>Remove the astraltech durability matrix.</description>
+  <jobString>Removing astraltech durability matrix.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechDurabilityMatrix</ThingDef>
+    <HediffDef>AstraltechDurabilityMatrix_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechDurabilityMatrix_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechMetabolicRegulator</defName>
   <label>install astraltech metabolic regulator</label>
-  <description>Install an astraltech metabolic regulator.</description>
+  <description>Install an astraltech metabolic regulator on the astraltech torso.</description>
   <jobString>Installing astraltech metabolic regulator.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -967,11 +1687,47 @@
   <addsHediff>AstraltechMetabolicRegulator_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechMetabolicRegulator</defName>
+  <label>remove astraltech metabolic regulator</label>
+  <description>Remove the astraltech metabolic regulator.</description>
+  <jobString>Removing astraltech metabolic regulator.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechMetabolicRegulator</ThingDef>
+    <HediffDef>AstraltechMetabolicRegulator_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechMetabolicRegulator_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechInternalShielding</defName>
   <label>install astraltech internal shielding</label>
-  <description>Install an astraltech internal shielding.</description>
+  <description>Install an astraltech internal shielding on the astraltech torso.</description>
   <jobString>Installing astraltech internal shielding.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -1013,11 +1769,47 @@
   <addsHediff>AstraltechInternalShielding_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechInternalShielding</defName>
+  <label>remove astraltech internal shielding</label>
+  <description>Remove the astraltech internal shielding.</description>
+  <jobString>Removing astraltech internal shielding.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechInternalShielding</ThingDef>
+    <HediffDef>AstraltechInternalShielding_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechInternalShielding_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Shaper</defName>
   <label>install astraltech shaper</label>
-  <description>Install an astraltech shaper.</description>
+  <description>Install an astraltech shaper on the astraltech torso.</description>
   <jobString>Installing astraltech shaper.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -1059,11 +1851,47 @@
   <addsHediff>Astraltech_Shaper_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Shaper</defName>
+  <label>remove astraltech shaper</label>
+  <description>Remove the astraltech shaper.</description>
+  <jobString>Removing astraltech shaper.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Shaper</ThingDef>
+    <HediffDef>Astraltech_Shaper_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Shaper_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Skin_Enhancer</defName>
   <label>install astraltech skin enhancer</label>
-  <description>Install an astraltech skin enhancer.</description>
+  <description>Install an astraltech skin enhancer on the astraltech torso.</description>
   <jobString>Installing astraltech skin enhancer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -1105,11 +1933,47 @@
   <addsHediff>Astraltech_Skin_Enhancer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Skin_Enhancer</defName>
+  <label>remove astraltech skin enhancer</label>
+  <description>Remove the astraltech skin enhancer.</description>
+  <jobString>Removing astraltech skin enhancer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Skin_Enhancer</ThingDef>
+    <HediffDef>Astraltech_Skin_Enhancer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Skin_Enhancer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechCardioBoost</defName>
   <label>install astraltech cardio boost</label>
-  <description>Install an astraltech cardio boost.</description>
+  <description>Install an astraltech cardio boost on the astraltech heart.</description>
   <jobString>Installing astraltech cardio boost.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -1151,11 +2015,47 @@
   <addsHediff>AstraltechCardioBoost_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechCardioBoost</defName>
+  <label>remove astraltech cardio boost</label>
+  <description>Remove the astraltech cardio boost.</description>
+  <jobString>Removing astraltech cardio boost.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechCardioBoost</ThingDef>
+    <HediffDef>AstraltechCardioBoost_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechCardioBoost_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_AstraltechMetabolicOptimizer</defName>
   <label>install astraltech metabolic optimizer</label>
-  <description>Install an astraltech metabolic optimizer.</description>
+  <description>Install an astraltech metabolic optimizer on the astraltech stomach.</description>
   <jobString>Installing astraltech metabolic optimizer.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -1197,11 +2097,47 @@
   <addsHediff>AstraltechMetabolicOptimizer_hediff</addsHediff>
 </RecipeDef>
 <RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_AstraltechMetabolicOptimizer</defName>
+  <label>remove astraltech metabolic optimizer</label>
+  <description>Remove the astraltech metabolic optimizer.</description>
+  <jobString>Removing astraltech metabolic optimizer.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>AstraltechMetabolicOptimizer</ThingDef>
+    <HediffDef>AstraltechMetabolicOptimizer_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>AstraltechMetabolicOptimizer_hediff</removesHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
   <defName>Install_Astraltech_Knee_Enhancement</defName>
   <label>install astraltech knee enhancement</label>
-  <description>Install an astraltech knee enhancement.</description>
+  <description>Install an astraltech knee enhancement on the astraltech leg.</description>
   <jobString>Installing astraltech knee enhancement.</jobString>
-  <workerClass>Recipe_InstallImplant</workerClass>
+  <workerClass>Astraltech.Recipe_InstallAddon</workerClass>
   <anesthetize>true</anesthetize>
   <workAmount>4500</workAmount>
   <surgerySuccessChanceFactor>1.2</surgerySuccessChanceFactor>
@@ -1241,5 +2177,41 @@
     <li>Leg</li>
   </appliedOnFixedBodyParts>
   <addsHediff>Astraltech_Knee_Enhancement_hediff</addsHediff>
+</RecipeDef>
+<RecipeDef ParentName="SurgeryFlesh">
+  <defName>Remove_Astraltech_Knee_Enhancement</defName>
+  <label>remove astraltech knee enhancement</label>
+  <description>Remove the astraltech knee enhancement.</description>
+  <jobString>Removing astraltech knee enhancement.</jobString>
+  <descriptionHyperlinks>
+    <ThingDef>Astraltech_Knee_Enhancement</ThingDef>
+    <HediffDef>Astraltech_Knee_Enhancement_hediff</HediffDef>
+  </descriptionHyperlinks>
+  <workerClass>Recipe_RemoveImplant</workerClass>
+  <anesthetize>true</anesthetize>
+  <workAmount>2500</workAmount>
+  <isViolation>true</isViolation>
+  <skillRequirements>
+    <Medicine>5</Medicine>
+  </skillRequirements>
+  <recipeUsers>
+    <li>Human</li>
+  </recipeUsers>
+  <ingredients>
+    <li>
+      <filter>
+        <categories>
+          <li>Medicine</li>
+        </categories>
+      </filter>
+      <count>1</count>
+    </li>
+  </ingredients>
+  <fixedIngredientFilter>
+    <categories>
+      <li>Medicine</li>
+    </categories>
+  </fixedIngredientFilter>
+  <removesHediff>Astraltech_Knee_Enhancement_hediff</removesHediff>
 </RecipeDef>
 </Defs>

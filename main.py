@@ -1,4 +1,4 @@
-from modules.utils import write_xml_file, write_published_file_id, generate_about_xml, generate_language_keys, generate_research_xml, generate_workbench_xml
+from modules.utils import write_xml_file, write_published_file_id, generate_about_xml, generate_language_keys, generate_research_xml, generate_workbench_xml, ASSEMBLY_SOURCE
 from modules.backstory import Backstory
 from modules.bionics import Bionic
 from modules.addons import Addon
@@ -707,7 +707,7 @@ bionics_list = [
                 target_value=7400,
                 additional_stats=[
                     Stat("Manipulation", 0.25, stat_type='capacity', mod_type='offset'),
-                    Stat("MeleeDPS", 0.25, stat_type='stat', mod_type='offset'),
+                    Stat("MeleeDamageFactor", 0.25, stat_type='stat', mod_type='offset'),
                     Stat("CarryingCapacity", 30, stat_type='stat', mod_type='offset'),
                 ]
             ),
@@ -858,7 +858,7 @@ bionics_list = [
                 additional_stats=[
                     Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.2, stat_type='stat', mod_type='offset'),
-                    Stat("MeleeDPS", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("MeleeDamageFactor", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("IncomingDamageFactor", -0.1, stat_type='stat', mod_type='offset'),
                 ]
             ),
@@ -888,7 +888,7 @@ bionics_list = [
                     Stat("ArmorRating_Sharp", 0.15, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Blunt", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("ArmorRating_Heat", 0.3, stat_type='stat', mod_type='offset'),
-                    Stat("MeleeDPS", 0.1, stat_type='stat', mod_type='offset'),
+                    Stat("MeleeDamageFactor", 0.1, stat_type='stat', mod_type='offset'),
                     Stat("ToxicResistance", 0.3, stat_type='stat', mod_type='offset'),
                 ]
             ),
@@ -1025,9 +1025,14 @@ bionics_list = [
         body_part="Stomach",
         replace_part=True,
         additional_stats=[
+            Stat("RestRateMultiplier", 0.2, stat_type='stat', mod_type='offset'),
+            Stat("InjuryHealingFactor", 0.2, stat_type='stat', mod_type='offset'),
+            Stat("ImmunityGainSpeed", 0.2, stat_type='stat', mod_type='offset'),
             Stat("MaxNutrition", 0.5, stat_type='stat', mod_type='offset'),
-            Stat("Consciousness", 0.1, stat_type='capacity', mod_type='offset'),
+            Stat("Eating", 1.2, stat_type='capacity', mod_type='factor'),
+            Stat("Moving", 1.1, stat_type='capacity', mod_type='factor'),
         ],
+        hunger_rate_factor=0.25,
         compatible_addons=[
             Addon(
                 addon_name="AstraltechMetabolicOptimizer",
@@ -1156,11 +1161,13 @@ def main():
     for bionic in bionics_list:
         bionics_xml += bionic.generate_thingdef()
         bionics_surgery_xml += bionic.generate_surgery_instruction()
+        bionics_surgery_xml += bionic.generate_removal_instruction()
         bionics_hediffs_xml += bionic.generate_hediffdef()
         bionics_count += 1
         for addon in bionic.compatible_addons:
             addons_xml += addon.generate_thingdef()
             addons_surgery_xml += addon.generate_surgery_instruction()
+            addons_surgery_xml += addon.generate_removal_instruction()
             addons_hediffs_xml += addon.generate_hediffdef()
             addons_count += 1
 
@@ -1196,6 +1203,11 @@ def main():
 
     # Draw the workbench textures, one per rotation
     generate_workbench_textures()
+
+    # Copy the C# surgery workers (build source/Astraltech first if the C# changed)
+    assembly_destination = "Astraltech/Assemblies/Astraltech.dll"
+    os.makedirs(os.path.dirname(assembly_destination), exist_ok=True)
+    shutil.copy2(ASSEMBLY_SOURCE, assembly_destination)
 
     # Copy the Steam Workshop image
     steam_image_source = "assets/steam.png"

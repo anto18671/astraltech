@@ -33,6 +33,14 @@ WORKBENCH_POWER_CONSUMPTION = 600
 WORKBENCH_CONSTRUCTION_SKILL = 8
 WORKBENCH_COST = {"Steel": 300, "Plasteel": 150, "ComponentSpacer": 8, "Gold": 50}
 
+# C# classes in source/Astraltech, compiled to ASSEMBLY_SOURCE and copied into the mod by main.py
+ASSEMBLY_SOURCE = "assets/Assemblies/Astraltech.dll"
+ADDON_EXTENSION_CLASS = "Astraltech.AddonExtension"              # names the Astraltech part an addon needs
+ADDON_INSTALL_WORKER = "Astraltech.Recipe_InstallAddon"          # addons only install on their Astraltech part
+IMPLANT_REMOVE_WORKER = "Astraltech.Recipe_RemoveImplantWithAddons"  # removing an implant also gives back its addons
+REMOVAL_WORK_AMOUNT = 2500      # same as vanilla implant removal
+REMOVAL_MEDICINE_SKILL = 5      # same as vanilla implant removal
+
 # Define a preface that explains the Astraltech's superiority
 ASTRALTECH_LORE = "Astraltech is a monumental leap in bionic technology, surpassing even the mysterious Archotech devices. Secretly developed by an advanced faction beyond known stars for the elite, these implants possess seemingly supernatural abilities that push physical limits. Their full capabilities are unknown, but their power is undeniable."
 
@@ -44,6 +52,8 @@ BODY_PARTS = [
 ]
 
 # Valid stats for bionics and addons targeted
+# MeleeDPS is left out on purpose: the game computes it from the weapon and ignores hediff offsets.
+# Use MeleeDamageFactor to raise melee damage.
 VALID_STATS = [
     'WorkSpeedGlobal', 'ShootingAccuracyPawn', 'MeleeHitChance', 'MoveSpeed', 'AimingDelayFactor',
     'RangedCooldownFactor', 'MeleeCooldownFactor',
@@ -59,7 +69,7 @@ VALID_STATS = [
     'CarryWeight', 'ShootingAccuracyPawn', 'CaravanRidingSpeed', 'BedRestEffectiveness',
     'Beauty', 'PainFactor', 'MentalBreakThreshold', 'EatingSpeed', 'Talking', 'NegotiationAbility',
     'TradePriceImprovement', 'MeleeDodgeChance', 'RestFallRateFactor',
-    'FoodPoisonChance', 'MeleeDPS', 'MeleeDodgeChance', 'ArrestSuccessChance',
+    'FoodPoisonChance', 'MeleeDodgeChance', 'ArrestSuccessChance',
     'ArmorRating_Sharp', 'ArmorRating_Blunt', 'ArmorRating_Heat', 'MedicalOperationSpeed', 'MaxNutrition',
     'MeleeDamageFactor', 'PawnTrapSpringChance', 'CarryingCapacity', 'StaggerDurationFactor', 'MiningSpeed',
     'IncomingDamageFactor', 'ToxicResistance', 'ComfyTemperatureMin', 'InjuryHealingFactor'
@@ -107,6 +117,51 @@ def crafting_cost(target_value):
 def market_value(target_value):
     """MARKET_VALUE_PERCENT of target_value, rounded half up to MARKET_VALUE_STEP."""
     return round_to_step(target_value * MARKET_VALUE_PERCENT, 100, MARKET_VALUE_STEP)
+
+def generate_removal_recipe(def_name, label, worker_class):
+    """RecipeDef that surgically removes the implant-type hediff of def_name and gives its item back.
+
+    Same values as vanilla's SurgeryRemoveImplantBase, written out in full so it doesn't depend on
+    that abstract def existing in every supported game version.
+    """
+    return (
+        "<RecipeDef ParentName=\"SurgeryFlesh\">\n"
+        f"  <defName>Remove_{def_name}</defName>\n"
+        f"  <label>remove {label.lower()}</label>\n"
+        f"  <description>Remove the {label.lower()}.</description>\n"
+        f"  <jobString>Removing {label.lower()}.</jobString>\n"
+        "  <descriptionHyperlinks>\n"
+        f"    <ThingDef>{def_name}</ThingDef>\n"
+        f"    <HediffDef>{def_name}_hediff</HediffDef>\n"
+        "  </descriptionHyperlinks>\n"
+        f"  <workerClass>{worker_class}</workerClass>\n"
+        "  <anesthetize>true</anesthetize>\n"
+        f"  <workAmount>{REMOVAL_WORK_AMOUNT}</workAmount>\n"
+        "  <isViolation>true</isViolation>\n"
+        "  <skillRequirements>\n"
+        f"    <Medicine>{REMOVAL_MEDICINE_SKILL}</Medicine>\n"
+        "  </skillRequirements>\n"
+        "  <recipeUsers>\n"
+        "    <li>Human</li>\n"
+        "  </recipeUsers>\n"
+        "  <ingredients>\n"
+        "    <li>\n"
+        "      <filter>\n"
+        "        <categories>\n"
+        "          <li>Medicine</li>\n"
+        "        </categories>\n"
+        "      </filter>\n"
+        "      <count>1</count>\n"
+        "    </li>\n"
+        "  </ingredients>\n"
+        "  <fixedIngredientFilter>\n"
+        "    <categories>\n"
+        "      <li>Medicine</li>\n"
+        "    </categories>\n"
+        "  </fixedIngredientFilter>\n"
+        f"  <removesHediff>{def_name}_hediff</removesHediff>\n"
+        "</RecipeDef>\n"
+    )
 
 def write_xml_file(filename, content):
     relative_path = f"Astraltech/{filename}"

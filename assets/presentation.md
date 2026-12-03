@@ -6,7 +6,7 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 
 [h2]Features[/h2]
 [list]
-[*][b]45 new parts:[/b] 18 bionics plus 27 addons that install on the same body part.
+[*][b]45 new parts:[/b] 18 bionics plus 27 addons that install on top of their Astraltech part.
 [*][b]Built-in armor:[/b] the full armor set gives 150% sharp, 120% blunt and 90% heat natural armor, on top of whatever your colonist wears.
 [*][b]Astraltech workbench:[/b] a 6x3 rotatable bench, the only place Astraltech parts can be made.
 [*][b]Endgame progression:[/b] its own research tab, a Crafting 10 requirement, and recipes that need gold and silver as well as plasteel and advanced components.
@@ -20,7 +20,7 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 [*][b]Research[/b] Astraltech Bionics (Astraltech tab, 10,000 points). Needs Bionics, Advanced Fabrication, a hi-tech research bench and a multi-analyzer.
 [*][b]Build[/b] the Astraltech workbench (Production tab) with a Construction 8 colonist: 300 steel, 150 plasteel, 8 advanced components and 50 gold, 4,000 work. It draws 600 W of power.
 [*][b]Craft[/b] at the Astraltech workbench with a Crafting 10 colonist, using plasteel, advanced components, gold and silver. Bionics take 2,000 work and addons 1,000. The Astraltech Brain, the most expensive part, takes 40 advanced components, 360 plasteel, 560 gold and 5,600 silver.
-[*][b]Install[/b] with a Medicine 8 doctor.
+[*][b]Install[/b] with a Medicine 8 doctor. Each addon only installs on its own Astraltech part, so install the bionic first.
 [/olist]
 
 [hr][/hr]
@@ -71,7 +71,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 [h3]💪 Arm[/h3]
 250% efficiency, +80% manipulation, +20% work speed, +25% construction speed, +4 shooting accuracy, +2.5 melee hit, +30% to all medical work.
 [list]
-[*][b]Shoulder Reinforcement:[/b] +25% manipulation, +30 carrying capacity.
+[*][b]Shoulder Reinforcement:[/b] +25% manipulation, +25% melee damage, +30 carrying capacity.
 [/list]
 
 [h3]🦴 Spine[/h3]
@@ -90,9 +90,9 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 [list]
 [*][b]Resilience Enhancer:[/b] +40% sharp, +20% blunt and +30% heat armor, +15% pain shock threshold.
 [*][b]Core Stabilizer:[/b] +25% moving, +20% manipulation, +25% mining speed.
-[*][b]Durability Matrix:[/b] +15% sharp and +20% blunt armor, -10% damage taken.
+[*][b]Durability Matrix:[/b] +15% sharp and +20% blunt armor, +10% melee damage, -10% damage taken.
 [*][b]Metabolic Regulator:[/b] +20% moving, +10% consciousness, +20% rest rate.
-[*][b]Internal Shielding:[/b] +15% sharp, +10% blunt and +30% heat armor, +30% toxic resistance.
+[*][b]Internal Shielding:[/b] +15% sharp, +10% blunt and +30% heat armor, +10% melee damage, +30% toxic resistance.
 [*][b]Shaper:[/b] +2 beauty, +50% social impact, +10% trade prices.
 [*][b]Skin Enhancer:[/b] +10% sharp and +20% heat armor, +2 beauty, +50% social impact, comfortable down to 10°C colder.
 [/list]
@@ -113,7 +113,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 200% efficiency, +100% blood filtration, +10% consciousness.
 
 [h3]🍔 Stomach[/h3]
-200% efficiency, hunger rate cut to 25%, +50% max nutrition, +20% healing, immunity gain and rest rate.
+200% efficiency, hunger rate cut to 25%, +50% max nutrition, +20% healing, immunity gain and rest rate, +20% eating, +10% moving.
 [list]
 [*][b]Metabolic Optimizer:[/b] +25% blood filtration, +10% consciousness, +50% eating speed.
 [/list]
@@ -133,6 +133,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 [list]
 [*][b]Is it overpowered?[/b] Yes, on purpose, and priced to match: 10,000 research, a dedicated workbench, Crafting 10 and plenty of gold and silver per part.
 [*][b]Do the parts replace body parts?[/b] Most do. The Brain, Skull, Neck and Torso are implants added on top of the natural part.
+[*][b]Can I take parts out?[/b] Yes, by surgery, and they come back as items. Taking out an Astraltech part also gives back the addons installed on it.
 [*][b]Can I add it to an existing save?[/b] Yes. Removing it mid-save is not recommended.
 [*][b]Does it work on other races?[/b] The install surgeries are set up for humans.
 [*][b]Compatibility:[/b] Built to work with other mods. Report issues in the comments.

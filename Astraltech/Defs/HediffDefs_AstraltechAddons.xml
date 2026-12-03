@@ -32,6 +32,11 @@ The Astraltech Working Memory Augmentation drastically improves the brain's capa
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>Astraltech_Emotional_Regulator_hediff</defName>
@@ -59,6 +64,11 @@ The Astraltech Emotional Regulator stabilizes emotional responses, ensuring that
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>Astraltech_Cognitive_Synchronizer_hediff</defName>
@@ -95,6 +105,11 @@ The Astraltech Cognitive Synchronizer tunes brainwave patterns to enhance focus 
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechThoughtAccelerator_hediff</defName>
@@ -129,6 +144,11 @@ The Astraltech Rapid Thought Accelerator boosts the brain’s processing speed, 
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechPsionicResonator_hediff</defName>
@@ -162,6 +182,11 @@ The Astraltech Psionic Resonator attunes the brain to the psychic field, amplify
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechHomeostasisGovernor_hediff</defName>
@@ -194,6 +219,11 @@ The Astraltech Homeostasis Governor takes direct control of the brain's pain and
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechReflexTargetingCore_hediff</defName>
@@ -229,6 +259,11 @@ The Astraltech Reflex Targeting Core links the visual cortex directly to the mot
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechCombatMotorCortex_hediff</defName>
@@ -261,6 +296,11 @@ The Astraltech Combat Motor Cortex rewrites the brain's motor patterns for weapo
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Brain_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechTargetingEnhancer_hediff</defName>
@@ -292,6 +332,11 @@ The Astraltech Targeting Enhancer improves the user’s ability to focus on targ
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Eye_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechMotionDetectionModule_hediff</defName>
@@ -327,6 +372,11 @@ The Astraltech Motion Detection Module enhances the user’s ability to detect m
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Eye_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechSoundAmplifier_hediff</defName>
@@ -359,6 +409,11 @@ The Astraltech Sound Amplifier grants its user the ability to hear sounds from i
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Ear_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechNoiseFilter_hediff</defName>
@@ -391,6 +446,11 @@ The Astraltech Noise Filter eliminates all unwanted background noise, allowing t
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Ear_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechEchoLocator_hediff</defName>
@@ -426,6 +486,11 @@ The Astraltech Echo Locator utilizes impossible echolocation technology, grantin
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Ear_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>Astraltech_Shoulder_Reinforcement_hediff</defName>
@@ -452,11 +517,16 @@ Engineered with otherworldly precision, the Astraltech Shoulder Reinforcement dr
         </li>
       </capMods>
       <statOffsets>
-        <MeleeDPS>0.25</MeleeDPS>
+        <MeleeDamageFactor>0.25</MeleeDamageFactor>
         <CarryingCapacity>30</CarryingCapacity>
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Arm_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechPostureEnhancer_hediff</defName>
@@ -489,6 +559,11 @@ The Astraltech Posture Enhancer perfects the user's body alignment, eliminating 
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Spine_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechStabilityModule_hediff</defName>
@@ -520,6 +595,11 @@ The Astraltech Stability Module grants supernatural core stability, allowing the
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Spine_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechAgilityBooster_hediff</defName>
@@ -551,6 +631,11 @@ The Astraltech Agility Booster elevates the user's agility to superhuman levels,
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Spine_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechResilienceEnhancer_hediff</defName>
@@ -578,6 +663,11 @@ The Astraltech Resilience Enhancer dramatically improves the user's overall toug
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechCoreStabilizer_hediff</defName>
@@ -612,6 +702,11 @@ The Astraltech Core Stabilizer perfects the user's internal balance and core str
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechDurabilityMatrix_hediff</defName>
@@ -634,11 +729,16 @@ The Astraltech Durability Matrix exponentially reinforces the torso's structural
       <statOffsets>
         <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
-        <MeleeDPS>0.1</MeleeDPS>
+        <MeleeDamageFactor>0.1</MeleeDamageFactor>
         <IncomingDamageFactor>-0.1</IncomingDamageFactor>
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechMetabolicRegulator_hediff</defName>
@@ -673,6 +773,11 @@ The Astraltech Metabolic Regulator perfects the user's metabolism, optimizing en
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechInternalShielding_hediff</defName>
@@ -696,11 +801,16 @@ The Astraltech Internal Shielding creates an energy barrier that absorbs and dis
         <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
         <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
         <ArmorRating_Heat>0.3</ArmorRating_Heat>
-        <MeleeDPS>0.1</MeleeDPS>
+        <MeleeDamageFactor>0.1</MeleeDamageFactor>
         <ToxicResistance>0.3</ToxicResistance>
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>Astraltech_Shaper_hediff</defName>
@@ -727,6 +837,11 @@ The Astraltech Shaper is an advanced implant that sculpts the user's physique to
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>Astraltech_Skin_Enhancer_hediff</defName>
@@ -755,6 +870,11 @@ The Astraltech Skin Enhancer rejuvenates and perfects the user's skin at the cel
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Torso_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechCardioBoost_hediff</defName>
@@ -789,6 +909,11 @@ The Astraltech Cardio Boost is an advanced addon that further enhances the heart
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Heart_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>AstraltechMetabolicOptimizer_hediff</defName>
@@ -823,6 +948,11 @@ The Astraltech Metabolic Optimizer pushes the stomach's capabilities to near-mag
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Stomach_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 <HediffDef ParentName="AddedBodyPartBase">
   <defName>Astraltech_Knee_Enhancement_hediff</defName>
@@ -854,5 +984,10 @@ The Astraltech Knee Enhancement integrates otherworldly technology to push the c
       </statOffsets>
     </li>
   </stages>
+  <modExtensions>
+    <li Class="Astraltech.AddonExtension">
+      <requiredHediff>Astraltech_Leg_hediff</requiredHediff>
+    </li>
+  </modExtensions>
 </HediffDef>
 </Defs>
