@@ -217,23 +217,6 @@ The `Astraltech/` folder is the mod as it ships, and it is generated: edit the P
    python main.py
    ```
 
-## Contributing
-
-Contributions are welcome. To contribute:
-
-1. Fork the repository.
-2. Create a new branch for your feature.
-3. Commit your changes.
-4. Push to the branch.
-5. Open a pull request.
-
-### Areas we need help with
-
-- Balancing and playtesting
-- Compatibility testing with popular mods
-- Localization to other languages
-- Art and textures for the implants and addons
-
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
