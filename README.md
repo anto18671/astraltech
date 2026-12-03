@@ -147,7 +147,7 @@ With Biotech active, four Astraltech genes appear under their own "astraltech" h
 - **Astral neural lattice** (complexity 12): +300% consciousness, +500% learning, +500% research speed.
 - **Alloyed skeleton** (complexity 6): +25% sharp and +75% blunt armor.
 - **Reflex weave** (complexity 8): +2 melee hit, +2 melee dodge, +5 shooting accuracy, -50% aiming time, -50% ranged and melee cooldown, no stagger when hit.
-- **Astraltech heritage** (complexity 16): +300% consciousness, +75% work speed; +50% breathing, blood filtration, blood pumping, digestion, eating, sight and hearing; +100% immunity gain and healing, 100% toxic and pollution resistance, cancer rate cut to the 1% minimum; +100% fertility, 8x lifespan; +50% talking, social impact and negotiation, +8 beauty, and +50% animal taming and training chance.
+- **Astraltech heritage** (complexity 16): +300% consciousness, +75% work speed; +50% breathing, blood filtration, blood pumping, digestion, sight and hearing; +100% immunity gain and healing, 100% toxic and pollution resistance, cancer rate cut to the 1% minimum; +100% fertility, 8x lifespan; +50% talking, social impact and negotiation, +8 beauty, and +50% animal taming and training chance.
 
 ---
 

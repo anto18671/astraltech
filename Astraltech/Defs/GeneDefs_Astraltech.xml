@@ -115,10 +115,6 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
       <offset>0.5</offset>
     </li>
     <li>
-      <capacity>Eating</capacity>
-      <offset>0.5</offset>
-    </li>
-    <li>
       <capacity>Sight</capacity>
       <offset>0.5</offset>
     </li>

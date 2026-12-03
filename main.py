@@ -1185,7 +1185,6 @@ genes_list = [
             Stat("BloodFiltration", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("BloodPumping", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("Metabolism", 0.5, stat_type='capacity', mod_type='offset'),
-            Stat("Eating", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("Sight", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("Hearing", 0.5, stat_type='capacity', mod_type='offset'),
             Stat("ImmunityGainSpeed", 1.0, stat_type='stat', mod_type='offset'),
