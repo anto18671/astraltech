@@ -20,7 +20,7 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 [olist]
 [*][b]Research[/b] Astraltech Bionics (Astraltech tab, 10,000 points). Needs Bionics, Advanced Fabrication, a hi-tech research bench and a multi-analyzer.
 [*][b]Build[/b] the Astraltech workbench (Production tab) with a Construction 8 colonist: 300 steel, 150 plasteel, 8 advanced components and 50 gold, 4,000 work. It draws 600 W of power.
-[*][b]Craft[/b] at the Astraltech workbench with a Crafting 10 colonist, using plasteel, advanced components, gold and silver. Bionics take 2,000 work and addons 1,000. The Astraltech Brain, the most expensive part, takes 40 advanced components, 360 plasteel, 560 gold and 5,600 silver.
+[*][b]Craft[/b] at the Astraltech workbench with a Crafting 10 colonist, using plasteel, advanced components, gold and silver. Bionics take 2,000 work and addons 1,000. The Astraltech Brain, the most expensive part, takes 40 advanced components, 370 plasteel, 55 gold and 550 silver.
 [*][b]Install[/b] with a Medicine 8 doctor. Each addon only installs on its own Astraltech part, so install the bionic first.
 [/olist]
 
@@ -132,7 +132,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 
 [h2]FAQ[/h2]
 [list]
-[*][b]Is it overpowered?[/b] Yes, on purpose, and priced to match: 10,000 research, a dedicated workbench, Crafting 10 and plenty of gold and silver per part.
+[*][b]Is it overpowered?[/b] Yes, on purpose, and priced to match: 10,000 research, a dedicated workbench, Crafting 10 and up to 40 advanced components per part.
 [*][b]Do the parts replace body parts?[/b] Most do. The Brain, Skull, Neck and Torso are implants added on top of the natural part.
 [*][b]Can I take parts out?[/b] Yes, by surgery, and they come back as items. Taking out an Astraltech part also gives back the addons installed on it.
 [*][b]Can I add it to an existing save?[/b] Yes. Removing it mid-save is not recommended.

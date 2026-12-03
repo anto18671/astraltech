@@ -25,10 +25,10 @@ The Astraltech Skull is a highly advanced cranial implant designed to provide su
     <RecipeDef>Install_Astraltech_Skull</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>110</Plasteel>
+    <Plasteel>130</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>200</Gold>
-    <Silver>2000</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -68,10 +68,10 @@ The Astraltech Brain is a pinnacle of neurotechnology, vastly expanding cognitiv
     <RecipeDef>Install_Astraltech_Brain</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>360</Plasteel>
+    <Plasteel>370</Plasteel>
     <ComponentSpacer>40</ComponentSpacer>
-    <Gold>560</Gold>
-    <Silver>5600</Silver>
+    <Gold>55</Gold>
+    <Silver>550</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -111,10 +111,10 @@ The Astraltech Eye is a cutting-edge bionic implant designed to vastly improve v
     <RecipeDef>Install_Astraltech_Eye</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>110</Plasteel>
+    <Plasteel>100</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>150</Gold>
-    <Silver>1500</Silver>
+    <Gold>15</Gold>
+    <Silver>150</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -154,10 +154,10 @@ The Astraltech Ear is a marvel of auditory enhancement, granting its user unpara
     <RecipeDef>Install_Astraltech_Ear</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>130</Plasteel>
+    <Plasteel>110</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>160</Gold>
-    <Silver>1600</Silver>
+    <Gold>15</Gold>
+    <Silver>150</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -197,10 +197,10 @@ The Astraltech Nose is an olfactory marvel that transcends normal sensory limits
     <RecipeDef>Install_Astraltech_Nose</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>20</Plasteel>
+    <Plasteel>70</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>110</Gold>
-    <Silver>1100</Silver>
+    <Gold>10</Gold>
+    <Silver>100</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -240,10 +240,10 @@ The Astraltech Jaw is a pinnacle of oral enhancement, granting its user unparall
     <RecipeDef>Install_Astraltech_Jaw</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>170</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>180</Gold>
-    <Silver>1800</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -283,10 +283,10 @@ The Astraltech Neck is a marvel of biomechanical engineering, offering superhuma
     <RecipeDef>Install_Astraltech_Neck</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>90</Plasteel>
+    <Plasteel>130</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1900</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -326,10 +326,10 @@ The Astraltech Arm represents the pinnacle of prosthetic engineering, offering s
     <RecipeDef>Install_Astraltech_Arm</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>210</Plasteel>
+    <Plasteel>200</Plasteel>
     <ComponentSpacer>20</ComponentSpacer>
-    <Gold>300</Gold>
-    <Silver>2950</Silver>
+    <Gold>30</Gold>
+    <Silver>300</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -369,10 +369,10 @@ The Astraltech Spine is a revolutionary bionic implant that redefines human phys
     <RecipeDef>Install_Astraltech_Spine</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>250</Plasteel>
+    <Plasteel>210</Plasteel>
     <ComponentSpacer>20</ComponentSpacer>
-    <Gold>310</Gold>
-    <Silver>3100</Silver>
+    <Gold>30</Gold>
+    <Silver>300</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -412,10 +412,10 @@ The Astraltech Ribcage is an impenetrable bionic implant that redefines the conc
     <RecipeDef>Install_Astraltech_Ribcage</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>80</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1850</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -455,10 +455,10 @@ The Astraltech Torso is a marvel of biotechnology that completely redefines huma
     <RecipeDef>Install_Astraltech_Torso</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>230</Plasteel>
+    <Plasteel>240</Plasteel>
     <ComponentSpacer>25</ComponentSpacer>
-    <Gold>360</Gold>
-    <Silver>3550</Silver>
+    <Gold>35</Gold>
+    <Silver>350</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -498,10 +498,10 @@ The Astraltech Heart is a revolutionary cardiovascular system that transcends th
     <RecipeDef>Install_Astraltech_Heart</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>220</Plasteel>
+    <Plasteel>270</Plasteel>
     <ComponentSpacer>30</ComponentSpacer>
-    <Gold>400</Gold>
-    <Silver>4000</Silver>
+    <Gold>40</Gold>
+    <Silver>400</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -541,10 +541,10 @@ The Astraltech Lung is a revolutionary respiratory enhancement that defies the l
     <RecipeDef>Install_Astraltech_Lung</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>220</Plasteel>
+    <Plasteel>200</Plasteel>
     <ComponentSpacer>20</ComponentSpacer>
-    <Gold>300</Gold>
-    <Silver>3000</Silver>
+    <Gold>30</Gold>
+    <Silver>300</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -584,10 +584,10 @@ The Astraltech Kidney is an unparalleled filtration system that revolutionizes t
     <RecipeDef>Install_Astraltech_Kidney</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>70</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>180</Gold>
-    <Silver>1800</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -627,10 +627,10 @@ The Astraltech Liver is a marvel of biotechnology, providing unimaginable detoxi
     <RecipeDef>Install_Astraltech_Liver</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>210</Plasteel>
+    <Plasteel>160</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>240</Gold>
-    <Silver>2400</Silver>
+    <Gold>25</Gold>
+    <Silver>250</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -670,10 +670,10 @@ The Astraltech Stomach is a revolutionary digestive system that redefines the li
     <RecipeDef>Install_Astraltech_Stomach</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>120</Plasteel>
+    <Plasteel>140</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>210</Gold>
-    <Silver>2050</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -713,10 +713,10 @@ The Astraltech Pelvis is a groundbreaking implant that redefines human biomechan
     <RecipeDef>Install_Astraltech_Pelvis</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>260</Plasteel>
+    <Plasteel>210</Plasteel>
     <ComponentSpacer>20</ComponentSpacer>
-    <Gold>310</Gold>
-    <Silver>3150</Silver>
+    <Gold>30</Gold>
+    <Silver>325</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -756,10 +756,10 @@ The Astraltech Leg is a marvel of bionic engineering that transcends human locom
     <RecipeDef>Install_Astraltech_Leg</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>160</Plasteel>
+    <Plasteel>220</Plasteel>
     <ComponentSpacer>25</ComponentSpacer>
-    <Gold>330</Gold>
-    <Silver>3250</Silver>
+    <Gold>35</Gold>
+    <Silver>325</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>

@@ -7,19 +7,20 @@ RESEARCH_BASE_COST = 10000
 CRAFTING_SKILL_REQUIRED = 10
 BIONIC_WORK_TO_MAKE = 2000 * 60  # the game shows work divided by 60: 2000 in game
 ADDON_WORK_TO_MAKE = 1000 * 60   # 1000 in game
+# Each ingredient is paid as a share of an item's target value; together they come to about 55% of it
 COMPONENT_COST_PERCENT = 35     # % of an item's target value paid in advanced components
-PRECIOUS_METAL_PERCENT = 50     # % of an item's target value paid in gold and silver
+PLASTEEL_COST_PERCENT = 15      # % of an item's target value paid in plasteel
+PRECIOUS_METAL_PERCENT = 5      # % of an item's target value paid in gold and silver
 GOLD_SHARE_PERCENT = 50         # % of the precious-metal value paid in gold; silver covers the rest
-                                # plasteel covers whatever value is left (~15%)
 COMPONENT_SPACER_VALUE = 200    # vanilla market value of one advanced component
 PLASTEEL_VALUE = 9              # vanilla market value of one plasteel
 GOLD_VALUE = 10                 # vanilla market value of one gold
 SILVER_VALUE = 1                # vanilla market value of one silver
 COMPONENT_STEP = 5              # component counts are rounded to multiples of this
 PLASTEEL_STEP = 10              # plasteel counts are rounded to multiples of this
-GOLD_STEP = 10                  # gold counts are rounded to multiples of this
-SILVER_STEP = 50                # silver counts are rounded to multiples of this
-MARKET_VALUE_PERCENT = 125      # MarketValue as % of target_value; the crafting cost stays at target_value
+GOLD_STEP = 5                   # gold counts are rounded to multiples of this
+SILVER_STEP = 25                # silver counts are rounded to multiples of this
+MARKET_VALUE_PERCENT = 125      # MarketValue as % of target_value, set apart from the crafting cost
 MARKET_VALUE_STEP = 500         # MarketValue is rounded to multiples of this
 
 WORKBENCH_DEF_NAME = "AST_AstraltechWorkbench"  # the only bench that can craft Astraltech parts
@@ -100,28 +101,23 @@ def round_to_step(numerator, denominator, step):
     return round_div(numerator, denominator * step) * step
 
 def crafting_cost(target_value):
-    """Ingredients whose vanilla market value adds up to target_value.
+    """Ingredients worth a fixed share of target_value each (about 55% of it together).
 
     The ThingDefs set their MarketValue separately (see market_value), so changing it
     leaves these ingredients alone.
     All integer math, so a given target_value always maps to the same cost.
-    Components, gold and silver are rounded first; plasteel then covers the remaining value.
     """
     if not isinstance(target_value, int):
         raise TypeError(f"target_value must be an int, got {target_value!r}")
     components = max(COMPONENT_STEP, round_to_step(target_value * COMPONENT_COST_PERCENT,
                                                    100 * COMPONENT_SPACER_VALUE, COMPONENT_STEP))
+    plasteel = max(PLASTEEL_STEP, round_to_step(target_value * PLASTEEL_COST_PERCENT,
+                                                100 * PLASTEEL_VALUE, PLASTEEL_STEP))
     precious = target_value * PRECIOUS_METAL_PERCENT  # value in gold and silver, x100
     gold = max(GOLD_STEP, round_to_step(precious * GOLD_SHARE_PERCENT,
                                         100 * 100 * GOLD_VALUE, GOLD_STEP))
     silver = max(SILVER_STEP, round_to_step(precious * (100 - GOLD_SHARE_PERCENT),
                                             100 * 100 * SILVER_VALUE, SILVER_STEP))
-    remainder = (target_value - components * COMPONENT_SPACER_VALUE
-                 - gold * GOLD_VALUE - silver * SILVER_VALUE)
-    if remainder < 0:
-        raise ValueError(f"target_value {target_value} is below the value of {components} advanced components, "
-                         f"{gold} gold and {silver} silver")
-    plasteel = max(PLASTEEL_STEP, round_to_step(remainder, PLASTEEL_VALUE, PLASTEEL_STEP))
     return {"Plasteel": plasteel, "ComponentSpacer": components, "Gold": gold, "Silver": silver}
 
 def market_value(target_value):

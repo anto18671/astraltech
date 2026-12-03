@@ -26,10 +26,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_Astraltech_Working_Memory_Augmentation</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>120</Plasteel>
+    <Plasteel>170</Plasteel>
     <ComponentSpacer>20</ComponentSpacer>
-    <Gold>250</Gold>
-    <Silver>2550</Silver>
+    <Gold>25</Gold>
+    <Silver>250</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -70,10 +70,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_Astraltech_Emotional_Regulator</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>50</Plasteel>
+    <Plasteel>80</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>130</Gold>
-    <Silver>1250</Silver>
+    <Gold>15</Gold>
+    <Silver>125</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -114,10 +114,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_Astraltech_Cognitive_Synchronizer</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>150</Plasteel>
+    <Plasteel>110</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>170</Gold>
-    <Silver>1700</Silver>
+    <Gold>15</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -158,10 +158,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_AstraltechThoughtAccelerator</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>160</Plasteel>
+    <Plasteel>110</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>170</Gold>
-    <Silver>1700</Silver>
+    <Gold>15</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -202,10 +202,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_AstraltechPsionicResonator</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>130</Plasteel>
+    <Plasteel>140</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>210</Gold>
-    <Silver>2100</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -246,10 +246,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_AstraltechHomeostasisGovernor</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>70</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>180</Gold>
-    <Silver>1800</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -290,10 +290,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_AstraltechReflexTargetingCore</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>110</Plasteel>
+    <Plasteel>130</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>200</Gold>
-    <Silver>2000</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -334,10 +334,10 @@ Only installs on the Astraltech Brain.</description>
     <RecipeDef>Install_AstraltechCombatMotorCortex</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>160</Plasteel>
+    <Plasteel>150</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>220</Gold>
-    <Silver>2200</Silver>
+    <Gold>20</Gold>
+    <Silver>225</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -378,10 +378,10 @@ Only installs on the Astraltech Eye.</description>
     <RecipeDef>Install_AstraltechTargetingEnhancer</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>130</Plasteel>
+    <Plasteel>70</Plasteel>
     <ComponentSpacer>5</ComponentSpacer>
-    <Gold>110</Gold>
-    <Silver>1050</Silver>
+    <Gold>10</Gold>
+    <Silver>100</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -422,10 +422,10 @@ Only installs on the Astraltech Eye.</description>
     <RecipeDef>Install_AstraltechMotionDetectionModule</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>120</Plasteel>
+    <Plasteel>70</Plasteel>
     <ComponentSpacer>5</ComponentSpacer>
-    <Gold>100</Gold>
-    <Silver>1000</Silver>
+    <Gold>10</Gold>
+    <Silver>100</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -466,10 +466,10 @@ Only installs on the Astraltech Ear.</description>
     <RecipeDef>Install_AstraltechSoundAmplifier</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>20</Plasteel>
+    <Plasteel>70</Plasteel>
     <ComponentSpacer>10</ComponentSpacer>
-    <Gold>110</Gold>
-    <Silver>1100</Silver>
+    <Gold>10</Gold>
+    <Silver>100</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -510,10 +510,10 @@ Only installs on the Astraltech Ear.</description>
     <RecipeDef>Install_AstraltechNoiseFilter</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>80</Plasteel>
+    <Plasteel>60</Plasteel>
     <ComponentSpacer>5</ComponentSpacer>
-    <Gold>80</Gold>
-    <Silver>850</Silver>
+    <Gold>10</Gold>
+    <Silver>75</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -554,10 +554,10 @@ Only installs on the Astraltech Ear.</description>
     <RecipeDef>Install_AstraltechEchoLocator</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>130</Plasteel>
+    <Plasteel>70</Plasteel>
     <ComponentSpacer>5</ComponentSpacer>
-    <Gold>110</Gold>
-    <Silver>1050</Silver>
+    <Gold>10</Gold>
+    <Silver>100</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -598,10 +598,10 @@ Only installs on the Astraltech Arm.</description>
     <RecipeDef>Install_Astraltech_Shoulder_Reinforcement</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>70</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1850</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -642,10 +642,10 @@ Only installs on the Astraltech Spine.</description>
     <RecipeDef>Install_AstraltechPostureEnhancer</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>120</Plasteel>
+    <Plasteel>140</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>200</Gold>
-    <Silver>2050</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -686,10 +686,10 @@ Only installs on the Astraltech Spine.</description>
     <RecipeDef>Install_AstraltechStabilityModule</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>130</Plasteel>
+    <Plasteel>140</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>210</Gold>
-    <Silver>2100</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -730,10 +730,10 @@ Only installs on the Astraltech Spine.</description>
     <RecipeDef>Install_AstraltechAgilityBooster</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>180</Plasteel>
+    <Plasteel>160</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>240</Gold>
-    <Silver>2350</Silver>
+    <Gold>25</Gold>
+    <Silver>225</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -774,10 +774,10 @@ Only installs on the Astraltech Torso.</description>
     <RecipeDef>Install_AstraltechResilienceEnhancer</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>70</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1850</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -818,10 +818,10 @@ Only installs on the Astraltech Torso.</description>
     <RecipeDef>Install_AstraltechCoreStabilizer</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>150</Plasteel>
+    <Plasteel>140</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>210</Gold>
-    <Silver>2150</Silver>
+    <Gold>20</Gold>
+    <Silver>225</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -862,10 +862,10 @@ Only installs on the Astraltech Torso.</description>
     <RecipeDef>Install_AstraltechDurabilityMatrix</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>90</Plasteel>
+    <Plasteel>130</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1900</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -906,10 +906,10 @@ Only installs on the Astraltech Torso.</description>
     <RecipeDef>Install_AstraltechMetabolicRegulator</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>70</Plasteel>
+    <Plasteel>120</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1850</Silver>
+    <Gold>20</Gold>
+    <Silver>175</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -950,10 +950,10 @@ Only installs on the Astraltech Torso.</description>
     <RecipeDef>Install_AstraltechInternalShielding</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>160</Plasteel>
+    <Plasteel>150</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>220</Gold>
-    <Silver>2200</Silver>
+    <Gold>20</Gold>
+    <Silver>225</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -994,10 +994,10 @@ Only installs on the Astraltech Torso.</description>
     <RecipeDef>Install_Astraltech_Shaper</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>170</Plasteel>
+    <Plasteel>150</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>230</Gold>
-    <Silver>2250</Silver>
+    <Gold>25</Gold>
+    <Silver>225</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -1040,8 +1040,8 @@ Only installs on the Astraltech Torso.</description>
   <costList>
     <Plasteel>140</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>220</Gold>
-    <Silver>2150</Silver>
+    <Gold>20</Gold>
+    <Silver>225</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -1082,10 +1082,10 @@ Only installs on the Astraltech Heart.</description>
     <RecipeDef>Install_AstraltechCardioBoost</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>230</Plasteel>
+    <Plasteel>200</Plasteel>
     <ComponentSpacer>20</ComponentSpacer>
-    <Gold>310</Gold>
-    <Silver>3050</Silver>
+    <Gold>30</Gold>
+    <Silver>300</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -1126,10 +1126,10 @@ Only installs on the Astraltech Stomach.</description>
     <RecipeDef>Install_AstraltechMetabolicOptimizer</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>80</Plasteel>
+    <Plasteel>130</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>190</Gold>
-    <Silver>1900</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
@@ -1170,10 +1170,10 @@ Only installs on the Astraltech Leg.</description>
     <RecipeDef>Install_Astraltech_Knee_Enhancement</RecipeDef>
   </descriptionHyperlinks>
   <costList>
-    <Plasteel>90</Plasteel>
+    <Plasteel>130</Plasteel>
     <ComponentSpacer>15</ComponentSpacer>
-    <Gold>200</Gold>
-    <Silver>1950</Silver>
+    <Gold>20</Gold>
+    <Silver>200</Silver>
   </costList>
   <recipeMaker>
     <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
