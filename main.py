@@ -1132,7 +1132,7 @@ genes_list = [
         label="alloyed skeleton",
         description=(
             "Trace metals bind into the carrier's bones as they grow, forming a frame dense enough to anchor Astraltech limbs. "
-            "Blows that would crack a normal skeleton barely stagger them."
+            "Blows that would crack a normal skeleton barely stagger them, and the light, rigid frame carries heavy loads at a run."
         ),
         complexity=6,
         metabolism=0,
@@ -1141,6 +1141,8 @@ genes_list = [
         additional_stats=[
             Stat("ArmorRating_Sharp", 0.25, stat_type='stat', mod_type='offset'),
             Stat("ArmorRating_Blunt", 0.75, stat_type='stat', mod_type='offset'),
+            Stat("MoveSpeed", 1.0, stat_type='stat', mod_type='offset'),
+            Stat("CarryingCapacity", 150, stat_type='stat', mod_type='offset'),
         ]
     ),
     Gene(

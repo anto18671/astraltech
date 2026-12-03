@@ -33,13 +33,15 @@ A lattice of conductive proteins threads through the brain, laid down to carry t
   <label>alloyed skeleton</label>
   <description>Astraltech's makers rewrote the genomes of their chosen few so their bodies could carry implants beyond archotech. Only scattered fragments of that code have ever reached the Rim, preserved in genepacks.
 
-Trace metals bind into the carrier's bones as they grow, forming a frame dense enough to anchor Astraltech limbs. Blows that would crack a normal skeleton barely stagger them.</description>
+Trace metals bind into the carrier's bones as they grow, forming a frame dense enough to anchor Astraltech limbs. Blows that would crack a normal skeleton barely stagger them, and the light, rigid frame carries heavy loads at a run.</description>
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Alloyed_Skeleton</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>1</displayOrderInCategory>
   <statOffsets>
     <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
     <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+    <MoveSpeed>1.0</MoveSpeed>
+    <CarryingCapacity>150</CarryingCapacity>
   </statOffsets>
   <biostatCpx>6</biostatCpx>
   <biostatMet>0</biostatMet>
