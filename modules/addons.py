@@ -1,6 +1,5 @@
-from .utils import (VALID_STATS, VALID_CAPACITIES, ASTRALTECH_LORE, ADDON_WORK_TO_MAKE,
-                    CRAFTING_SKILL_REQUIRED, RESEARCH_DEF_NAME, WORKBENCH_DEF_NAME, ADDON_EXTENSION_CLASS,
-                    ADDON_INSTALL_WORKER, crafting_cost, market_value, generate_removal_recipe)
+from .utils import (VALID_STATS, VALID_CAPACITIES, ASTRALTECH_LORE, ADDON_WORK_TO_MAKE, ADDON_EXTENSION_CLASS,
+                    ADDON_INSTALL_WORKER, market_value, generate_removal_recipe, generate_crafting_recipe)
 import xml.etree.ElementTree as ET
 import xml.dom.minidom
 
@@ -77,22 +76,9 @@ class Addon:
         description_hyperlinks.append(self.generate_xml_element("RecipeDef", f"Install_{self.addon_name}"))
         root.append(description_hyperlinks)
 
-        cost_list = self.generate_xml_element("costList")
-        for thing, count in crafting_cost(self.target_value).items():
-            cost_list.append(self.generate_xml_element(thing, str(count)))
-        root.append(cost_list)
-
-        # Merges into the recipeMaker inherited from BodyPartBionicBase; recipeUsers replaces the
-        # inherited fabrication bench so the Astraltech workbench is the only place to craft it
-        recipe_maker = self.generate_xml_element("recipeMaker")
-        recipe_maker.append(self.generate_xml_element("researchPrerequisite", RESEARCH_DEF_NAME))
-        recipe_users = self.generate_xml_element("recipeUsers", attrib={"Inherit": "false"})
-        recipe_users.append(self.generate_xml_element("li", WORKBENCH_DEF_NAME))
-        recipe_maker.append(recipe_users)
-        skill_requirements = self.generate_xml_element("skillRequirements")
-        skill_requirements.append(self.generate_xml_element("Crafting", str(CRAFTING_SKILL_REQUIRED)))
-        recipe_maker.append(skill_requirements)
-        root.append(recipe_maker)
+        # No costList and no recipeMaker inherited from BodyPartBionicBase: the crafting recipe is
+        # written out by generate_crafting_recipe, so gold and silver amounts match everywhere
+        root.append(self.generate_xml_element("recipeMaker", attrib={"Inherit": "False", "IsNull": "True"}))
 
         comps = self.generate_xml_element("comps")
         comps.append(self.generate_xml_element("li", attrib={"Class": "CompProperties_Forbiddable"}))
@@ -227,6 +213,9 @@ class Addon:
         pretty_xml = xml.dom.minidom.parseString(xml_string).toprettyxml(indent="  ")
 
         return "\n".join(pretty_xml.split("\n")[1:])
+
+    def generate_crafting_recipe(self):
+        return generate_crafting_recipe(self.addon_name, self.label, self.target_value)
 
     def generate_removal_instruction(self):
         return generate_removal_recipe(self.addon_name, self.label, "Recipe_RemoveImplant")

@@ -25,21 +25,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Working_Memory_Augmentation</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>170</Plasteel>
-    <ComponentSpacer>20</ComponentSpacer>
-    <Gold>25</Gold>
-    <Silver>250</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -69,21 +55,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Emotional_Regulator</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>80</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>15</Gold>
-    <Silver>125</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -113,21 +85,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Cognitive_Synchronizer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>110</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>15</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -157,21 +115,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechThoughtAccelerator</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>110</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>15</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -201,21 +145,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechPsionicResonator</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>140</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -245,21 +175,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechHomeostasisGovernor</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -289,21 +205,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechReflexTargetingCore</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>130</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -333,21 +235,7 @@ Only installs on the Astraltech Brain.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechCombatMotorCortex</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>150</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>225</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -377,21 +265,7 @@ Only installs on the Astraltech Eye.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechTargetingEnhancer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>70</Plasteel>
-    <ComponentSpacer>5</ComponentSpacer>
-    <Gold>10</Gold>
-    <Silver>100</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -421,21 +295,7 @@ Only installs on the Astraltech Eye.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechMotionDetectionModule</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>70</Plasteel>
-    <ComponentSpacer>5</ComponentSpacer>
-    <Gold>10</Gold>
-    <Silver>100</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -465,21 +325,7 @@ Only installs on the Astraltech Ear.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechSoundAmplifier</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>70</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>10</Gold>
-    <Silver>100</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -509,21 +355,7 @@ Only installs on the Astraltech Ear.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechNoiseFilter</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>60</Plasteel>
-    <ComponentSpacer>5</ComponentSpacer>
-    <Gold>10</Gold>
-    <Silver>75</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -553,21 +385,7 @@ Only installs on the Astraltech Ear.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechEchoLocator</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>70</Plasteel>
-    <ComponentSpacer>5</ComponentSpacer>
-    <Gold>10</Gold>
-    <Silver>100</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -597,21 +415,7 @@ Only installs on the Astraltech Arm.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Shoulder_Reinforcement</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -641,21 +445,7 @@ Only installs on the Astraltech Spine.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechPostureEnhancer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>140</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -685,21 +475,7 @@ Only installs on the Astraltech Spine.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechStabilityModule</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>140</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -729,21 +505,7 @@ Only installs on the Astraltech Spine.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechAgilityBooster</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>160</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>25</Gold>
-    <Silver>225</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -773,21 +535,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechResilienceEnhancer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -817,21 +565,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechCoreStabilizer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>140</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>225</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -861,21 +595,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechDurabilityMatrix</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>130</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -905,21 +625,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechMetabolicRegulator</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -949,21 +655,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechInternalShielding</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>150</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>225</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -993,21 +685,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Shaper</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>150</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>25</Gold>
-    <Silver>225</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -1037,21 +715,7 @@ Only installs on the Astraltech Torso.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Skin_Enhancer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>140</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>225</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -1081,21 +745,7 @@ Only installs on the Astraltech Heart.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechCardioBoost</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>200</Plasteel>
-    <ComponentSpacer>20</ComponentSpacer>
-    <Gold>30</Gold>
-    <Silver>300</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -1125,21 +775,7 @@ Only installs on the Astraltech Stomach.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_AstraltechMetabolicOptimizer</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>130</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -1169,21 +805,7 @@ Only installs on the Astraltech Leg.</description>
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Knee_Enhancement</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>130</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>

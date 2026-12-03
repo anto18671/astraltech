@@ -22,6 +22,12 @@ GOLD_STEP = 5                   # gold counts are rounded to multiples of this
 SILVER_STEP = 25                # silver counts are rounded to multiples of this
 MARKET_VALUE_PERCENT = 125      # MarketValue as % of target_value, set apart from the crafting cost
 MARKET_VALUE_STEP = 500         # MarketValue is rounded to multiples of this
+# RimWorld recipes count small-volume stuff (gold, silver) by volume, at 10 items per recipe unit:
+# a recipe ingredient written as 5.5 gold takes 55 gold. The crafting recipes write these divided down,
+# so the bill, its tooltip and what the crafter actually uses all show the real item counts.
+SMALL_VOLUME_INGREDIENTS = ("Gold", "Silver")
+SMALL_VOLUME_ITEMS_PER_UNIT = 10
+RECIPE_UNFINISHED_THING = "UnfinishedHealthItemBionic"  # vanilla's half-made bionic item
 
 WORKBENCH_DEF_NAME = "AST_AstraltechWorkbench"  # the only bench that can craft Astraltech parts
 WORKBENCH_SIZE = (6, 3)
@@ -33,6 +39,7 @@ WORKBENCH_MAX_HIT_POINTS = 500
 WORKBENCH_POWER_CONSUMPTION = 600
 WORKBENCH_CONSTRUCTION_SKILL = 8
 WORKBENCH_COST = {"Steel": 300, "Plasteel": 150, "ComponentSpacer": 8, "Gold": 50}
+WORKBENCH_WORK_TYPE = "Smithing"  # work type whose colonists run its bills, like vanilla's fabrication bench
 
 # C# classes in source/Astraltech, compiled to ASSEMBLY_SOURCE and copied into the mod by main.py
 ASSEMBLY_SOURCE = "assets/Assemblies/Astraltech.dll"
@@ -101,10 +108,10 @@ def round_to_step(numerator, denominator, step):
     return round_div(numerator, denominator * step) * step
 
 def crafting_cost(target_value):
-    """Ingredients worth a fixed share of target_value each (about 55% of it together).
+    """Ingredients worth a fixed share of target_value each (about 55% of it together), in real item counts.
 
     The ThingDefs set their MarketValue separately (see market_value), so changing it
-    leaves these ingredients alone.
+    leaves these ingredients alone. generate_crafting_recipe turns the counts into recipe units.
     All integer math, so a given target_value always maps to the same cost.
     """
     if not isinstance(target_value, int):
@@ -119,6 +126,66 @@ def crafting_cost(target_value):
     silver = max(SILVER_STEP, round_to_step(precious * (100 - GOLD_SHARE_PERCENT),
                                             100 * 100 * SILVER_VALUE, SILVER_STEP))
     return {"Plasteel": plasteel, "ComponentSpacer": components, "Gold": gold, "Silver": silver}
+
+def recipe_count(thing, count):
+    """count items of thing as a recipe ingredient count, in RimWorld's units (see SMALL_VOLUME_INGREDIENTS)."""
+    if thing not in SMALL_VOLUME_INGREDIENTS:
+        return str(count)
+    whole, tenths = divmod(count * 10 // SMALL_VOLUME_ITEMS_PER_UNIT, 10)
+    return f"{whole}.{tenths}" if tenths else str(whole)
+
+def generate_crafting_recipe(def_name, label, target_value):
+    """RecipeDef that makes def_name at the Astraltech workbench from crafting_cost(target_value).
+
+    Written out instead of coming from a recipeMaker so gold and silver can be given in recipe units.
+    Same settings vanilla's recipeMaker gives bionics, and the same defName it would generate,
+    so bills in existing saves keep working. Work comes from the product's WorkToMake.
+    """
+    cost = crafting_cost(target_value)
+    ingredients = "".join(
+        "    <li>\n"
+        "      <filter>\n"
+        "        <thingDefs>\n"
+        f"          <li>{thing}</li>\n"
+        "        </thingDefs>\n"
+        "      </filter>\n"
+        f"      <count>{recipe_count(thing, count)}</count>\n"
+        "    </li>\n"
+        for thing, count in cost.items()
+    )
+    fixed_filter = "".join(f"      <li>{thing}</li>\n" for thing in cost)
+    return (
+        "<RecipeDef>\n"
+        f"  <defName>Make_{def_name}</defName>\n"
+        f"  <label>make {label.lower()}</label>\n"
+        f"  <description>Make {label.lower()}.</description>\n"
+        f"  <jobString>Making {label.lower()}.</jobString>\n"
+        "  <workSpeedStat>GeneralLaborSpeed</workSpeedStat>\n"
+        "  <workSkill>Crafting</workSkill>\n"
+        "  <effectWorking>Smith</effectWorking>\n"
+        "  <soundWorking>Recipe_Smith</soundWorking>\n"
+        f"  <unfinishedThingDef>{RECIPE_UNFINISHED_THING}</unfinishedThingDef>\n"
+        "  <recipeUsers>\n"
+        f"    <li>{WORKBENCH_DEF_NAME}</li>\n"
+        "  </recipeUsers>\n"
+        f"  <researchPrerequisite>{RESEARCH_DEF_NAME}</researchPrerequisite>\n"
+        "  <skillRequirements>\n"
+        f"    <Crafting>{CRAFTING_SKILL_REQUIRED}</Crafting>\n"
+        "  </skillRequirements>\n"
+        "  <displayPriority>300</displayPriority>\n"
+        "  <ingredients>\n"
+        f"{ingredients}"
+        "  </ingredients>\n"
+        "  <fixedIngredientFilter>\n"
+        "    <thingDefs>\n"
+        f"{fixed_filter}"
+        "    </thingDefs>\n"
+        "  </fixedIngredientFilter>\n"
+        "  <products>\n"
+        f"    <{def_name}>1</{def_name}>\n"
+        "  </products>\n"
+        "</RecipeDef>\n"
+    )
 
 def market_value(target_value):
     """MARKET_VALUE_PERCENT of target_value, rounded half up to MARKET_VALUE_STEP."""
@@ -325,6 +392,24 @@ def generate_workbench_xml():
         f"      <li>{RESEARCH_DEF_NAME}</li>\n"
         "    </researchPrerequisites>\n"
         "  </ThingDef>\n"
+        # Colonists only work bills at benches a WorkGiverDef lists; this is vanilla's
+        # DoBillsFabricationBench pointed at the Astraltech workbench
+        "  <WorkGiverDef>\n"
+        f"    <defName>AST_DoBillsAstraltechWorkbench</defName>\n"
+        "    <label>fabricate astraltech parts</label>\n"
+        "    <giverClass>WorkGiver_DoBill</giverClass>\n"
+        f"    <workType>{WORKBENCH_WORK_TYPE}</workType>\n"
+        "    <priorityInType>50</priorityInType>\n"
+        "    <fixedBillGiverDefs>\n"
+        f"      <li>{WORKBENCH_DEF_NAME}</li>\n"
+        "    </fixedBillGiverDefs>\n"
+        "    <verb>fabricate astraltech parts at</verb>\n"
+        "    <gerund>fabricating astraltech parts at</gerund>\n"
+        "    <requiredCapacities>\n"
+        "      <li>Manipulation</li>\n"
+        "    </requiredCapacities>\n"
+        "    <prioritizeSustains>true</prioritizeSustains>\n"
+        "  </WorkGiverDef>\n"
         "</Defs>"
     )
 

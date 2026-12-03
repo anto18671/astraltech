@@ -75,4 +75,20 @@
       <li>AST_AstraltechBionics</li>
     </researchPrerequisites>
   </ThingDef>
+  <WorkGiverDef>
+    <defName>AST_DoBillsAstraltechWorkbench</defName>
+    <label>fabricate astraltech parts</label>
+    <giverClass>WorkGiver_DoBill</giverClass>
+    <workType>Smithing</workType>
+    <priorityInType>50</priorityInType>
+    <fixedBillGiverDefs>
+      <li>AST_AstraltechWorkbench</li>
+    </fixedBillGiverDefs>
+    <verb>fabricate astraltech parts at</verb>
+    <gerund>fabricating astraltech parts at</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <prioritizeSustains>true</prioritizeSustains>
+  </WorkGiverDef>
 </Defs>

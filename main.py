@@ -1232,16 +1232,20 @@ def main():
     addons_surgery_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n'
     bionics_hediffs_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n'
     addons_hediffs_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n'
+    bionics_recipes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n'
+    addons_recipes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n'
 
     # Generate XML content for bionics and addons
     for bionic in bionics_list:
         bionics_xml += bionic.generate_thingdef()
+        bionics_recipes_xml += bionic.generate_crafting_recipe()
         bionics_surgery_xml += bionic.generate_surgery_instruction()
         bionics_surgery_xml += bionic.generate_removal_instruction()
         bionics_hediffs_xml += bionic.generate_hediffdef()
         bionics_count += 1
         for addon in bionic.compatible_addons:
             addons_xml += addon.generate_thingdef()
+            addons_recipes_xml += addon.generate_crafting_recipe()
             addons_surgery_xml += addon.generate_surgery_instruction()
             addons_surgery_xml += addon.generate_removal_instruction()
             addons_hediffs_xml += addon.generate_hediffdef()
@@ -1254,6 +1258,8 @@ def main():
     addons_surgery_xml += "</Defs>"
     bionics_hediffs_xml += "</Defs>"
     addons_hediffs_xml += "</Defs>"
+    bionics_recipes_xml += "</Defs>"
+    addons_recipes_xml += "</Defs>"
 
     # Write the bionics and addons to separate XML files
     write_xml_file("Defs/ThingDefs_AstraltechBionics.xml", bionics_xml)
@@ -1262,6 +1268,8 @@ def main():
     write_xml_file("Defs/SurgeryInstructions_AstraltechAddons.xml", addons_surgery_xml)
     write_xml_file("Defs/HediffDefs_AstraltechBionics.xml", bionics_hediffs_xml)
     write_xml_file("Defs/HediffDefs_AstraltechAddons.xml", addons_hediffs_xml)
+    write_xml_file("Defs/RecipeDefs_AstraltechBionics.xml", bionics_recipes_xml)
+    write_xml_file("Defs/RecipeDefs_AstraltechAddons.xml", addons_recipes_xml)
 
     # Generate the optional Biotech genes and their icons
     genes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n' + generate_gene_category()

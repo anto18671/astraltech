@@ -24,21 +24,7 @@ The Astraltech Skull is a highly advanced cranial implant designed to provide su
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Skull</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>130</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -67,21 +53,7 @@ The Astraltech Brain is a pinnacle of neurotechnology, vastly expanding cognitiv
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Brain</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>370</Plasteel>
-    <ComponentSpacer>40</ComponentSpacer>
-    <Gold>55</Gold>
-    <Silver>550</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -110,21 +82,7 @@ The Astraltech Eye is a cutting-edge bionic implant designed to vastly improve v
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Eye</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>100</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>15</Gold>
-    <Silver>150</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -153,21 +111,7 @@ The Astraltech Ear is a marvel of auditory enhancement, granting its user unpara
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Ear</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>110</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>15</Gold>
-    <Silver>150</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -196,21 +140,7 @@ The Astraltech Nose is an olfactory marvel that transcends normal sensory limits
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Nose</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>70</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>10</Gold>
-    <Silver>100</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -239,21 +169,7 @@ The Astraltech Jaw is a pinnacle of oral enhancement, granting its user unparall
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Jaw</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>10</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -282,21 +198,7 @@ The Astraltech Neck is a marvel of biomechanical engineering, offering superhuma
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Neck</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>130</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -325,21 +227,7 @@ The Astraltech Arm represents the pinnacle of prosthetic engineering, offering s
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Arm</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>200</Plasteel>
-    <ComponentSpacer>20</ComponentSpacer>
-    <Gold>30</Gold>
-    <Silver>300</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -368,21 +256,7 @@ The Astraltech Spine is a revolutionary bionic implant that redefines human phys
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Spine</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>210</Plasteel>
-    <ComponentSpacer>20</ComponentSpacer>
-    <Gold>30</Gold>
-    <Silver>300</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -411,21 +285,7 @@ The Astraltech Ribcage is an impenetrable bionic implant that redefines the conc
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Ribcage</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -454,21 +314,7 @@ The Astraltech Torso is a marvel of biotechnology that completely redefines huma
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Torso</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>240</Plasteel>
-    <ComponentSpacer>25</ComponentSpacer>
-    <Gold>35</Gold>
-    <Silver>350</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -497,21 +343,7 @@ The Astraltech Heart is a revolutionary cardiovascular system that transcends th
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Heart</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>270</Plasteel>
-    <ComponentSpacer>30</ComponentSpacer>
-    <Gold>40</Gold>
-    <Silver>400</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -540,21 +372,7 @@ The Astraltech Lung is a revolutionary respiratory enhancement that defies the l
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Lung</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>200</Plasteel>
-    <ComponentSpacer>20</ComponentSpacer>
-    <Gold>30</Gold>
-    <Silver>300</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -583,21 +401,7 @@ The Astraltech Kidney is an unparalleled filtration system that revolutionizes t
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Kidney</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>120</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>175</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -626,21 +430,7 @@ The Astraltech Liver is a marvel of biotechnology, providing unimaginable detoxi
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Liver</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>160</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>25</Gold>
-    <Silver>250</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -669,21 +459,7 @@ The Astraltech Stomach is a revolutionary digestive system that redefines the li
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Stomach</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>140</Plasteel>
-    <ComponentSpacer>15</ComponentSpacer>
-    <Gold>20</Gold>
-    <Silver>200</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -712,21 +488,7 @@ The Astraltech Pelvis is a groundbreaking implant that redefines human biomechan
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Pelvis</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>210</Plasteel>
-    <ComponentSpacer>20</ComponentSpacer>
-    <Gold>30</Gold>
-    <Silver>325</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
@@ -755,21 +517,7 @@ The Astraltech Leg is a marvel of bionic engineering that transcends human locom
   <descriptionHyperlinks>
     <RecipeDef>Install_Astraltech_Leg</RecipeDef>
   </descriptionHyperlinks>
-  <costList>
-    <Plasteel>220</Plasteel>
-    <ComponentSpacer>25</ComponentSpacer>
-    <Gold>35</Gold>
-    <Silver>325</Silver>
-  </costList>
-  <recipeMaker>
-    <researchPrerequisite>AST_AstraltechBionics</researchPrerequisite>
-    <recipeUsers Inherit="false">
-      <li>AST_AstraltechWorkbench</li>
-    </recipeUsers>
-    <skillRequirements>
-      <Crafting>10</Crafting>
-    </skillRequirements>
-  </recipeMaker>
+  <recipeMaker Inherit="False" IsNull="True"/>
   <comps>
     <li Class="CompProperties_Forbiddable"/>
   </comps>
