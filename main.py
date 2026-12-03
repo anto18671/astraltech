@@ -1170,7 +1170,6 @@ genes_list = [
         ),
         complexity=12,
         metabolism=-6,
-        archite=2,
         icon="helix_star",
         icon_color=(255, 140, 220),
         additional_stats=[

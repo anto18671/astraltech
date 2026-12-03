@@ -11,7 +11,7 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 [*][b]Endgame progression:[/b] its own research tab, a Crafting 10 requirement, and recipes that need gold and silver as well as plasteel and advanced components.
 [*][b]Not on enemies:[/b] raiders and traders never spawn with Astraltech parts. They turn up only rarely as quest rewards.
 [*][b]32 backstories:[/b] 16 adult and 16 child, about people Astraltech touched from the outside. They never come with implants.
-[*][b]Optional Biotech genes:[/b] with Biotech active, 4 Astraltech genes, 1 of them archite, turn up in genepacks.
+[*][b]Optional Biotech genes:[/b] with Biotech active, 4 Astraltech genes turn up in genepacks.
 [/list]
 
 [h2]Getting Astraltech parts[/h2]

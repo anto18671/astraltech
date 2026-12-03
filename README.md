@@ -14,7 +14,7 @@ Astraltech is the next leap in bionic technology, beyond even archotech. Built i
 - **Endgame progression:** its own research tab, a Crafting 10 requirement, and recipes that need gold and silver as well as plasteel and advanced components.
 - **Not on enemies:** raiders and traders never spawn with Astraltech parts. They turn up only rarely as quest rewards.
 - **32 backstories:** 16 adult and 16 child, about people Astraltech touched from the outside. They never come with implants.
-- **Optional Biotech genes:** with Biotech active, 4 Astraltech genes, 1 of them archite, turn up in genepacks.
+- **Optional Biotech genes:** with Biotech active, 4 Astraltech genes turn up in genepacks.
 - **No DLC required.** The Psionic Resonator addon is built for Royalty psycasters.
 
 ## Getting Astraltech parts
@@ -147,7 +147,7 @@ With Biotech active, four Astraltech genes appear under their own "astraltech" h
 - **Astral neural lattice** (complexity 6, metabolism -3): +300% consciousness, +500% learning, +500% research speed.
 - **Alloyed skeleton** (complexity 4, metabolism -2): +25% sharp and +75% blunt armor.
 - **Reflex weave** (complexity 6, metabolism -3): +2 melee hit, +2 melee dodge, +5 shooting accuracy, -50% aiming time.
-- **Astraltech heritage** (archite, complexity 12, metabolism -6, 2 archite capsules): +300% consciousness, +75% work speed.
+- **Astraltech heritage** (complexity 12, metabolism -6): +300% consciousness, +75% work speed.
 
 ---
 

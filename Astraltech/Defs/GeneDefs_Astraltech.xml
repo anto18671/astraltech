@@ -84,6 +84,6 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
   </capMods>
   <biostatCpx>12</biostatCpx>
   <biostatMet>-6</biostatMet>
-  <biostatArc>2</biostatArc>
+  <biostatArc>0</biostatArc>
 </GeneDef>
 </Defs>
