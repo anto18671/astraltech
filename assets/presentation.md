@@ -128,7 +128,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 [hr][/hr]
 
 [h2]🧬 Genes (optional, Biotech)[/h2]
-Each gene gives +85% gestation speed and raises the carrier's market value.
+Each gene gives +75% gestation speed and raises the carrier's market value.
 [list]
 [*][b]Astral neural lattice:[/b] +300% consciousness, +500% learning and research speed.
 [*][b]Alloyed skeleton:[/b] +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity.
