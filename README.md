@@ -142,7 +142,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 
 ## 🧬 Genes (optional, Biotech)
 
-With Biotech active, four Astraltech genes appear under their own "astraltech" heading. No one spawns with them: they turn up in genepacks. Without Biotech they are skipped and the rest of the mod works as usual.
+With Biotech active, four Astraltech genes appear under their own "astraltech" heading. None of them is archite, so they need no archite capsules. No one spawns with them: they turn up in genepacks. Without Biotech they are skipped and the rest of the mod works as usual.
 
 Every Astraltech gene also gives +50% gestation time, so a carrier with all four is pregnant for 54 days instead of 18, and adds to the carrier's market value.
 
