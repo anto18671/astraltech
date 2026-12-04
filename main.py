@@ -2,7 +2,7 @@ from modules.utils import write_xml_file, write_published_file_id, generate_abou
 from modules.backstory import Backstory
 from modules.bionics import Bionic
 from modules.addons import Addon
-from modules.genes import Gene, generate_gene_category
+from modules.genes import Gene, generate_gene_category, generate_gestation_stat, generate_market_value_patch
 from modules.stats import Stat
 from modules.workbench import generate_workbench_textures
 import shutil
@@ -1121,6 +1121,8 @@ genes_list = [
         metabolism=0,
         icon="brain",
         icon_color=(110, 240, 255),
+        market_value=6000,
+        gestation_speed=0.5,
         additional_stats=[
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
             Stat("GlobalLearningFactor", 5.0, stat_type='stat', mod_type='offset'),
@@ -1138,6 +1140,8 @@ genes_list = [
         metabolism=0,
         icon="bone",
         icon_color=(188, 196, 210),
+        market_value=3000,
+        gestation_speed=0.5,
         additional_stats=[
             Stat("ArmorRating_Sharp", 0.25, stat_type='stat', mod_type='offset'),
             Stat("ArmorRating_Blunt", 0.75, stat_type='stat', mod_type='offset'),
@@ -1156,6 +1160,8 @@ genes_list = [
         metabolism=0,
         icon="reticle_bolt",
         icon_color=(178, 132, 255),
+        market_value=4000,
+        gestation_speed=0.5,
         additional_stats=[
             Stat("MeleeHitChance", 2, stat_type='stat', mod_type='offset'),
             Stat("MeleeDodgeChance", 2, stat_type='stat', mod_type='offset'),
@@ -1178,6 +1184,8 @@ genes_list = [
         metabolism=0,
         icon="helix_star",
         icon_color=(255, 140, 220),
+        market_value=8000,
+        gestation_speed=0.5,
         additional_stats=[
             # Brain
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
@@ -1299,13 +1307,15 @@ def main():
     write_xml_file("Defs/RecipeDefs_AstraltechBionics.xml", bionics_recipes_xml)
     write_xml_file("Defs/RecipeDefs_AstraltechAddons.xml", addons_recipes_xml)
 
-    # Generate the optional Biotech genes and their icons
-    genes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n' + generate_gene_category()
+    # Generate the optional Biotech genes and their icons, the gestation speed stat they raise,
+    # and the patch that counts them in a pawn's market value
+    genes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n' + generate_gene_category() + generate_gestation_stat()
     for display_order, gene in enumerate(genes_list):
         genes_xml += gene.generate_genedef(display_order)
         gene.draw_icon()
     genes_xml += "</Defs>"
     write_xml_file("Defs/GeneDefs_Astraltech.xml", genes_xml)
+    write_xml_file("Patches/MarketValue_AstraltechGenes.xml", generate_market_value_patch())
 
     # Copy the texture files
     bionics_texture_source = "assets/astral_bionics.png"

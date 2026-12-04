@@ -5,6 +5,20 @@
   <label>astraltech</label>
   <displayPriorityInXenotype>990</displayPriorityInXenotype>
 </GeneCategoryDef>
+<StatDef MayRequire="Ludeon.RimWorld.Biotech">
+  <defName>AST_GestationSpeed</defName>
+  <label>gestation speed</label>
+  <description>How fast a pregnancy grows toward birth. At 200%, a baby is born in half the usual time.</description>
+  <category>PawnHealth</category>
+  <defaultBaseValue>1</defaultBaseValue>
+  <minValue>0</minValue>
+  <toStringStyle>PercentZero</toStringStyle>
+  <showOnAnimals>false</showOnAnimals>
+  <showOnMechanoids>false</showOnMechanoids>
+  <showOnDefaultValue>false</showOnDefaultValue>
+  <showDevelopmentalStageFilter>Adult</showDevelopmentalStageFilter>
+  <displayPriorityInCategory>4190</displayPriorityInCategory>
+</StatDef>
 <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
   <defName>Astraltech_Neural_Lattice</defName>
   <label>astral neural lattice</label>
@@ -14,9 +28,12 @@ A lattice of conductive proteins threads through the brain, laid down to carry t
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Neural_Lattice</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>0</displayOrderInCategory>
+  <geneClass>Astraltech.Gene_Astraltech</geneClass>
   <statOffsets>
     <GlobalLearningFactor>5.0</GlobalLearningFactor>
     <ResearchSpeed>5.0</ResearchSpeed>
+    <MarketValue>6000</MarketValue>
+    <AST_GestationSpeed>0.5</AST_GestationSpeed>
   </statOffsets>
   <capMods>
     <li>
@@ -37,11 +54,14 @@ Trace metals bind into the carrier's bones as they grow, forming a frame dense e
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Alloyed_Skeleton</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>1</displayOrderInCategory>
+  <geneClass>Astraltech.Gene_Astraltech</geneClass>
   <statOffsets>
     <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
     <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
     <MoveSpeed>1.0</MoveSpeed>
     <CarryingCapacity>150</CarryingCapacity>
+    <MarketValue>3000</MarketValue>
+    <AST_GestationSpeed>0.5</AST_GestationSpeed>
   </statOffsets>
   <biostatCpx>6</biostatCpx>
   <biostatMet>0</biostatMet>
@@ -56,6 +76,7 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Reflex_Weave</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>2</displayOrderInCategory>
+  <geneClass>Astraltech.Gene_Astraltech</geneClass>
   <statOffsets>
     <MeleeHitChance>2</MeleeHitChance>
     <MeleeDodgeChance>2</MeleeDodgeChance>
@@ -64,6 +85,8 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
     <RangedCooldownFactor>-0.5</RangedCooldownFactor>
     <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
     <StaggerDurationFactor>-1.0</StaggerDurationFactor>
+    <MarketValue>4000</MarketValue>
+    <AST_GestationSpeed>0.5</AST_GestationSpeed>
   </statOffsets>
   <biostatCpx>8</biostatCpx>
   <biostatMet>0</biostatMet>
@@ -78,6 +101,7 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
   <iconPath>UI/Icons/Genes/Astraltech/Astraltech_Heritage</iconPath>
   <displayCategory>AST_Astraltech</displayCategory>
   <displayOrderInCategory>3</displayOrderInCategory>
+  <geneClass>Astraltech.Gene_Astraltech</geneClass>
   <statOffsets>
     <WorkSpeedGlobal>0.75</WorkSpeedGlobal>
     <ImmunityGainSpeed>1.0</ImmunityGainSpeed>
@@ -91,6 +115,8 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
     <NegotiationAbility>0.5</NegotiationAbility>
     <TameAnimalChance>0.5</TameAnimalChance>
     <TrainAnimalChance>0.5</TrainAnimalChance>
+    <MarketValue>8000</MarketValue>
+    <AST_GestationSpeed>0.5</AST_GestationSpeed>
   </statOffsets>
   <statFactors>
     <LifespanFactor>8</LifespanFactor>

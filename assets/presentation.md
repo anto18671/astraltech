@@ -128,11 +128,12 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 [hr][/hr]
 
 [h2]🧬 Genes (optional, Biotech)[/h2]
+Each gene gives +50% gestation speed and raises the carrier's market value.
 [list]
-[*][b]Astral neural lattice[/b] (complexity 12): +300% consciousness, +500% learning and research speed.
-[*][b]Alloyed skeleton[/b] (complexity 6): +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity.
-[*][b]Reflex weave[/b] (complexity 8): +2 melee hit and dodge, +5 shooting accuracy, -50% aiming time and attack cooldowns, no stagger.
-[*][b]Astraltech heritage[/b] (complexity 16): +300% consciousness, +75% work speed, +50% to every organ and sense, +100% healing, immunity and fertility, full toxic and pollution resistance, minimal cancer, 8x lifespan, +8 beauty, +50% social and animal skills.
+[*][b]Astral neural lattice:[/b] +300% consciousness, +500% learning and research speed.
+[*][b]Alloyed skeleton:[/b] +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity.
+[*][b]Reflex weave:[/b] +2 melee hit and dodge, +5 shooting accuracy, -50% aiming time and attack cooldowns, no stagger.
+[*][b]Astraltech heritage:[/b] +300% consciousness, +75% work speed, +50% to every organ and sense, +100% healing, immunity and fertility, full toxic and pollution resistance, minimal cancer, 8x lifespan, +8 beauty, +50% social and animal skills.
 [/list]
 
 [hr][/hr]

@@ -2,9 +2,14 @@
 
 Every def here carries MayRequire on Biotech, so the mod still loads without it. Nothing spawns
 with these genes: players find them in genepacks.
+
+Each gene also adds to its carrier's market value and speeds up their pregnancies. Vanilla does
+neither for genes, so both are written as stat offsets that the C# in source/Astraltech applies:
+StatPart_AstraltechGenes (patched into MarketValue) and Gene_Astraltech.
 """
 from .utils import (VALID_STATS, VALID_CAPACITIES, GENE_LORE, GENE_REQUIRED_MOD, GENE_CATEGORY_DEF_NAME,
-                    GENE_CATEGORY_PRIORITY, GENE_ICON_DIR)
+                    GENE_CATEGORY_PRIORITY, GENE_ICON_DIR, GENE_CLASS, GESTATION_STAT_DEF_NAME,
+                    GESTATION_STAT_PRIORITY, GENE_MARKET_VALUE_STAT_PART)
 from .gene_icons import GLYPHS, draw_gene_icon
 import xml.etree.ElementTree as ET
 import xml.dom.minidom
@@ -12,7 +17,7 @@ import xml.dom.minidom
 
 class Gene:
     def __init__(self, gene_name, label, description, complexity, metabolism, icon, icon_color,
-                 archite=0, additional_stats=None):
+                 market_value, gestation_speed, archite=0, additional_stats=None):
         if icon not in GLYPHS:
             raise ValueError(f"Icon '{icon}' not found; drawable icons are {sorted(GLYPHS)}.")
 
@@ -21,6 +26,8 @@ class Gene:
         self.description = GENE_LORE.strip() + "\n\n" + description
         self.complexity = complexity
         self.metabolism = metabolism
+        self.market_value = market_value        # silver added to the carrier's market value
+        self.gestation_speed = gestation_speed  # added to the carrier's gestation speed: 0.5 is +50%
         self.archite = archite
         self.icon = icon
         self.icon_color = icon_color
@@ -63,12 +70,16 @@ class Gene:
         root.append(self.generate_xml_element("iconPath", self.icon_path))
         root.append(self.generate_xml_element("displayCategory", GENE_CATEGORY_DEF_NAME))
         root.append(self.generate_xml_element("displayOrderInCategory", str(display_order)))
+        root.append(self.generate_xml_element("geneClass", GENE_CLASS))
 
-        if self.stat_offsets:
-            stat_offsets = self.generate_xml_element("statOffsets")
-            for stat in self.stat_offsets:
-                stat_offsets.append(self.generate_xml_element(stat.name, str(stat.value)))
-            root.append(stat_offsets)
+        # Market value and gestation speed sit with the other offsets, so the gene's tooltip lists them;
+        # the C# applies both, since vanilla reads neither from a gene
+        stat_offsets = self.generate_xml_element("statOffsets")
+        for stat in self.stat_offsets:
+            stat_offsets.append(self.generate_xml_element(stat.name, str(stat.value)))
+        stat_offsets.append(self.generate_xml_element("MarketValue", str(self.market_value)))
+        stat_offsets.append(self.generate_xml_element(GESTATION_STAT_DEF_NAME, str(self.gestation_speed)))
+        root.append(stat_offsets)
 
         if self.stat_factors:
             stat_factors = self.generate_xml_element("statFactors")
@@ -109,3 +120,39 @@ def generate_gene_category():
         f"  <displayPriorityInXenotype>{GENE_CATEGORY_PRIORITY}</displayPriorityInXenotype>\n"
         "</GeneCategoryDef>\n"
     )
+
+
+def generate_gestation_stat():
+    """The gestation speed stat the genes raise. Gene_Astraltech reads each gene's offset to it."""
+    return (
+        f"<StatDef MayRequire=\"{GENE_REQUIRED_MOD}\">\n"
+        f"  <defName>{GESTATION_STAT_DEF_NAME}</defName>\n"
+        "  <label>gestation speed</label>\n"
+        "  <description>How fast a pregnancy grows toward birth. At 200%, a baby is born in half the usual time.</description>\n"
+        "  <category>PawnHealth</category>\n"
+        "  <defaultBaseValue>1</defaultBaseValue>\n"
+        "  <minValue>0</minValue>\n"
+        "  <toStringStyle>PercentZero</toStringStyle>\n"
+        "  <showOnAnimals>false</showOnAnimals>\n"
+        "  <showOnMechanoids>false</showOnMechanoids>\n"
+        "  <showOnDefaultValue>false</showOnDefaultValue>\n"
+        "  <showDevelopmentalStageFilter>Adult</showDevelopmentalStageFilter>\n"
+        f"  <displayPriorityInCategory>{GESTATION_STAT_PRIORITY}</displayPriorityInCategory>\n"
+        "</StatDef>\n"
+    )
+
+
+def generate_market_value_patch():
+    """Adds the stat part that counts Astraltech genes into every pawn's market value."""
+    return (
+        '<?xml version="1.0" encoding="utf-8" ?>\n'
+        "<Patch>\n"
+        '  <Operation Class="PatchOperationAdd">\n'
+        '    <xpath>Defs/StatDef[defName="MarketValue"]/parts</xpath>\n'
+        "    <value>\n"
+        f'      <li Class="{GENE_MARKET_VALUE_STAT_PART}" />\n'
+        "    </value>\n"
+        "  </Operation>\n"
+        "</Patch>\n"
+    )
+

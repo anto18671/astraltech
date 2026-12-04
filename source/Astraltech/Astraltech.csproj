@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <!--
-    Astraltech's surgery workers. One net472 build is loaded by RimWorld 1.5, 1.6 and 1.7:
+    Astraltech's surgery workers and gene effects. One net472 build is loaded by RimWorld 1.5, 1.6 and 1.7:
     1.7 runs on Ludeon's .NET 10 runtime, which still loads net472 mod assemblies.
     Compiled against the 1.6 reference assemblies, using only APIs that 1.5 and 1.7 share.
 
