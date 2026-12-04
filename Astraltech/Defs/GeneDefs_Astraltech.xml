@@ -6,12 +6,12 @@
   <displayPriorityInXenotype>990</displayPriorityInXenotype>
 </GeneCategoryDef>
 <StatDef MayRequire="Ludeon.RimWorld.Biotech">
-  <defName>AST_GestationSpeed</defName>
-  <label>gestation speed</label>
-  <description>How fast a pregnancy grows toward birth. At 200%, a baby is born in half the usual time.</description>
+  <defName>AST_GestationTime</defName>
+  <label>gestation time</label>
+  <description>How long a pregnancy lasts, compared to normal. At 200%, a baby is born after twice the usual time.</description>
   <category>PawnHealth</category>
   <defaultBaseValue>1</defaultBaseValue>
-  <minValue>0</minValue>
+  <minValue>0.1</minValue>
   <toStringStyle>PercentZero</toStringStyle>
   <showOnAnimals>false</showOnAnimals>
   <showOnMechanoids>false</showOnMechanoids>
@@ -33,7 +33,7 @@ A lattice of conductive proteins threads through the brain, laid down to carry t
     <GlobalLearningFactor>5.0</GlobalLearningFactor>
     <ResearchSpeed>5.0</ResearchSpeed>
     <MarketValue>18000</MarketValue>
-    <AST_GestationSpeed>0.75</AST_GestationSpeed>
+    <AST_GestationTime>0.6</AST_GestationTime>
   </statOffsets>
   <capMods>
     <li>
@@ -61,7 +61,7 @@ Trace metals bind into the carrier's bones as they grow, forming a frame dense e
     <MoveSpeed>1.0</MoveSpeed>
     <CarryingCapacity>150</CarryingCapacity>
     <MarketValue>8000</MarketValue>
-    <AST_GestationSpeed>0.75</AST_GestationSpeed>
+    <AST_GestationTime>0.6</AST_GestationTime>
   </statOffsets>
   <biostatCpx>6</biostatCpx>
   <biostatMet>0</biostatMet>
@@ -86,7 +86,7 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
     <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
     <StaggerDurationFactor>-1.0</StaggerDurationFactor>
     <MarketValue>12000</MarketValue>
-    <AST_GestationSpeed>0.75</AST_GestationSpeed>
+    <AST_GestationTime>0.6</AST_GestationTime>
   </statOffsets>
   <biostatCpx>8</biostatCpx>
   <biostatMet>0</biostatMet>
@@ -116,7 +116,7 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
     <TameAnimalChance>0.5</TameAnimalChance>
     <TrainAnimalChance>0.5</TrainAnimalChance>
     <MarketValue>24000</MarketValue>
-    <AST_GestationSpeed>0.75</AST_GestationSpeed>
+    <AST_GestationTime>0.6</AST_GestationTime>
   </statOffsets>
   <statFactors>
     <LifespanFactor>8</LifespanFactor>

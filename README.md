@@ -144,7 +144,7 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 
 With Biotech active, four Astraltech genes appear under their own "astraltech" heading. No one spawns with them: they turn up in genepacks. Without Biotech they are skipped and the rest of the mod works as usual.
 
-Every Astraltech gene also gives +75% gestation speed, so a carrier with all four gives birth in 4.5 days instead of 18, and adds to the carrier's market value.
+Every Astraltech gene also gives +60% gestation time, so a carrier with all four is pregnant for about a year (61 days) instead of 18 days, and adds to the carrier's market value.
 
 - **Astral neural lattice** (complexity 12): +300% consciousness, +500% learning, +500% research speed. +18,000 market value.
 - **Alloyed skeleton** (complexity 6): +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity. +8,000 market value.

@@ -1122,7 +1122,7 @@ genes_list = [
         icon="brain",
         icon_color=(110, 240, 255),
         market_value=18000,
-        gestation_speed=0.75,
+        gestation_time=0.6,
         additional_stats=[
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
             Stat("GlobalLearningFactor", 5.0, stat_type='stat', mod_type='offset'),
@@ -1141,7 +1141,7 @@ genes_list = [
         icon="bone",
         icon_color=(188, 196, 210),
         market_value=8000,
-        gestation_speed=0.75,
+        gestation_time=0.6,
         additional_stats=[
             Stat("ArmorRating_Sharp", 0.25, stat_type='stat', mod_type='offset'),
             Stat("ArmorRating_Blunt", 0.75, stat_type='stat', mod_type='offset'),
@@ -1161,7 +1161,7 @@ genes_list = [
         icon="reticle_bolt",
         icon_color=(178, 132, 255),
         market_value=12000,
-        gestation_speed=0.75,
+        gestation_time=0.6,
         additional_stats=[
             Stat("MeleeHitChance", 2, stat_type='stat', mod_type='offset'),
             Stat("MeleeDodgeChance", 2, stat_type='stat', mod_type='offset'),
@@ -1185,7 +1185,7 @@ genes_list = [
         icon="helix_star",
         icon_color=(255, 140, 220),
         market_value=24000,
-        gestation_speed=0.75,
+        gestation_time=0.6,
         additional_stats=[
             # Brain
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
@@ -1307,7 +1307,7 @@ def main():
     write_xml_file("Defs/RecipeDefs_AstraltechBionics.xml", bionics_recipes_xml)
     write_xml_file("Defs/RecipeDefs_AstraltechAddons.xml", addons_recipes_xml)
 
-    # Generate the optional Biotech genes and their icons, the gestation speed stat they raise,
+    # Generate the optional Biotech genes and their icons, the gestation time stat they raise,
     # and the patch that counts them in a pawn's market value
     genes_xml = '<?xml version="1.0" encoding="utf-8" ?>\n<Defs>\n' + generate_gene_category() + generate_gestation_stat()
     for display_order, gene in enumerate(genes_list):

@@ -3,7 +3,7 @@
 Every def here carries MayRequire on Biotech, so the mod still loads without it. Nothing spawns
 with these genes: players find them in genepacks.
 
-Each gene also adds to its carrier's market value and speeds up their pregnancies. Vanilla does
+Each gene also adds to its carrier's market value and lengthens their pregnancies. Vanilla does
 neither for genes, so both are written as stat offsets that the C# in source/Astraltech applies:
 StatPart_AstraltechGenes (patched into MarketValue) and Gene_Astraltech.
 """
@@ -17,7 +17,7 @@ import xml.dom.minidom
 
 class Gene:
     def __init__(self, gene_name, label, description, complexity, metabolism, icon, icon_color,
-                 market_value, gestation_speed, archite=0, additional_stats=None):
+                 market_value, gestation_time, archite=0, additional_stats=None):
         if icon not in GLYPHS:
             raise ValueError(f"Icon '{icon}' not found; drawable icons are {sorted(GLYPHS)}.")
 
@@ -27,7 +27,7 @@ class Gene:
         self.complexity = complexity
         self.metabolism = metabolism
         self.market_value = market_value        # silver added to the carrier's market value
-        self.gestation_speed = gestation_speed  # added to the carrier's gestation speed: 0.5 is +50%
+        self.gestation_time = gestation_time    # added to the carrier's gestation time: 0.5 is +50%, half again as long
         self.archite = archite
         self.icon = icon
         self.icon_color = icon_color
@@ -72,13 +72,13 @@ class Gene:
         root.append(self.generate_xml_element("displayOrderInCategory", str(display_order)))
         root.append(self.generate_xml_element("geneClass", GENE_CLASS))
 
-        # Market value and gestation speed sit with the other offsets, so the gene's tooltip lists them;
+        # Market value and gestation time sit with the other offsets, so the gene's tooltip lists them;
         # the C# applies both, since vanilla reads neither from a gene
         stat_offsets = self.generate_xml_element("statOffsets")
         for stat in self.stat_offsets:
             stat_offsets.append(self.generate_xml_element(stat.name, str(stat.value)))
         stat_offsets.append(self.generate_xml_element("MarketValue", str(self.market_value)))
-        stat_offsets.append(self.generate_xml_element(GESTATION_STAT_DEF_NAME, str(self.gestation_speed)))
+        stat_offsets.append(self.generate_xml_element(GESTATION_STAT_DEF_NAME, str(self.gestation_time)))
         root.append(stat_offsets)
 
         if self.stat_factors:
@@ -123,15 +123,15 @@ def generate_gene_category():
 
 
 def generate_gestation_stat():
-    """The gestation speed stat the genes raise. Gene_Astraltech reads each gene's offset to it."""
+    """The gestation time stat the genes raise. Gene_Astraltech turns the carrier's total into slower pregnancies."""
     return (
         f"<StatDef MayRequire=\"{GENE_REQUIRED_MOD}\">\n"
         f"  <defName>{GESTATION_STAT_DEF_NAME}</defName>\n"
-        "  <label>gestation speed</label>\n"
-        "  <description>How fast a pregnancy grows toward birth. At 200%, a baby is born in half the usual time.</description>\n"
+        "  <label>gestation time</label>\n"
+        "  <description>How long a pregnancy lasts, compared to normal. At 200%, a baby is born after twice the usual time.</description>\n"
         "  <category>PawnHealth</category>\n"
         "  <defaultBaseValue>1</defaultBaseValue>\n"
-        "  <minValue>0</minValue>\n"
+        "  <minValue>0.1</minValue>\n"
         "  <toStringStyle>PercentZero</toStringStyle>\n"
         "  <showOnAnimals>false</showOnAnimals>\n"
         "  <showOnMechanoids>false</showOnMechanoids>\n"

@@ -55,8 +55,8 @@ GENE_REQUIRED_MOD = "Ludeon.RimWorld.Biotech"
 GENE_CATEGORY_DEF_NAME = "AST_Astraltech"   # groups the genes under their own heading in gene lists
 GENE_CATEGORY_PRIORITY = 990                # just below vanilla's archite category (1000), above all others
 GENE_ICON_DIR = "UI/Icons/Genes/Astraltech" # one icon per gene, named after its defName
-GENE_CLASS = "Astraltech.Gene_Astraltech"   # C# gene class: speeds up the carrier's pregnancies
-GESTATION_STAT_DEF_NAME = "AST_GestationSpeed"  # each gene's gestation speed; must match AstraltechDefOf in the C#
+GENE_CLASS = "Astraltech.Gene_Astraltech"   # C# gene class: lengthens the carrier's pregnancies
+GESTATION_STAT_DEF_NAME = "AST_GestationTime"   # how long the carrier's pregnancies last; must match AstraltechDefOf in the C#
 GESTATION_STAT_PRIORITY = 4190              # listed just below vanilla's fertility (4200)
 GENE_MARKET_VALUE_STAT_PART = "Astraltech.StatPart_AstraltechGenes"  # patched into MarketValue: genes add to pawn value
 

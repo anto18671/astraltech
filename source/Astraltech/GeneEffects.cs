@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace Astraltech
@@ -9,7 +10,7 @@ namespace Astraltech
     {
         // Written by modules/genes.py, only when Biotech is active
         [MayRequireBiotech]
-        public static StatDef AST_GestationSpeed;
+        public static StatDef AST_GestationTime;
 
         static AstraltechDefOf()
         {
@@ -18,12 +19,14 @@ namespace Astraltech
     }
 
     /// <summary>
-    /// The class of every Astraltech gene. Each one speeds up its carrier's pregnancies by its own
-    /// AST_GestationSpeed stat offset: four genes at +75% each make a pregnancy four times as fast.
+    /// The class of every Astraltech gene. Together they lengthen their carrier's pregnancies by the carrier's
+    /// AST_GestationTime stat, which adds up the genes' offsets to it: four genes at +60% each make a human
+    /// pregnancy last about a year, 61 days instead of 18.
     ///
     /// Vanilla Hediff_Pregnant grows by BodyResourceGrowthSpeed / gestation ticks every tick and reads no stat,
-    /// so this adds the extra share of that same progress itself. Genes tick only while active, so an overridden
-    /// gene does nothing. Gene.Tick (rather than TickInterval) exists in 1.5 as well as 1.6 and 1.7.
+    /// so this takes back the share of that progress the longer gestation time removes. The time has to be
+    /// turned into a speed as a whole, so only the carrier's first active Astraltech gene does it.
+    /// Genes tick only while active. Gene.Tick (rather than TickInterval) exists in 1.5 as well as 1.6 and 1.7.
     /// </summary>
     public class Gene_Astraltech : Gene
     {
@@ -32,23 +35,39 @@ namespace Astraltech
         public override void Tick()
         {
             base.Tick();
-            if (!pawn.IsHashIntervalTick(GestationInterval) || def.statOffsets == null)
-            {
-                return;
-            }
-            float speedOffset = def.statOffsets.GetStatOffsetFromList(AstraltechDefOf.AST_GestationSpeed);
-            if (speedOffset <= 0f)
+            if (!pawn.IsHashIntervalTick(GestationInterval))
             {
                 return;
             }
             Hediff_Pregnant pregnancy = pawn.health.hediffSet.GetFirstHediff<Hediff_Pregnant>();
-            if (pregnancy == null)
+            if (pregnancy == null || !IsFirstActiveAstraltechGene())
             {
                 return;
             }
-            // GestationProgress is the hediff's severity; at 1 the pregnancy's own tick starts labor
+            float gestationTime = pawn.GetStatValue(AstraltechDefOf.AST_GestationTime);
+            if (gestationTime <= 0f || Mathf.Approximately(gestationTime, 1f))
+            {
+                return;
+            }
+            // GestationProgress is the hediff's severity; vanilla adds progressPerTick to it every tick and
+            // starts labor at 1. At gestation time T the pregnancy should only grow by progressPerTick / T.
             float progressPerTick = PawnUtility.BodyResourceGrowthSpeed(pawn) / (pawn.RaceProps.gestationPeriodDays * GenDate.TicksPerDay);
-            pregnancy.Severity += speedOffset * progressPerTick * GestationInterval;
+            float extraProgress = (1f / gestationTime - 1f) * progressPerTick * GestationInterval;
+            // Never below where a pregnancy starts: a severity of 0 would remove the hediff and end it
+            pregnancy.Severity = Mathf.Max(pregnancy.Severity + extraProgress, pregnancy.def.initialSeverity);
+        }
+
+        private bool IsFirstActiveAstraltechGene()
+        {
+            List<Gene> genes = pawn.genes.GenesListForReading;
+            for (int i = 0; i < genes.Count; i++)
+            {
+                if (genes[i] is Gene_Astraltech && genes[i].Active)
+                {
+                    return genes[i] == this;
+                }
+            }
+            return false;
         }
     }
 
