@@ -20,8 +20,8 @@ namespace Astraltech
 
     /// <summary>
     /// The class of every Astraltech gene. Together they lengthen their carrier's pregnancies by the carrier's
-    /// AST_GestationTime stat, which adds up the genes' offsets to it: four genes at +60% each make a human
-    /// pregnancy last about a year, 61 days instead of 18.
+    /// AST_GestationTime stat, which adds up the genes' offsets to it: four genes at +50% each make a human
+    /// pregnancy last three times as long, 54 days instead of 18.
     ///
     /// Vanilla Hediff_Pregnant grows by BodyResourceGrowthSpeed / gestation ticks every tick and reads no stat,
     /// so this takes back the share of that progress the longer gestation time removes. The time has to be
