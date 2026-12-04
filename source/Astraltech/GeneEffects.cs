@@ -19,7 +19,7 @@ namespace Astraltech
 
     /// <summary>
     /// The class of every Astraltech gene. Each one speeds up its carrier's pregnancies by its own
-    /// AST_GestationSpeed stat offset: four genes at +50% each make a pregnancy three times as fast.
+    /// AST_GestationSpeed stat offset: four genes at +85% each make a pregnancy 4.4 times as fast.
     ///
     /// Vanilla Hediff_Pregnant grows by BodyResourceGrowthSpeed / gestation ticks every tick and reads no stat,
     /// so this adds the extra share of that same progress itself. Genes tick only while active, so an overridden

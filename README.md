@@ -144,12 +144,12 @@ Paired parts (eyes, ears, arms, lungs, kidneys, legs) stack when both are instal
 
 With Biotech active, four Astraltech genes appear under their own "astraltech" heading. No one spawns with them: they turn up in genepacks. Without Biotech they are skipped and the rest of the mod works as usual.
 
-Every Astraltech gene also gives +50% gestation speed, so a carrier with all four gives birth in 6 days instead of 18, and adds to the carrier's market value.
+Every Astraltech gene also gives +85% gestation speed, so a carrier with all four gives birth in about 4 days instead of 18, and adds to the carrier's market value.
 
-- **Astral neural lattice** (complexity 12): +300% consciousness, +500% learning, +500% research speed. +6,000 market value.
-- **Alloyed skeleton** (complexity 6): +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity. +3,000 market value.
-- **Reflex weave** (complexity 8): +2 melee hit, +2 melee dodge, +5 shooting accuracy, -50% aiming time, -50% ranged and melee cooldown, no stagger when hit. +4,000 market value.
-- **Astraltech heritage** (complexity 16): +300% consciousness, +75% work speed; +50% breathing, blood filtration, blood pumping, digestion, sight and hearing; +100% immunity gain and healing, 100% toxic and pollution resistance, cancer rate cut to the 1% minimum; +100% fertility, 8x lifespan; +50% talking, social impact and negotiation, +8 beauty, and +50% animal taming and training chance. +8,000 market value.
+- **Astral neural lattice** (complexity 12): +300% consciousness, +500% learning, +500% research speed. +18,000 market value.
+- **Alloyed skeleton** (complexity 6): +25% sharp and +75% blunt armor, +1 move speed, +150 kg carrying capacity. +8,000 market value.
+- **Reflex weave** (complexity 8): +2 melee hit, +2 melee dodge, +5 shooting accuracy, -50% aiming time, -50% ranged and melee cooldown, no stagger when hit. +12,000 market value.
+- **Astraltech heritage** (complexity 16): +300% consciousness, +75% work speed; +50% breathing, blood filtration, blood pumping, digestion, sight and hearing; +100% immunity gain and healing, 100% toxic and pollution resistance, cancer rate cut to the 1% minimum; +100% fertility, 8x lifespan; +50% talking, social impact and negotiation, +8 beauty, and +50% animal taming and training chance. +24,000 market value.
 
 ---
 

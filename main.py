@@ -1121,8 +1121,8 @@ genes_list = [
         metabolism=0,
         icon="brain",
         icon_color=(110, 240, 255),
-        market_value=6000,
-        gestation_speed=0.5,
+        market_value=18000,
+        gestation_speed=0.85,
         additional_stats=[
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),
             Stat("GlobalLearningFactor", 5.0, stat_type='stat', mod_type='offset'),
@@ -1140,8 +1140,8 @@ genes_list = [
         metabolism=0,
         icon="bone",
         icon_color=(188, 196, 210),
-        market_value=3000,
-        gestation_speed=0.5,
+        market_value=8000,
+        gestation_speed=0.85,
         additional_stats=[
             Stat("ArmorRating_Sharp", 0.25, stat_type='stat', mod_type='offset'),
             Stat("ArmorRating_Blunt", 0.75, stat_type='stat', mod_type='offset'),
@@ -1160,8 +1160,8 @@ genes_list = [
         metabolism=0,
         icon="reticle_bolt",
         icon_color=(178, 132, 255),
-        market_value=4000,
-        gestation_speed=0.5,
+        market_value=12000,
+        gestation_speed=0.85,
         additional_stats=[
             Stat("MeleeHitChance", 2, stat_type='stat', mod_type='offset'),
             Stat("MeleeDodgeChance", 2, stat_type='stat', mod_type='offset'),
@@ -1184,8 +1184,8 @@ genes_list = [
         metabolism=0,
         icon="helix_star",
         icon_color=(255, 140, 220),
-        market_value=8000,
-        gestation_speed=0.5,
+        market_value=24000,
+        gestation_speed=0.85,
         additional_stats=[
             # Brain
             Stat("Consciousness", 3.0, stat_type='capacity', mod_type='offset'),

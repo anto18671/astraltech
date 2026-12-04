@@ -32,8 +32,8 @@ A lattice of conductive proteins threads through the brain, laid down to carry t
   <statOffsets>
     <GlobalLearningFactor>5.0</GlobalLearningFactor>
     <ResearchSpeed>5.0</ResearchSpeed>
-    <MarketValue>6000</MarketValue>
-    <AST_GestationSpeed>0.5</AST_GestationSpeed>
+    <MarketValue>18000</MarketValue>
+    <AST_GestationSpeed>0.85</AST_GestationSpeed>
   </statOffsets>
   <capMods>
     <li>
@@ -60,8 +60,8 @@ Trace metals bind into the carrier's bones as they grow, forming a frame dense e
     <ArmorRating_Blunt>0.75</ArmorRating_Blunt>
     <MoveSpeed>1.0</MoveSpeed>
     <CarryingCapacity>150</CarryingCapacity>
-    <MarketValue>3000</MarketValue>
-    <AST_GestationSpeed>0.5</AST_GestationSpeed>
+    <MarketValue>8000</MarketValue>
+    <AST_GestationSpeed>0.85</AST_GestationSpeed>
   </statOffsets>
   <biostatCpx>6</biostatCpx>
   <biostatMet>0</biostatMet>
@@ -85,8 +85,8 @@ Fast-firing nerve fibres are woven along the spine, tuned to the reaction speed 
     <RangedCooldownFactor>-0.5</RangedCooldownFactor>
     <MeleeCooldownFactor>-0.5</MeleeCooldownFactor>
     <StaggerDurationFactor>-1.0</StaggerDurationFactor>
-    <MarketValue>4000</MarketValue>
-    <AST_GestationSpeed>0.5</AST_GestationSpeed>
+    <MarketValue>12000</MarketValue>
+    <AST_GestationSpeed>0.85</AST_GestationSpeed>
   </statOffsets>
   <biostatCpx>8</biostatCpx>
   <biostatMet>0</biostatMet>
@@ -115,8 +115,8 @@ The full genome of Astraltech's chosen, rebuilt from fragments by archites. It r
     <NegotiationAbility>0.5</NegotiationAbility>
     <TameAnimalChance>0.5</TameAnimalChance>
     <TrainAnimalChance>0.5</TrainAnimalChance>
-    <MarketValue>8000</MarketValue>
-    <AST_GestationSpeed>0.5</AST_GestationSpeed>
+    <MarketValue>24000</MarketValue>
+    <AST_GestationSpeed>0.85</AST_GestationSpeed>
   </statOffsets>
   <statFactors>
     <LifespanFactor>8</LifespanFactor>
